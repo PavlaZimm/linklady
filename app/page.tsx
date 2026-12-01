@@ -3,6 +3,7 @@ import type { Metadata } from 'next'
 import HomePageContent from '@/components/home-page-content'
 import JsonLd from '@/components/json-ld'
 import { getPageMetadata } from '@/lib/page-metadata'
+import { orderedServices } from '@/lib/services'
 
 export const metadata: Metadata = getPageMetadata('/')
 
@@ -34,12 +35,12 @@ const jsonLd = {
       "@type": "ItemList",
       "@id": "https://www.linklady.cz/#services",
       name: "Služby online marketingu",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "SEO služby a konzultace", url: "https://www.linklady.cz/sluzby/seo" },
-        { "@type": "ListItem", position: 2, name: "Tvorba webových stránek", url: "https://www.linklady.cz/sluzby/tvorba-webu" },
-        { "@type": "ListItem", position: 3, name: "Webové aplikace", url: "https://www.linklady.cz/sluzby/webove-aplikace" },
-        { "@type": "ListItem", position: 4, name: "AI a automatizace", url: "https://www.linklady.cz/sluzby/ai-automatizace" },
-      ],
+      itemListElement: orderedServices.map((service, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: service.seoTitle ?? service.title,
+        url: `https://www.linklady.cz/sluzby/${service.slug}`,
+      })),
     },
   ],
 }

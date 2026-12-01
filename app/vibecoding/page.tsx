@@ -84,7 +84,7 @@ export default function VibecodingPage() {
           <p>
               Při tvorbě webu nebo aplikace popisujete AI, co chcete vytvořit. Vygenerovaný kód pak zkoušíte a upravujete.
             </p>
-          <div className="cf-buttons"><Link href="/" className="cf-button">Úvod</Link><Link href="#poptavka" className="cf-button">
+          <div className="cf-buttons"><Link href="/" className="cf-button cf-outline">Úvod</Link><Link href="#poptavka" className="cf-button">
                 Chci školení vibecodingu
               </Link></div>
         </div>

@@ -93,7 +93,7 @@ export default function TvorbaWebuBilinaPage() {
           <p>
               Vytvořím web, na kterém představíte své služby a zákazníci vás snadno kontaktují. SEO řeším už při návrhu. Cenu si domluvíme předem.
             </p>
-          <div className="cf-buttons"><Link href="/" className="cf-button">Úvod</Link><Link href="#poptavka" className="cf-button">
+          <div className="cf-buttons"><Link href="/" className="cf-button cf-outline">Úvod</Link><Link href="#poptavka" className="cf-button">
                 Chci konzultaci zdarma
               </Link></div>
         </div>

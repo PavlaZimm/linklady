@@ -144,20 +144,35 @@ const jsonLd = {
           },
           {
             "@type": "Offer",
-            itemOffered: { "@type": "Service", name: "AI asistenti" },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Automatizace marketingu",
-            },
+            itemOffered: { "@type": "Service", name: "Linkbuilding" },
           },
           {
             "@type": "Offer",
             itemOffered: {
               "@type": "Service",
               name: "Tvorba webových stránek",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Tvorba webových stránek ve WordPressu",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: { "@type": "Service", name: "Webové aplikace" },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: { "@type": "Service", name: "AI a automatizace" },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Web scraping a práce s daty",
             },
           },
         ],
