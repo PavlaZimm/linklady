@@ -89,14 +89,14 @@ export default function HomePageContent() {
               {
                 title: "SEO služby a konzultace",
                 description:
-                  "Audity, klíčová slova, technické SEO, obsah a linkbuilding.",
+                  "Audity, klíčová slova, technické SEO, obsah a linkbuilding. Úvodní 15min konzultace zdarma · Audit od 5 000 Kč · Správa od 8 000 Kč/měs.",
                 href: "/sluzby/seo",
                 symbol: "↗",
-                label: "SEO služby",
+                label: "SEO služby a ceník",
               },
               {
                 title: "Tvorba webových stránek",
-                description: "Firemní weby na míru, promyšlená struktura, obsah a SEO od začátku.",
+                description: "Firemní weby na míru, promyšlená struktura, obsah a SEO od začátku. Jednoduchý web od 9 000 Kč, konkrétní cena předem.",
                 href: "/sluzby/tvorba-webu",
                 symbol: "▧",
                 label: "Tvorba webů",

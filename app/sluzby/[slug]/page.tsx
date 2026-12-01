@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Navigation from "@/components/navigation";
 import SiteFooter from "@/components/site-footer";
 import ContactForm from "@/components/contact-form";
+import GoogleReviews from "@/components/google-reviews";
 import JsonLd from "@/components/json-ld";
 import { services } from "@/lib/services";
 import { pageMetadata } from "@/lib/creative-metadata";
@@ -53,10 +54,36 @@ export default async function Service({ params }: Props) {
             <h1>{s.title}</h1>
             <p>{s.intro}</p>
             <a className="cf-button" href="#poptavka">
-              Probrat projekt ↗
+              {s.ctaLabel ?? "Probrat projekt"} ↗
             </a>
           </div>
         </header>
+        {s.packages && (
+          <section className="cf-wrap cf-section" id="cenik" aria-labelledby="service-packages-heading">
+            <p className="cf-eyebrow">JAK MŮŽEME ZAČÍT</p>
+            <h2 id="service-packages-heading">Přehled balíčků a orientační ceny</h2>
+            <p className="cf-lede">
+              Konkrétní cenu, rozsah a termín si vždy potvrdíme předem podle velikosti webu a zadání.
+            </p>
+            <div className="grid gap-6 md:grid-cols-3">
+              {s.packages.map((pkg) => (
+                <article key={pkg.title} className="rounded-2xl border border-[#151D32]/15 bg-white p-6 flex flex-col justify-between">
+                  <div>
+                    <h3 className="text-xl font-bold mb-2">{pkg.title}</h3>
+                    <p className="text-2xl font-extrabold text-[#3656F5] mb-4">{pkg.price}</p>
+                    <p className="text-[#526176] leading-relaxed mb-4">{pkg.text}</p>
+                    <p className="text-sm text-[#526176]">{pkg.detail}</p>
+                  </div>
+                  <div className="mt-6">
+                    <a className="cf-text-link" href="#poptavka">
+                      Vybrat tento krok ↗
+                    </a>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        )}
         <div className="cf-wrap cf-section cf-service-body">
           {s.sections.map((section) => (
             <section key={section.title}>
@@ -110,10 +137,12 @@ export default async function Service({ params }: Props) {
           <section id="poptavka">
             <ContactForm
               service={s.title}
+              title={s.slug === "seo" ? "Domluvte si 15min konzultaci zdarma" : undefined}
               subtitle={s.contactPrompt ?? "Napište, co potřebujete změnit a jaký web máte. Domluvíme se, kde začít."}
             />
           </section>
         </div>
+        {s.showReviews && <GoogleReviews />}
       </main>
       <SiteFooter />
     </>

@@ -3,6 +3,8 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import JsonLd from '@/components/json-ld'
 import SiteFooter from '@/components/site-footer'
+import ContactForm from '@/components/contact-form'
+import GoogleReviews from '@/components/google-reviews'
 import { getPageMetadata } from '@/lib/page-metadata'
 
 export const metadata: Metadata = getPageMetadata('/seo-konzultant-usti-nad-labem')
@@ -97,9 +99,9 @@ export default function SeoKonzultantUstiPage() {
           <p>
               Máte web, ale z vyhledávání přichází málo poptávek? Projdu jeho technický stav, obsah a dostupná data. Dostanete konkrétní doporučení, co opravit nejdřív a jak změny vyhodnotit.
             </p>
-          <div className="cf-buttons"><Link href="/" className="cf-button cf-outline">Úvod</Link><Link href="/kontakt" className="cf-button">
-                Probrat můj web
-              </Link></div>
+          <div className="cf-buttons"><Link href="/" className="cf-button cf-outline">Úvod</Link><a href="#poptavka" className="cf-button">
+                Chci 15min konzultaci zdarma
+              </a></div>
         </div>
       </header>
 
@@ -129,7 +131,7 @@ export default function SeoKonzultantUstiPage() {
             </div>)}
           </div>
           <p className="text-gray-700 mt-6">Konečnou cenu, rozsah a termín potvrdíme před zahájením práce. Záleží na velikosti webu, dostupných datech a náročnosti úprav.</p>
-          <Link href="/kontakt" className="inline-block mt-7 rounded-full bg-blue-800 px-7 py-4 font-semibold text-white hover:bg-blue-900">Poslat web k domluvě</Link>
+          <a href="#poptavka" className="inline-block mt-7 rounded-full bg-blue-800 px-7 py-4 font-semibold text-white hover:bg-blue-900">Domluvit 15min konzultaci zdarma</a>
         </div>
       </section>
 
@@ -639,49 +641,16 @@ export default function SeoKonzultantUstiPage() {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-24 hero-gradient text-white relative overflow-hidden">
-        <div aria-hidden="true" className="hidden lg:block absolute top-0 right-0 w-1/4 h-full yellow-gradient opacity-20 rounded-l-full transform translate-x-1/2 pointer-events-none"></div>
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="text-center">
-            <h2 className="text-4xl md:text-5xl font-bold mb-6">
-              Zjistěme, co vašemu webu chybí
-            </h2>
-            <p className="text-xl opacity-90 max-w-2xl mx-auto leading-relaxed mb-4">
-              Do zprávy přidejte adresu webu, co nabízíte a kde chcete získávat zákazníky. Napište také, zda vám chybí návštěvnost, nebo lidé přicházejí a neozývají se. Podle toho navrhnu další postup.
-            </p>
-            <p className="text-lg opacity-80 mb-10">
-              Odpovídám do 24 hodin. Konzultace je zdarma a k ničemu vás nezavazuje.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-6 justify-center">
-              <Link
-                href="/kontakt"
-                className="inline-block bg-[#FF795E] text-[#151D32] px-10 py-5 rounded-full font-bold text-lg hover:bg-[#ff927c] transition-all duration-300 transform hover:scale-105 shadow-xl hover:shadow-2xl text-center"
-              >
-                Probrat můj web
-              </Link>
-              <a
-                href="mailto:zimmermannovap@gmail.com"
-                className="inline-block border-2 border-white/80 text-white px-10 py-5 rounded-full font-semibold text-lg hover:bg-white hover:text-primary transition-all duration-300 text-center"
-              >
-                zimmermannovap@gmail.com
-              </a>
-            </div>
-            <div className="flex flex-wrap gap-6 justify-center mt-10 text-sm opacity-80">
-              <div className="flex items-center gap-2">
-                <svg className="w-5 h-5 text-[#A4EDD6]" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
-                <span>Bez závazků</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <svg className="w-5 h-5 text-[#A4EDD6]" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
-                <span>Odpověď do 24h</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <svg className="w-5 h-5 text-[#A4EDD6]" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
-                <span>Z Ústeckého kraje</span>
-              </div>
-            </div>
-          </div>
+      <GoogleReviews />
+
+      {/* Inline Poptávka Section */}
+      <section id="poptavka" className="py-16 bg-white scroll-mt-6">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <ContactForm
+            service="SEO a konzultace"
+            title="Domluvte si 15min konzultaci zdarma"
+            subtitle="Do zprávy přidejte adresu webu a co řešíte. Do 24 hodin se ozvu s konkrétním pohledem a návrhem dalšího postupu."
+          />
         </div>
       </section>
 
