@@ -115,9 +115,21 @@ export default async function ProjectPage({ params }: Props) {
                 </ul>
               </>
             )}
-            <a className="cf-text-link" href={p.source}>
-              Více o projektu ↗
-            </a>
+            {p.source !== p.url &&
+              (p.source.startsWith("/") ? (
+                <Link className="cf-text-link" href={p.source}>
+                  Více o projektu ↗
+                </Link>
+              ) : (
+                <a
+                  className="cf-text-link"
+                  href={p.source}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Více o projektu ↗
+                </a>
+              ))}
           </div>
         </section>
         <section className="cf-wrap cf-section cf-related">

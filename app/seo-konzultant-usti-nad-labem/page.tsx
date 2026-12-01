@@ -97,7 +97,7 @@ export default function SeoKonzultantUstiPage() {
           <p>
               Máte web, ale z vyhledávání přichází málo poptávek? Projdu jeho technický stav, obsah a dostupná data. Dostanete konkrétní doporučení, co opravit nejdřív a jak změny vyhodnotit.
             </p>
-          <div className="cf-buttons"><Link href="/" className="cf-button">Úvod</Link><Link href="/kontakt" className="cf-button">
+          <div className="cf-buttons"><Link href="/" className="cf-button cf-outline">Úvod</Link><Link href="/kontakt" className="cf-button">
                 Probrat můj web
               </Link></div>
         </div>

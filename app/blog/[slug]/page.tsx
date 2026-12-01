@@ -44,11 +44,11 @@ export default async function GuidePage({params}:Props) {
         <h2>{section.title}</h2>
         {section.paragraphs.map(p => <p key={p}>{p}</p>)}
         {section.bullets && <ul>{section.bullets.map(b => <li key={b}>{b}</li>)}</ul>}
-        {section.table && <div className="overflow-x-auto" role="region" aria-label={section.title} tabIndex={0}>
-          <table className="w-full min-w-[540px] border-collapse text-left text-base">
+        {section.table && <div className="cf-table-wrap" role="region" aria-label={section.title} tabIndex={0}>
+          <table className="cf-table">
             <caption className="sr-only">{section.title}</caption>
-            <thead><tr>{section.table.headers.map(h => <th key={h} scope="col" className="border-b-2 border-slate-300 p-3">{h}</th>)}</tr></thead>
-            <tbody>{section.table.rows.map((row,i) => <tr key={i} className="border-b border-slate-200">{row.map((cell,j) => j === 0 ? <th key={j} scope="row" className="p-3 font-semibold">{cell}</th> : <td key={j} className="p-3">{cell}</td>)}</tr>)}</tbody>
+            <thead><tr>{section.table.headers.map(h => <th key={h} scope="col">{h}</th>)}</tr></thead>
+            <tbody>{section.table.rows.map((row,i) => <tr key={i}>{row.map((cell,j) => j === 0 ? <th key={j} scope="row">{cell}</th> : <td key={j} style={{ ['--cell-label' as string]: JSON.stringify(section.table!.headers[j] ?? '') }}>{cell}</td>)}</tr>)}</tbody>
           </table>
         </div>}
         {section.links?.map(link => <p key={link.href}><Link className="cf-text-link" href={link.href}>{link.label} ↗</Link></p>)}

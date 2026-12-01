@@ -128,8 +128,8 @@ export default function ContactPage() {
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Specializace</h3>
               <p className="text-gray-600">
-                SEO, AI nástroje<br />
-                a automatizace
+                SEO, tvorba webů,<br />
+                AI a automatizace
               </p>
             </div>
           </div>
