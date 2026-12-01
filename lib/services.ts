@@ -1,11 +1,21 @@
+type ServicePackage = {
+  title: string;
+  price: string;
+  text: string;
+  detail: string;
+};
+
 type Service = {
   slug: string;
   title: string;
   seoTitle?: string;
   updated?: string;
   metaDescription?: string;
+  ctaLabel?: string;
   intro: string;
   contactPrompt?: string;
+  packages?: ServicePackage[];
+  showReviews?: boolean;
   legacy: string;
   legacyLabel: string;
   sections: { title: string; text: string; items: string[] }[];
@@ -18,8 +28,33 @@ export const services: Service[] = [
   {
     slug: "seo",
     title: "SEO pro váš web a podnikání",
-    seoTitle: "SEO služby a konzultace pro firmy",
-    intro: "Pomůžu vám zjistit, co brání vašemu webu ve vyhledávání. Z auditu a analýzy klíčových slov připravím plán technických úprav i práce na obsahu.",
+    seoTitle: "SEO služby a audit webu od 5 000 Kč",
+    updated: "2026-12-01",
+    metaDescription: "SEO služby, technický audit od 5 000 Kč a pravidelná správa od 8 000 Kč/měs. 15min úvodní konzultace zdarma – zjistíme, co brzdí váš web.",
+    ctaLabel: "Chci 15min konzultaci zdarma",
+    intro: "Pomůžu vám zjistit, co brání vašemu webu ve vyhledávání. Začneme 15minutovou konzultací zdarma, na kterou naváže audit s konkrétními prioritami nebo pravidelná péče.",
+    contactPrompt: "Pošlete adresu svého webu a napište, co řešíte. Do 24 hodin se ozvu s termínem 15minutové konzultace zdarma a návrhem dalšího kroku.",
+    showReviews: true,
+    packages: [
+      {
+        title: "Úvodní 15min konzultace",
+        price: "Zdarma",
+        text: "Podívám se na adresu vašeho webu a probereme, co řešíte. Řeknu vám rovnou, zda začít auditem, technickou opravou nebo obsahem.",
+        detail: "Nezávazný rychlý pohled na web. Nenahrazuje podrobný placený audit.",
+      },
+      {
+        title: "Jednorázový SEO audit",
+        price: "Od 5 000 Kč",
+        text: "Prověřím technický stav, obsah, hledané dotazy i konkurenci. Dostanete přehled konkrétních chyb, doporučených oprav a priorit.",
+        detail: "Samotnou realizaci oprav domluvíme a naceníme zvlášť podle rozsahu.",
+      },
+      {
+        title: "Pravidelná SEO správa",
+        price: "Od 8 000 Kč / měsíc",
+        text: "Průběžně upravujeme web a obsah podle dat ze Search Console. Každý měsíc projdeme hotovou práci, dostupná čísla a další priority.",
+        detail: "Rozsah prací a obsahový plán si potvrdíme před zahájením.",
+      },
+    ],
     legacy: "/seo-konzultant-usti-nad-labem",
     legacyLabel: "SEO konzultace v Ústí nad Labem",
     sections: [
