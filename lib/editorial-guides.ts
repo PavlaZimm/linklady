@@ -24,6 +24,220 @@ export type Guide = {
 export const guides: Guide[] = [
   ...aiGuides,
   {
+    slug: 'seo-optimalizace-webu',
+    title: 'SEO a GEO optimalizace webu: postup a prvky',
+    description: 'Jak optimalizovat vstupní stránky webu pro Google i AI vyhledávání (GEO): titulky, popisky, nadpisy, odkazy, obrázky, Open Graph a co dnes už neplatí.',
+    topic: 'SEO',
+    date: '2026-12-07',
+    ctaLabel: 'Chci probrat SEO a GEO pro svůj web',
+    intro: 'Máte hotový firemní web, na počítači i mobilu vypadá slušně, ale z Googlu ani z AI odpovědí skoro nikdo nechodí. Dobrá SEO a GEO optimalizace nezačíná chrlěním článků, ale správně postavenými vstupními stránkami. Níže máte přehled všech prvků, které Google a AI vyhledávače čtou, ověřený proti aktuální dokumentaci Googlu k prosinci 2026.',
+    sections: [
+      {
+        id: 'seo-vs-geo',
+        title: 'Co je SEO a co k němu přidává GEO',
+        paragraphs: [
+          'Klasické SEO řeší, aby Google stránku prošel, zaindexoval a nabídl lidem na správné vyhledávací dotazy. GEO (Generative Engine Optimization) k tomu přidává srozumitelnost obsahu pro generativní odpovědi, tedy Google AI Overviews, AI Mode a nástroje jako ChatGPT nebo Perplexity.',
+          'Dokumentace Google Search Central k AI funkcím to říká jasně: pro AI přehledy nepotřebujete žádné speciální AI soubory typu llms.txt ani skryté značky. Rozhodují stejné technické základy, jasná struktura a ověřitelná fakta, která může systém bezpečně citovat.',
+        ],
+        links: [
+          { href: 'https://developers.google.com/search/docs/fundamentals/seo-starter-guide', label: 'Google Search Central: průvodce základy SEO' },
+          { href: 'https://developers.google.com/search/docs/fundamentals/ai-optimization-guide', label: 'Google Search Central: AI funkce ve vyhledávání a váš web' },
+        ],
+      },
+      {
+        id: 'titulek-a-popisek',
+        title: 'Titulek stránky a meta popisek',
+        paragraphs: [
+          'Každá vstupní stránka má cílit na jeden okruh příbuzných dotazů a mít vlastní, unikátní titulek (<title>) i meta popisek. Titulek je nejsilnější signál pro vyhledávač i první řádek, podle kterého se člověk rozhoduje, jestli klikne.',
+          'Starší návody často doporučovaly dávat před titulek dekorativní znaky typu šipek nebo do popisku skládat několik emoji. V roce 2026 už to nefunguje: Google takové ozdoby běžně vynechává nebo titulek přepíše podle nadpisu H1 na stránce.',
+        ],
+        table: {
+          headers: ['Prvek', 'Co funguje v roce 2026', 'Čemu se vyhnout'],
+          rows: [
+            ['Titulek (<title>)', '40 až 60 znaků včetně názvu webu, hlavní téma na začátku, přesná shoda s obsahem stránky', 'Stejný titulek na více stránkách, vycpávání klíčovými slovy, dekorativní znaky a emoji'],
+            ['Meta popisek', 'Nejdůležitější sdělení do prvních 120 znaků, celkem nejvýš 155 znaků, konkrétní přínos pro čtenáře', 'Obecné fráze bez důkazu, prázdný popisek u hlavních služeb, shluky emotikonů'],
+          ],
+        },
+        links: [
+          { href: 'https://developers.google.com/search/docs/appearance/title-link', label: 'Google Search Central: jak ovlivnit odkazy s titulky ve vyhledávání' },
+          { href: 'https://developers.google.com/search/docs/appearance/snippet', label: 'Google Search Central: správa popisků (snippets)' },
+        ],
+      },
+      {
+        id: 'nadpisy-a-obsah',
+        title: 'Nadpisy, sémantika a text pro SEO i GEO',
+        paragraphs: [
+          'Stránka má mít jeden hlavní nadpis H1 a pod ním logicky poskládané podnadpisy H2 a H3 bez přeskakování úrovní. Pomáhá to čtenářům na mobilu, čtečkám obrazovky i AI systémům, které si z textu vybírají samostatné sekce.',
+          'Staré pravidlo o povinném počtu slov a tučném zvýrazňování klíčových slov pro roboty už neplatí. Google hodnotí užitečnost a skutečnou zkušenost (E-E-A-T), ne délku textu. Tučné písmo používejte jen tam, kde usnadní lidem orientaci, a česká klíčová slova normálně skloňujte.',
+        ],
+        bullets: [
+          'Pod otázkovým podnadpisem odpovězte přímo a věcně hned v prvním odstavci, bez zdlouhavé omáčky.',
+          'Srovnání, ceny a parametry dávejte do přehledných tabulek se záhlavím sloupců, jednotkami a datem ověření.',
+          'U cizích tvrzení a statistik uvádějte primární zdroj; vlastní zkušenost a konkrétní rozsah služby AI nenahradí.',
+        ],
+        links: [
+          { href: '/blog/jak-psat-texty-eeat-ai', label: 'Jak psát texty na web s AI podle E-E-A-T' },
+          { href: '/blog/analyza-klicovych-slov', label: 'Analýza klíčových slov: od dotazů ke stránkám' },
+        ],
+      },
+      {
+        id: 'odkazy-a-anchor-texty',
+        title: 'Interní odkazy a anchor texty',
+        paragraphs: [
+          'Interní odkazy vysvětlují Googlu i návštěvníkům, jak stránky souvisejí a které jsou na webu hlavní. Z každého informačního článku by měla vést přirozená cesta na související službu a z hlavních rozcestníků zase zpět na detailní návody.',
+          'Rozhoduje i text odkazu (anchor text). Místo obecného „klikněte zde“ nebo „více informací“ popište, co je v cíli, například „co obsahuje SEO audit“. Odkazy mají být standardní HTML prvky s atributem href, aby je roboty bezpečně prošly.',
+        ],
+        links: [{ href: 'https://developers.google.com/search/docs/crawling-indexing/links-crawlable', label: 'Google Search Central: doporučené postupy pro odkazy' }],
+      },
+      {
+        id: 'obrazky-a-alt',
+        title: 'Obrázky, ALT popisky a rychlost načítání',
+        paragraphs: [
+          'ALT popisek obrázku slouží hlavně pro zrakově postižené a pro vyhledávání v Obrázcích Google. Popisujte přesně to, co je na snímku opravdu vidět, bez hromadění klíčových slov. Google nestanovuje pevný strop znaků, v praxi ale nejlépe funguje stručný a výstižný popis.',
+          'Kromě ALT textu hlídejte technickou stránku: moderní formát WebP, rozměry odpovídající šířce článku (ne obří originál z foťáku), uvedené atributy width a height proti poskakování stránky a odložené načítání (lazy loading) u fotek níže v textu. Přímo to ovlivňuje ukazatele Core Web Vitals.',
+        ],
+        links: [
+          { href: 'https://developers.google.com/search/docs/appearance/google-images', label: 'Google Search Central: doporučené postupy pro SEO obrázků' },
+          { href: 'https://developers.google.com/search/docs/appearance/core-web-vitals', label: 'Google Search Central: Core Web Vitals a rychlost stránek' },
+        ],
+      },
+      {
+        id: 'open-graph-a-schema',
+        title: 'Open Graph a strukturovaná data (JSON-LD)',
+        paragraphs: [
+          'Když někdo sdílí váš odkaz na LinkedInu, Facebooku nebo v chatu, vzhled náhledové karty řídí Open Graph značky. Základní pětice je og:url (kanonická adresa), og:title, og:description, og:type (website nebo article) a og:image v rozměru 1200 × 630 px (poměr stran 1,91 : 1).',
+          'Pro Google a AI vyhledávání k tomu přidejte čistá strukturovaná data JSON-LD, která přesně odpovídají viditelnému obsahu stránky: Article pro články, BreadcrumbList pro drobečkovou navigaci, Organization nebo LocalBusiness pro firmu a Person pro autora. Zastaralé schéma FAQPage už Google u běžných webů nezobrazuje, takže ho do nových článků nepřidávám.',
+        ],
+      },
+      {
+        id: 'poradi-a-cena',
+        title: 'V jakém pořadí začít a kolik stojí pomoc',
+        paragraphs: [
+          'Kolik z toho zvládnete sami? Základní úklid na vstupních stránkách zvládnete i bez agentury: napojit Google Search Console, zkontrolovat indexaci, přepsat duplicitní titulky, doplnit chybějící ceny a kontakty a propojit články se stránkami služeb.',
+          'Tohle se neříká rádo, ale SEO ani GEO nepřinesou poptávky ze dne na den a nikdo nemůže zaručit první pozici v Googlu. Výsledky se vyhodnocují po týdnech v Search Console podle skutečných kliků a poptávek, ne podle samotných zobrazení.',
+          'Pokud chcete mít jistotu, co opravit jako první, začíná u mě jednorázový SEO audit na 5 000 Kč, průběžná SEO správa na 8 000 Kč měsíčně a hodinová sazba na konzultace nebo dílčí úpravy je 750 Kč/h. Jde o orientační ceny „od“ platné k 7. 12. 2026; konkrétní rozsah vždy potvrdím předem a krátký úvodní rozhovor nenahrazuje placený audit.',
+        ],
+        links: [
+          { href: '/sluzby/seo', label: 'SEO služby: audit, analýza a průběžná péče' },
+          { href: '/blog/co-obsahuje-seo-audit', label: 'Co obsahuje SEO audit a jak vypadají nálezy' },
+          { href: '/kontakt', label: 'Probrat SEO a GEO pro váš web' },
+        ],
+      },
+      {
+        id: 'zdroje',
+        title: 'Odkud jsou pravidla v článku',
+        paragraphs: [
+          'Pravidla pro titulky, popisky, odkazy, obrázky, Core Web Vitals, základy SEO i AI funkce ve vyhledávání jsem 7. 12. 2026 ověřila přímo v dokumentaci Google Search Central. Odkazy na jednotlivé dokumenty najdete u příslušných kapitol výše.',
+        ],
+      },
+    ],
+    related: [
+      { href: '/sluzby/seo', label: 'SEO služby: audit, analýza a průběžná péče' },
+      { href: '/blog/jak-psat-texty-eeat-ai', label: 'Jak psát texty na web s AI podle E-E-A-T' },
+      { href: '/blog/lokalni-seo', label: 'Lokální SEO: co firmě přinese a kolik stojí' },
+    ],
+  },
+  {
+    slug: 'jak-ziskat-recenze-na-google',
+    title: 'Jak získat recenze na Google: postup a vzor',
+    description: 'Praktický postup, jak získat recenze do Firemního profilu na Googlu: přímý odkaz, modelový text prosby, pravidla Googlu proti manipulaci a odpovědi.',
+    topic: 'SEO',
+    date: '2026-12-07',
+    ctaLabel: 'Chci probrat lokální SEO a profil',
+    intro: 'Zákazník si hledá kadeřnictví, účetní nebo servis ve svém městě a ještě před samotnými weby na něj v Googlu vyskočí mapa se třemi firmami. Vedle dvou svítí hvězdičky a desítky hodnocení, u třetí stojí „Žádné recenze“. Dokud tam tenhle popisek zůstane, i dobrý web ztrácí kliky zbytečně.',
+    sections: [
+      {
+        id: 'proc-recenze-rozhoduji',
+        title: 'Proč recenze rozhodují dřív než váš web',
+        paragraphs: [
+          'V nápovědě k místním výsledkům Google výslovně uvádí, že počet recenzí a celkové hodnocení vstupují do významu firmy. Recenze tak neřeší jen důvěru člověka v Mapách, ale přímo pomáhají i viditelnosti Firemního profilu.',
+          'Málokterý spokojený zákazník si na recenzi vzpomene sám. Většina lidí hodnocení napíše až ve chvíli, kdy o něj slušně požádáte a pošlete jim přímý odkaz, kde stačí pár kliknutí.',
+        ],
+      },
+      {
+        id: 'primy-odkaz',
+        title: 'Kde vzít přímý odkaz na napsání recenze',
+        paragraphs: [
+          'Neposílejte lidem jen název firmy s tím, ať si vás najdou na Googlu. Čím víc kroků musí udělat, tím méně recenzí přijde. Firemní profil umí vygenerovat krátký odkaz, který otevře rovnou okno pro hvězdičky a text.',
+        ],
+        bullets: [
+          'Přihlaste se na business.google.com nebo vyhledejte název své firmy přímo v Googlu pod účtem správce profilu.',
+          'V přehledu profilu vyberte možnost Požádat o recenze.',
+          'Zkopírujte vygenerovaný krátký odkaz (typicky ve tvaru g.page/r/…/review).',
+          'Odkaz si uložte do šablony e-mailu po předání zakázky, případně z něj udělejte QR kód na vizitku nebo pokladnu v provozovně.',
+        ],
+        links: [{ href: 'https://support.google.com/business/answer/3474122?hl=cs', label: 'Google: jak získat recenze do Firemního profilu' }],
+      },
+      {
+        id: 'kdy-a-koho-pozadat',
+        title: 'Koho a kdy o recenzi požádat',
+        paragraphs: [
+          'Nejlepší chvíle je hned po úspěšném předání práce, nejpozději během několika týdnů. Čerstvá zkušenost funguje mnohem lépe než připomínka zakázky staré tři roky.',
+          'Pište každému zvlášť, ne hromadným e-mailem ve skryté kopii. Pokud oslovujete starší zákazníky, rozložte prosby do několika týdnů, třeba po třech až čtyřech lidech týdně, ať recenze přibývají přirozeným tempem.',
+        ],
+      },
+      {
+        id: 'modelova-prosba',
+        title: 'Modelový příklad: jak může vypadat prosba',
+        paragraphs: [
+          'Následující texty jsou modelový příklad, nikoli záznam konkrétní klientské korespondence Linklady. Můžete si je upravit podle svého oboru a způsobu komunikace se zákazníky.',
+          'Dobře fungují čtyři věci: vysvětlíte proč prosíte, řeknete upřímně, že to zabere dvě minuty, dáte přímý odkaz a neděláte na člověka tlak, aby napsal jen chválu.',
+        ],
+        table: {
+          headers: ['Kanál', 'Modelový text prosby'],
+          rows: [
+            ['E-mail po zakázce', 'Dobrý den [jméno], děkuji za spolupráci na [název zakázky]. Sbírám hodnocení do Firemního profilu na Googlu, aby noví zákazníci věděli, jak práce probíhá. Kdybyste měl/a dvě minuty a napsal/a pár vět o své zkušenosti, moc mi to pomůže. Přímý odkaz: [ODKAZ]. Klidně i s připomínkou, co příště udělat lépe.'],
+            ['Krátká zpráva (SMS, WhatsApp)', 'Dobrý den [jméno], moc díky za dnešní spolupráci. Neměl/a byste prosím dvě minuty na krátké hodnocení na Googlu? Odkaz vede rovnou na formulář: [ODKAZ]. Děkuji.'],
+          ],
+        },
+      },
+      {
+        id: 'co-google-zakazuje',
+        title: 'Co Google zakazuje a za co hrozí postih',
+        paragraphs: [
+          'Pravidla Googlu proti falešné aktivitě a manipulaci s hodnocením jsou přísnější, než si mnoho firem myslí. Porušení nekončí jen smazáním jedné recenze.',
+          'Podle zásad Googlu může při zjištění manipulace dojít ke skrytí stávajících recenzí, dočasnému zablokování nových hodnocení nebo k veřejnému upozornění přímo na vašem Firemním profilu, že z něj byly odstraněny nepravé recenze.',
+        ],
+        bullets: [
+          'Nenabízejte za recenzi slevu, dárek, voucher ani účast v soutěži. Pobídky výměnou za hodnocení nebo za smazání negativní recenze jsou výslovně zakázané.',
+          'Nefiltrujte zákazníky podle spokojenosti (review gating). Google zakazuje odrazovat od negativních recenzí nebo posílat odkaz na Google jen těm, kdo předem zakliknou, že byli spokojení.',
+          'Nekupujte recenze a nepište je z vlastních ani zaměstnaneckých účtů. Nepište ani text recenze za zákazníka.',
+        ],
+        links: [{ href: 'https://support.google.com/contributionpolicy/answer/7400114?hl=cs', label: 'Google: zásady pro zakázaný a omezený obsah (falešná aktivita)' }],
+      },
+      {
+        id: 'odpovedi-a-negativni',
+        title: 'Jak odpovídat na recenze a co s nepravdivou kritikou',
+        paragraphs: [
+          'Odpovídejte na každou recenzi, i na pět hvězdiček bez komentáře. Stačí krátké poděkování jménem firmy; nápověda Googlu odpovídání přímo doporučuje jako znak aktivního profilu.',
+          'U negativní recenze nepište v emocích. Odpověď nečte jen nespokojený autor, ale hlavně další zákazníci, kteří si vás prověřují. Věcně shrňte situaci, uznejte chybu, pokud se stala, a nabídněte konkrétní kontakt k vyřešení.',
+          'Pokud dostanete spam, recenzi od člověka, který u vás nikdy nebyl, nebo urážlivý příspěvek porušující zásady, můžete ji nahlásit přímo ve správě Firemního profilu. Samotný nesouhlas s názorem zákazníka ale důvodem k odstranění není.',
+        ],
+        links: [
+          { href: 'https://support.google.com/business/answer/3474050?hl=cs', label: 'Google: jak číst recenze a odpovídat na ně' },
+          { href: 'https://support.google.com/business/answer/4596773?hl=cs', label: 'Google: nahlášení nevhodných recenzí ve Firemním profilu' },
+        ],
+      },
+      {
+        id: 'zdroje',
+        title: 'Odkud jsou pravidla v článku',
+        paragraphs: [
+          'Postup získání odkazu, pravidla proti falešné aktivitě, pobídkám a filtrování recenzí i možnosti odpovídání a nahlašování jsem 7. 12. 2026 ověřila přímo v nápovědě Firemního profilu na Googlu a v zásadách pro obsah uživatelů Google Maps.',
+          'Pokud potřebujete projít celý Firemní profil, srovnat údaje na webu i na Firmy.cz nebo vyhodnotit místní dotazy v Search Console, podívejte se na návod k lokálnímu SEO nebo se ozvěte. Hodinová sazba na konzultace je 750 Kč/h a jednorázový SEO audit začíná na 5 000 Kč (orientační ceny „od“ platné k 7. 12. 2026).',
+        ],
+        links: [
+          { href: '/blog/lokalni-seo', label: 'Lokální SEO: co firmě přinese a kolik stojí' },
+          { href: '/kontakt', label: 'Probrat Firemní profil a lokální SEO' },
+        ],
+      },
+    ],
+    related: [
+      { href: '/blog/lokalni-seo', label: 'Lokální SEO: co firmě přinese a kolik stojí' },
+      { href: '/blog/seo-optimalizace-webu', label: 'SEO a GEO optimalizace webu: postup a prvky' },
+      { href: '/sluzby/seo', label: 'SEO služby: audit, analýza a průběžná péče' },
+    ],
+  },
+  {
     slug: 'jak-psat-texty-eeat-ai',
     title: 'Jak psát texty na web s AI podle E-E-A-T',
     description: 'Jak psát texty na web s pomocí AI tak, aby obstály u čtenářů i v Googlu. Zásady E-E-A-T, rozdělení práce, modelové srovnání a časté mýty.',
@@ -285,9 +499,9 @@ export const guides: Guide[] = [
       },
     ],
     related: [
+      { href: '/blog/jak-ziskat-recenze-na-google', label: 'Jak získat recenze na Google: postup a vzor' },
       { href: '/sluzby/seo', label: 'SEO služby: audit, analýza a průběžná péče' },
       { href: '/seo-konzultant-usti-nad-labem', label: 'SEO konzultace pro firmy v Ústí nad Labem a okolí' },
-      { href: '/blog/analyza-klicovych-slov', label: 'Analýza klíčových slov: od dotazů ke stránkám' },
     ],
   },
   {
