@@ -30,14 +30,14 @@ export const guides: Guide[] = [
     topic: 'SEO',
     date: '2026-12-07',
     ctaLabel: 'Chci probrat lokální SEO',
-    intro: 'Lokální SEO je práce na tom, aby Google nabídl vaši firmu člověku, který hledá službu ve svém okolí. Sám Google v nápovědě uvádí, že místní výsledky staví na relevanci, vzdálenosti a významu firmy, a že si lepší pozici nelze vyžádat ani koupit. Z toho plyne i to, co od lokálního SEO čekat můžete a co ne. Projdu obojí, včetně ceny, měření a Seznamu.',
+    intro: 'Lokální SEO je práce na tom, aby Google nabídl vaši firmu člověku, který hledá službu ve svém okolí. Sám Google v nápovědě uvádí, že místní výsledky staví na relevanci, vzdálenosti a významu firmy. Z toho plyne i to, co od lokálního SEO čekat můžete a co ne.',
     sections: [
       {
         id: 'koho-se-tyka',
         title: 'Koho se lokální SEO týká',
         paragraphs: [
-          'Smysl má tam, kde zákazník řeší vzdálenost. Kadeřnictví, zubní ordinace, autoservis, restaurace, řemeslník s výjezdem do okolních obcí. Google potřebuje vědět, kde firmu najde a co dělá. Návštěvník potřebuje vědět, jestli to k vám má daleko.',
-          'Pokud prodáváte po celé republice z jednoho skladu a adresa zákazníka nezajímá, lokální SEO vám moc nedá. Pak jsou užitečnější texty na webu a jeho technický stav. Hranice ale není ostrá: e-shop s výdejním místem v Ústí nad Labem má důvod oba přístupy spojit.',
+          'Smysl má tam, kde zákazník řeší vzdálenost. Kadeřnictví, zubní ordinace, autoservis, restaurace, řemeslník s výjezdem do okolních obcí. Google potřebuje vědět, kde firmu najde a co dělá, zákazník to, jestli k vám má daleko.',
+          'Pokud prodáváte po celé republice z jednoho skladu a adresa zákazníka vás nezajímá, lokální SEO vám moc nedá. Pak jsou užitečnější texty na webu a jeho technický stav. Hranice ale není ostrá: e-shop s výdejním místem v Ústí nad Labem má důvod oba přístupy spojit.',
         ],
       },
       {
@@ -45,14 +45,14 @@ export const guides: Guide[] = [
         title: 'Z čeho Google skládá místní výsledky',
         paragraphs: [
           'Google to má popsané v nápovědě Firemního profilu. Místní výsledky vycházejí z relevance, vzdálenosti a významu firmy. S každým z nich ale zvládnete něco jiného.',
-          'V téže nápovědě stojí věta, kterou marketingové texty rády přeskakují: lepší umístění ve výsledcích lokálního vyhledávání si nelze vyžádat ani koupit. Když vám někdo slibuje první trojku do tří měsíců, slibuje něco, co neovládá.',
+          'V téže nápovědě stojí i tohle: lepší umístění ve výsledcích lokálního vyhledávání si nelze vyžádat ani koupit. Když vám někdo slibuje první trojku do tří měsíců, slibuje něco, co neovládá.',
         ],
         table: {
           headers: ['Faktor', 'Co znamená', 'Co s ním zvládnete'],
           rows: [
             ['Relevance', 'Jak moc profil odpovídá tomu, co člověk hledá', 'Doplnit kategorii, popis, služby a atributy'],
             ['Vzdálenost', 'Jak daleko jste od hledajícího', 'Nic. Adresu kvůli SEO nepřestěhujete'],
-            ['Význam', 'Jak je firma známá; Google jmenuje počet odkazujících webů a počet recenzí', 'Získávat recenze, odpovídat na ně, pracovat na zmínkách v místních médiích'],
+            ['Význam', 'Jak je firma známá; Google jmenuje počet odkazujících webů a počet recenzí', 'Získávat recenze a odpovídat na ně'],
           ],
         },
         links: [{ href: 'https://support.google.com/business/answer/7091?hl=cs', label: 'Google: tipy, jak zlepšit umístění ve výsledcích lokálního vyhledávání' }],
@@ -61,8 +61,9 @@ export const guides: Guide[] = [
         id: 'co-prinese',
         title: 'Co lokální SEO reálně přinese',
         paragraphs: [
-          'Hlavní přínos je ten, že místní dotazy zatím zůstávají klikací. Ahrefs v září 2025 prošel 146 milionů výsledků a u lokálních dotazů našel AI odpověď jen v 7,9 % případů. Whitespark v květnu 2025 ručně zadal 540 dotazů a místní panel se objevil u 93 % z nich. Whitespark měřil v USA a v oborech služeb, takže obě čísla berte jako řádovou informaci, ne jako česká data.',
-          'Pomáhá taky konkrétnost. Na obsahových webech, které spravuju, vyrostl meziročně o 12 % ten obsah, který nese cenu a otevírací dobu, zatímco obecné průvodce klesaly. Vyplněná otevírací doba v profilu a cena na webu jsou proto spíš základ než nadstandard.',
+          'Místní panel s mapou je u lokálních dotazů pořád běžný. Whitespark v květnu 2025 ručně zadal 540 dotazů: u dotazů s jasně lokálním záměrem se panel objevil u 93 % z nich, napříč celým vzorkem u 39 %.',
+          'Jak často k tomu Google přidá AI odpověď, si dva rozbory odporují. Ahrefs v září 2025 prošel 146 milionů výsledkových stránek a u lokálních dotazů našel AI odpověď v 7,9 % případů. Whitespark u dotazů na typ místního podniku naměřil 68 %. Liší se, co každý z nich měří: Ahrefs bere velký automatický vzorek, Whitespark malý ruční výběr z USA a z oborů služeb. Odhady se zatím rozcházejí a česká čísla z nich nevyčtete.',
+          'Pomáhá taky konkrétnost. Na obsahových webech, které spravuju, vyrostl obsah s cenou a otevírací dobou meziročně o 12 %. U obecných průvodců to bylo naopak.',
           'Profil a texty na webu navíc nezmizí v den, kdy přestanete platit reklamu. Bez péče ale zestárnou: otevírací doba přes svátky, zrušená služba nebo starý telefon udělají škodu rychle.',
         ],
       },
@@ -71,16 +72,16 @@ export const guides: Guide[] = [
         title: 'Co lokální SEO neudělá',
         paragraphs: [
           'Není zdarma. Buď na něj padne váš čas, nebo cizí faktura. Tvrzení, že „lokální SEO vás nic nestojí“, platí jen tam, kde si svou hodinu nepočítáte.',
-          'Nenahradí reklamu, když potřebujete poptávku hned. Profil a obsah se usazují v týdnech a měsících, kampaň běží od zítřka. Rozumné bývá obojí, jen s jiným úkolem.',
-          'A u části dotazů klik nepřijde vůbec. Whitespark naměřil u hybridních dotazů, kde se k místu přidá zodpověditelná otázka, AI odpověď až v 97 % případů. Google navíc 18. září 2026 rozšířil v Evropském hospodářském prostoru jednotky agregátorů a dodavatelů i na dotazy na místní podniky, takže nad výsledky firem může stát katalog. Nedopadá to na každý místní dotaz, ochrana místního záměru ale slábne.',
+          'Nenahradí reklamu, když potřebujete poptávku hned. Profil a obsah se usazují v týdnech a měsících, kampaň běží od zítřka.',
+          'A u části dotazů klik nepřijde vůbec. U hybridních dotazů, kde se k místu přidá zodpověditelná otázka, naměřil Whitespark AI odpověď až v 97 % případů. Google navíc 18. září 2026 uvedl v dokumentaci, že jednotky agregátorů a dodavatelů v Evropském hospodářském prostoru rozšiřuje i na dotazy na místní podniky, takže se do výsledků dostávají i katalogy. Nedopadá to na každý místní dotaz, ochrana místního záměru ale slábne.',
         ],
       },
       {
         id: 'seznam-a-firmy',
-        title: 'Seznam a Firmy.cz do plánu patří',
+        title: 'Jaký podíl má Seznam a proč Firmy.cz vyplnit',
         paragraphs: [
-          'Lokální SEO se v českých textech řeší skoro výhradně jako věc Googlu. Seznam ale drží část trhu a jeho katalog Firmy.cz je samostatný zápis, který za vás nikdo nevyplní.',
-          'Čísla níž jsem 7. 12. 2026 opsala přímo z přehledu StatCounter Global Stats pro Česko. StatCounter počítá prokliky z vyhledávačů na webech, které mají jeho měřicí kód, ne počet zadaných dotazů. Podíl se navíc mezi měsíci hýbe, takže ho berte jako poměr, ne jako konstantu.',
+          'Lokální SEO se neřeší jen na Googlu. Seznam drží část trhu a jeho katalog Firmy.cz je samostatný zápis, který za vás nikdo nevyplní.',
+          'StatCounter počítá prokliky z vyhledávačů na webech, které mají jeho měřicí kód, ne počet zadaných dotazů. Podíl se navíc mezi měsíci hýbe.',
         ],
         table: {
           headers: ['Vyhledávač', 'Podíl v Česku, listopad 2026'],
@@ -96,34 +97,34 @@ export const guides: Guide[] = [
       },
       {
         id: 'firemni-profil',
-        title: 'Firemní profil na Googlu: co vyplnit',
+        title: 'Firemní profil na Googlu: co mít hotové',
         paragraphs: [
-          'Služba se dávno nejmenuje Google Moje firma. Dnes je to Firemní profil na Googlu a spravuje se z vyhledávání, z Map nebo na business.google.com. Nápověda Googlu jmenuje konkrétní položky, které na místní výsledky mají vliv. Nejsou překvapivé, jen je málokdo má hotové celé.',
+          'Služba se dávno nejmenuje Google Moje firma. Dnes je to Firemní profil na Googlu a spravuje se z vyhledávání, z Map nebo na business.google.com. Nápověda Googlu jmenuje konkrétní položky, které na místní výsledky mají vliv. Nejsou překvapivé, jen je málokdo má vyplněné všechny.',
         ],
         bullets: [
-          'Ověření firmy. Bez něj se profil ve výsledcích objevuje s menší pravděpodobností.',
+          'Ověření firmy. Dokud profil ověřený není, Google ho zákazníkům vůbec nezobrazuje.',
           'Úplná adresa u provozovny, kam lidé chodí, a oblast působení u výjezdových služeb.',
-          'Otevírací doba včetně zvláštní doby na svátky. Zavřeno 24. 12. patří do profilu, ne jen na dveře.',
+          'Otevírací doba včetně zvláštní doby na svátky. Zavřeno 24. 12. patří do profilu, ne jen na dveře.',
           'Kategorie firmy a atributy, například parkování nebo Wi-Fi.',
           'Fotky a videa toho, co nabízíte.',
           'Odpovědi na recenze. Google u faktoru významu zmiňuje počet recenzí i to, jak lidé firmu hodnotí.',
           'Produkty z kamenné prodejny. Tohle je jen pro maloobchod v podporovaných zemích, dostupnost si ověřte.',
         ],
-        links: [{ href: 'https://support.google.com/business/answer/17142585?hl=cs', label: 'Google: správa Firemního profilu pomocí webové aplikace Gemini' }],
       },
       {
         id: 'profil-v-gemini',
         title: 'Správa profilu v Gemini a její podmínky',
         paragraphs: [
-          'Nově se dá profil spravovat konverzačně ve webové aplikaci Gemini. Podle nápovědy Googlu takhle jde upravit otevírací dobu a kontakty, nechat si připravit koncept odpovědi na recenzi, shrnout témata z recenzí a dostat se ke statistikám včetně slov, kterými vás lidé našli.',
-          'Podmínky ale vyřadí dost lidí. Musíte být vlastník nebo správce jediného ověřeného profilu, přihlášení osobním účtem Google, ne pracovním ani školním, mít zapnutou Historii a pracovat na gemini.google.com. Kdo spravuje víc profilů, mezi ně nepatří. Pro jednu provozovnu je to úspora klikání, pro firmu s pěti pobočkami nebo pro agenturu zatím ne.',
+          'Nově se dá profil spravovat konverzačně ve webové aplikaci Gemini. Podle nápovědy Googlu takhle jde upravit otevírací dobu a kontakty, nechat si připravit koncept odpovědi na recenzi, shrnout témata z recenzí a dostat se ke statistikám včetně klíčových slov, kterými zákazníci firmu najdou.',
+          'Podmínky ale vyřadí dost lidí. Musíte být vlastník nebo správce jediného ověřeného profilu a starší 18 let, přihlásit se osobním účtem Google, ne pracovním ani školním, mít zapnutou Historii a pracovat na gemini.google.com. Kdo spravuje víc ověřených profilů, tuhle možnost nemá. Pro jednu provozovnu je to úspora klikání, pro firmu s pěti pobočkami nebo pro agenturu zatím ne.',
         ],
+        links: [{ href: 'https://support.google.com/business/answer/17142585?hl=cs', label: 'Google: správa Firemního profilu pomocí webové aplikace Gemini' }],
       },
       {
         id: 'jak-poznat-vysledek',
         title: 'Jak poznáte, že to funguje',
         paragraphs: [
-          'Pozice je u místních dotazů špatné měřítko. Mění se podle toho, odkud se člověk ptá, takže dva lidé uvidí na stejné slovo jiné pořadí. Měřte proto činy.',
+          'Pozice je u místních dotazů špatné měřítko. Mění se podle toho, odkud se člověk ptá, takže dva lidé uvidí na stejné slovo jiné pořadí. Sledujte proto, co lidé udělali.',
         ],
         bullets: [
           'Search Console: kliky a dotazy u stránek, které míří na místní poptávku. Porovnávejte stejně dlouhá období.',
@@ -136,11 +137,11 @@ export const guides: Guide[] = [
         id: 'cena',
         title: 'Kolik to stojí a čím začít',
         paragraphs: [
-          'U mě začíná jednorázový SEO audit na 5 000 Kč a průběžná SEO správa na 8 000 Kč měsíčně, hodinová sazba je 750 Kč. Jsou to orientační ceny „od“ platné k 7. 12. 2026. Konkrétní rozsah a cenu potvrzujeme před začátkem práce.',
-          'Když chcete začít sami, má smysl tohle pořadí: ověřit profil, srovnat adresu, telefon a otevírací dobu na webu, ve Firemním profilu a na Firmy.cz, doplnit kategorii a fotky, a teprve potom sahat na texty. Opravit rozporné údaje je krátká práce a bez ní ostatní úsilí stojí na písku.',
+          'U mě začíná jednorázový SEO audit na 5 000 Kč a průběžná SEO správa na 8 000 Kč měsíčně, hodinová sazba je 750 Kč. Jsou to orientační ceny „od“ platné k 7. 12. 2026. Konkrétní rozsah a cenu si potvrdíme před začátkem práce.',
+          'Když chcete začít sami, má smysl tohle pořadí: ověřit profil, srovnat adresu, telefon a otevírací dobu na webu, ve Firemním profilu a na Firmy.cz, doplnit kategorii a fotky, a teprve potom sahat na texty.',
         ],
         links: [
-          { href: '/sluzby/seo', label: 'SEO služby a audit u Linklady' },
+          { href: '/sluzby/seo', label: 'SEO služby: audit, analýza a průběžná péče' },
           { href: '/kontakt', label: 'Probrat lokální SEO pro vaši firmu' },
         ],
       },
@@ -148,8 +149,8 @@ export const guides: Guide[] = [
         id: 'zdroje',
         title: 'Odkud jsou čísla v článku',
         paragraphs: [
-          'Pravidla i podmínky jsem 7. 12. 2026 ověřila přímo v nápovědě Firemního profilu na Googlu, ne ze souhrnu vyhledávače. Podíly vyhledávačů jsou z přehledu StatCounter Global Stats pro Česko za listopad 2026, opsané téhož dne.',
-          'Čísla o AI odpovědích a místním panelu jsou z rozborů Ahrefs (září 2025, 146 milionů výsledků) a Whitespark (květen 2025, 540 ručně zadaných dotazů). Oba vzorky jsou zahraniční, v Česku tedy čekejte jiné hodnoty při stejném trendu. Rozšíření jednotek agregátorů v Evropském hospodářském prostoru na místní dotazy je změna v dokumentaci Google Search Central z 18. září 2026.',
+          'Pravidla i podmínky jsem 7. 12. 2026 ověřila přímo v nápovědě Firemního profilu na Googlu. Podíly vyhledávačů jsou z přehledu StatCounter Global Stats pro Česko za listopad 2026, opsané téhož dne.',
+          'Čísla o místním panelu a AI odpovědích jsou z rozborů Ahrefs (září 2025, 146 milionů výsledkových stránek) a Whitespark (květen 2025, 540 ručně zadaných dotazů v USA, obory služeb). Oba vzorky jsou zahraniční, česká čísla z nich nevyčtete. Rozšíření jednotek agregátorů a dodavatelů v Evropském hospodářském prostoru na dotazy na místní podniky je změna v dokumentaci Google Search Central z 18. září 2026.',
           'Údaj o 12% meziročním růstu obsahu s cenami a otevírací dobou je z mého vlastního měření na obsahových webech, které spravuju, a nevztahuje se k žádné klientské zakázce.',
         ],
         links: [{ href: 'https://gs.statcounter.com/search-engine-market-share/all/czech-republic', label: 'StatCounter Global Stats: podíl vyhledávačů v Česku' }],
