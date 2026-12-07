@@ -53,7 +53,7 @@ export default async function GuidePage({params}:Props) {
         </div>}
         {section.links?.map(link => <p key={link.href}><Link className="cf-text-link" href={link.href}>{link.label} ↗</Link></p>)}
       </section>)}
-      <section><h2>Navazující čtení a služby</h2><ul>{guide.related.map(link => <li key={link.href}><Link className="cf-text-link" href={link.href}>{link.label} ↗</Link></li>)}</ul><p>Autorka: <Link href="/o-mne" className="underline">Pavla Zimmermannová</Link>, SEO, tvorba webů a aplikací.</p><Link href="/kontakt" className="cf-button">{guide.ctaLabel ?? "Probrat vlastní projekt"} ↗</Link></section>
+      <section><h2>Navazující čtení a služby</h2><ul>{guide.related.map(link => <li key={link.href}><Link className="cf-text-link" href={link.href}>{link.label} ↗</Link></li>)}</ul><p>Autorka: <Link href="/o-mne" className="underline">Pavla Zimmermannová</Link>, SEO, tvorba webů a aplikací.</p><div className="cf-buttons"><Link href="/kontakt" className="cf-button">{guide.ctaLabel ?? "Probrat vlastní projekt"} ↗</Link></div></section>
     </article>
   </main><SiteFooter /></>
 }
