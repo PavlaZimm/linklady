@@ -39,11 +39,11 @@ it('blocks exhausted per-email and per-IP limits without calling Resend', async 
 })
 
 it('retries exactly the same content with the same idempotency key without double-counting', async () => {
-  const f = vi.fn(() => Promise.resolve(Response.json({ id: 'id' })))
+  const f = vi.fn((_url: string, _init?: { headers?: Record<string, string> }) => Promise.resolve(Response.json({ id: 'id' })))
   vi.stubGlobal('fetch', f)
   expect(await sendContactEmail(data, req)).toBe('accepted')
   expect(await sendContactEmail(data, req)).toBe('accepted')
-  expect(f.mock.calls[0][1].headers['Idempotency-Key']).toBe(f.mock.calls[1][1].headers['Idempotency-Key'])
+  expect(f.mock.calls[0]?.[1]?.headers?.['Idempotency-Key']).toBe(f.mock.calls[1]?.[1]?.headers?.['Idempotency-Key'])
 })
 
 it('rejects false upstream success', async () => {

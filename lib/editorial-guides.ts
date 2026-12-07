@@ -24,6 +24,132 @@ export type Guide = {
 export const guides: Guide[] = [
   ...aiGuides,
   {
+    slug: 'jak-psat-texty-eeat-ai',
+    title: 'Jak psát texty na web s AI podle E-E-A-T',
+    description: 'Jak psát texty na web s pomocí AI tak, aby obstály u čtenářů i v Googlu. Zásady E-E-A-T, rozdělení práce, modelové srovnání a časté mýty.',
+    topic: 'SEO',
+    date: '2026-12-07',
+    ctaLabel: 'Chci probrat texty a SEO',
+    intro: 'Otevřete AI nástroj, zadáte mu popis své firmy a za deset vteřin máte pět hladkých odstavců na stránku služeb nebo na blog. Text působí uhlazeně, jenže kdybyste v něm vyměnili název firmy, seděl by na dalších dvacet konkurentů. Právě v tomhle bodě rozhoduje, jestli stránka přivede poptávky, nebo zapadne.',
+    sections: [
+      {
+        id: 'co-vadi-googlu',
+        title: 'Co Googlu na AI textech skutečně vadí',
+        paragraphs: [
+          'Google samotné použití umělé inteligence nezakazuje. Ve své dokumentaci k AI obsahu opakovaně uvádí, že hodnotí užitečnost a kvalitu výsledného textu bez ohledu na to, jakým nástrojem vznikl.',
+          'Problém nastává jinde. Zásady proti spamu výslovně míří na takzvané hromadné zneužívání obsahu (scaled content abuse), tedy chrlění desítek či stovek zaměnitelných stránek jen kvůli pozicím ve vyhledávání. Nezáleží přitom, jestli takové texty vygenerovala AI, nebo je narychlo přepsal člověk.',
+          'Užitečnost obsahu navíc Google vyhodnocuje i za web jako celek. Když na firemní web nasypete dvacet prázdných článků bez vlastní zkušenosti a ověřených údajů, mohou stáhnout dolů i stránky, na kterých vám záleží.',
+        ],
+        links: [
+          { href: 'https://developers.google.com/search/blog/2023/02/google-search-and-ai-content', label: 'Google Search Central: postoj k obsahu generovanému AI' },
+          { href: 'https://developers.google.com/search/docs/essentials/spam-policies', label: 'Google Search Central: zásady týkající se spamu' },
+        ],
+      },
+      {
+        id: 'co-je-eeat',
+        title: 'Co znamená E-E-A-T v praxi',
+        paragraphs: [
+          'Zkratka E-E-A-T stojí za čtyřmi pojmy: zkušenost (Experience), odbornost (Expertise), autorita (Authoritativeness) a důvěryhodnost (Trustworthiness). Často se o ní mluví jako o skóre, které si na webu zapnete pluginem, ale v praxi takhle nefunguje.',
+          'Sám Google v nápovědě k užitečnému obsahu uvádí, že E-E-A-T není samostatný přímý hodnoticí faktor. Slouží jako vodítko pro lidské hodnotitele kvality i pro kombinaci automatických signálů. Největší váhu z celé čtveřice má důvěryhodnost: bez ní ostatní tři body nestačí.',
+        ],
+        table: {
+          headers: ['Pilíř', 'Co Google sleduje', 'Co doplníte na vlastní web'],
+          rows: [
+            ['Zkušenost (Experience)', 'Zda autor danou věc opravdu dělal, testoval nebo řešil v praxi', 'Vlastní postup, konkrétní příklady ze zakázek, reálné fotky práce nebo výstupy z nástrojů'],
+            ['Odbornost (Expertise)', 'Hloubku znalostí v tématu, zvlášť u financí, práva a zdraví', 'Přesné pojmy bez vaty, uvedené meze řešení a odkazy na oficiální podklady'],
+            ['Autorita (Authoritativeness)', 'Zda autora nebo web ostatní berou jako spolehlivý zdroj v oboru', 'Podepsané články, stránka O mně s praxí, zmínky a odkazy z oborových webů'],
+            ['Důvěryhodnost (Trustworthiness)', 'Přesnost údajů, poctivost a průhlednost webu', 'Kontakty s IČO, ověřená fakta se zdroji, jasné ceny a reálné recenze zákazníků'],
+          ],
+        },
+        links: [{ href: 'https://developers.google.com/search/docs/fundamentals/creating-helpful-content', label: 'Google Search Central: tvorba užitečného a spolehlivého obsahu' }],
+      },
+      {
+        id: 'kdo-jak-proc',
+        title: 'Tři otázky před vydáním: kdo, jak a proč',
+        paragraphs: [
+          'Když si nejste jistí, jestli text obstojí, projděte tři otázky přímo z dokumentace Googlu: kdo text napsal, jak vznikl a proč na webu je. Zabere to pět minut a odhalí to slabá místa dřív, než stránku zveřejníte.',
+        ],
+        bullets: [
+          'Kdo za textem stojí. Má článek konkrétního autora s proklikem na jeho profil, nebo je pod ním anonymní „Redakce“? U firemního webu chce čtenář vědět, kdo mu radí a jakou má praxi.',
+          'Jak obsah vznikl. Jsou v něm vlastní měření, ceny, postup z vaší firmy, nebo jde o shrnutí prvních tří výsledků z vyhledávání? Pokud si pomáháte AI, někdo musí ověřit každé číslo i tvrzení.',
+          'Proč stránka vznikla. Pomáhá člověku rozhodnout se, objednat službu nebo vyřešit konkrétní úkol, anebo vznikla jen proto, že nástroj na klíčová slova ukázal vysokou hledanost?',
+        ],
+      },
+      {
+        id: 'rozdeleni-prace',
+        title: 'Jak si práci s AI rozdělit',
+        paragraphs: [
+          'Kolik z toho zvládnete sami? U většiny menších firem skoro všechno, když si předem rozdělíte, co patří do AI a co zůstává u vás. AI totiž funguje jako jazykový model, který odhaduje pravděpodobné pokračování věty. Neví, kolik u vás stojí výjezd, kde děláte nejčastější opravy ani co zákazníky u konkurence štve.',
+          'Při psaní vlastních článků i klientských podkladů používám AI jako pomocníka na přípravu, ne jako náhradu za odborníka. Nejprve posbírám data z Search Console a oficiálních zdrojů, teprve potom nechávám model navrhnout varianty struktury nebo si s ním vyjasňuju slepá místa v argumentaci.',
+        ],
+        table: {
+          headers: ['Krok přípravy', 'Kde AI pomůže', 'Co musí zůstat u člověka'],
+          rows: [
+            ['Námět a zadání', 'Sesbírá možné podotázky a navrhne kostru nadpisů', 'Výběr tématu podle poptávek zákazníků a dat z Search Console'],
+            ['Fakta a čísla', 'Pomůže najít, co je potřeba ověřit v primárních zdrojích', 'Otevření zdrojové stránky, kontrola dat, cen a platnosti'],
+            ['Samotný text', 'Připraví hrubou verzi nebo pomůže rozbít dlouhou větu', 'Vlastní zkušenost, příklady z praxe, přiznané limity a hlas firmy'],
+            ['Kontrola před vydáním', 'Upozorní na překlepy, opakující se slova a délku titulku', 'Faktická revize, kontrola interních odkazů a schválení výsledku'],
+          ],
+        },
+      },
+      {
+        id: 'modelove-srovnani',
+        title: 'Modelový příklad: obecný text vs. konkrétní verze',
+        paragraphs: [
+          'Následující srovnání je modelový příklad pro fiktivní elektrikářskou firmu, nikoli popis konkrétní zakázky Linklady. Ukazuje rozdíl mezi větami, které běžně vypadnou ze základního promptu, a textem, který zákazníkovi i vyhledávači řekne něco použitelného.',
+        ],
+        table: {
+          headers: ['Část stránky', 'Obecný výstup z AI', 'Konkrétní verze z praxe (modelový příklad)'],
+          rows: [
+            ['Úvod služby', 'Nabízíme komplexní a kvalitní elektroinstalační služby na míru pro domácnosti i firmy s důrazem na spokojenost.', 'Dělám rozvody v bytech, rodinných domech a menších provozech v Bílině, Teplicích a okolí do 30 km.'],
+            ['Cena a rozsah', 'Ceny se odvíjejí od náročnosti projektu, neváhejte nás kontaktovat pro nezávaznou kalkulaci.', 'Výjezd a první hodina práce stojí 950 Kč, revize bytu 2+1 začíná na 2 800 Kč. Přesný rozpočet posílám předem po prohlídce.'],
+            ['Omezení služby', 'V obecném textu obvykle chybí.', 'Havarijní výjezdy v noci a o víkendech nedělám. Na běžnou rekonstrukci rozvodů mám termíny za dva až tři týdny.'],
+          ],
+        },
+      },
+      {
+        id: 'myty-a-limity',
+        title: 'Časté mýty a co samotný text nezachrání',
+        paragraphs: [
+          'Kolem psaní pro Google a AI vyhledávače koluje několik rad, které znějí technicky, ale v dokumentaci Googlu nemají oporu. Vyplatí se je rozlišit dřív, než do nich dáte čas nebo peníze.',
+          'Tohle se neříká rádo, ale sebelepší článek nezachrání web, na kterém chybí jasná nabídka, kontakty nebo funkční formulář. Stejně tak vám E-E-A-T nepomůže u dotazů, kde Google odpoví jedním slovem rovnou ve výsledcích a člověk na žádný web neklikne.',
+        ],
+        bullets: [
+          'Soubor llms.txt pro Google nepotřebujete. Dokumentace Google Search Central k AI funkcím výslovně uvádí, že pro zobrazení v AI Overviews a AI Mode nejsou potřeba žádné speciální AI soubory ani zvláštní značení. Platí běžná indexovatelnost a srozumitelný obsah.',
+          'Přepisování data publikace bez změny obsahu škodí. Google se v nápovědě k užitečnému obsahu přímo ptá, zda měníte datum stránky jen kvůli dojmu čerstvosti. Viditelné datum posouvejte jen při skutečné věcné úpravě.',
+          'Delší text neznamená lepší pozici. Nafouknout článek obecnými frázemi, aby měl přes dva tisíce slov, čtenáři nepomůže a AI výstup se z něj pozná po prvním odstavci.',
+          'Strukturovaná data sama o sobě pozice nezvednou. Schéma Article nebo Person pomáhá vyhledávačům správně přečíst autora a vazby na webu, ale nenahradí chybějící obsah ani důvěryhodnost.',
+        ],
+        links: [{ href: 'https://developers.google.com/search/docs/appearance/ai-features', label: 'Google Search Central: AI funkce ve vyhledávání a váš web' }],
+      },
+      {
+        id: 'mereni-a-cena',
+        title: 'Jak poznáte výsledek a kolik stojí pomoc',
+        paragraphs: [
+          'Jak poznáte, že úprava textů zabrala? Ne podle jednoho zkontrolovaného slova v anonymním okně. Po dvou až čtyřech týdnech otevřete Search Console a sledujte u konkrétní stránky kliknutí a skutečné dotazy, na které se zobrazuje. Samotná zobrazení bez kliků a poptávek nejsou výsledek.',
+          'Pokud si nejste jistí, kde začít, pomůžu vám projít stávající stránky nebo nastavit postup psaní pro váš web. Jednorázový SEO audit u mě začíná na 5 000 Kč, průběžná SEO správa na 8 000 Kč měsíčně a hodinová sazba na konzultace nebo redakční úpravy je 750 Kč/h. Jde o orientační ceny „od“ platné k 7. 12. 2026; přesný rozsah a cenu vždy potvrdím před zahájením práce.',
+        ],
+        links: [
+          { href: '/sluzby/seo', label: 'SEO služby: audit, analýza a průběžná péče' },
+          { href: '/kontakt', label: 'Probrat texty a SEO pro váš web' },
+        ],
+      },
+      {
+        id: 'zdroje',
+        title: 'Odkud jsou pravidla v článku',
+        paragraphs: [
+          'Všechna pravidla o E-E-A-T, hodnocení AI obsahu, zásadách proti hromadnému zneužívání obsahu a požadavcích pro AI funkce jsem 7. 12. 2026 ověřila přímo v dokumentaci Google Search Central. Odkazy na jednotlivé dokumenty najdete u příslušných kapitol výše.',
+          'Srovnání textů pro elektrikářskou firmu je modelový příklad a nepopisuje skutečnou realizaci ani doložené výsledky konkrétního klienta.',
+        ],
+      },
+    ],
+    related: [
+      { href: '/sluzby/seo', label: 'SEO služby: audit, analýza a průběžná péče' },
+      { href: '/blog/lokalni-seo', label: 'Lokální SEO: co firmě přinese a kolik stojí' },
+      { href: '/blog/analyza-klicovych-slov', label: 'Analýza klíčových slov: od dotazů ke stránkám' },
+    ],
+  },
+  {
     slug: 'lokalni-seo',
     title: 'Lokální SEO: co firmě přinese a kolik stojí',
     description: 'Lokální SEO v praxi: z čeho Google skládá místní výsledky, co zvládnete sami, co stojí odborná pomoc a jak výsledek poznáte v Search Console.',
@@ -464,6 +590,6 @@ export const guides: Guide[] = [
         links: [{ href: '/kontakt', label: 'Probrat analýzu pro váš web' }],
       },
     ],
-    related: [{ href: '/sluzby/seo', label: 'SEO a analýza webu' }, { href: '/blog/co-obsahuje-seo-audit', label: 'Co obsahuje SEO audit' }, { href: '/blog/kolik-stoji-webove-stranky', label: 'Kolik stojí webové stránky' }],
+    related: [{ href: '/sluzby/seo', label: 'SEO a analýza webu' }, { href: '/blog/jak-psat-texty-eeat-ai', label: 'Jak psát texty na web s AI podle E-E-A-T' }, { href: '/blog/co-obsahuje-seo-audit', label: 'Co obsahuje SEO audit' }],
   },
 ];
