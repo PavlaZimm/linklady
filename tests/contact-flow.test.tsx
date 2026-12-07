@@ -6,21 +6,22 @@ import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/re
 import ContactForm from '../components/contact-form'
 import { POST } from '../app/api/poptavka/route'
 import { ANALYTICS_CONSENT_KEY } from '../lib/analytics-consent'
+import { resetContactRateLimits } from '../lib/contact-resend'
 
 // The only external boundaries are mocked. The component, route, validation,
-// rate-limit request, Resend adapter and event/consent helper are real code.
+// rate limiter, Resend adapter and event/consent helper are real code.
 vi.mock('convex/browser', () => ({ ConvexHttpClient: vi.fn(() => { throw new Error('Unexpected database access') }) }))
 vi.mock('next/link', () => ({ default: ({children, ...props}: React.ComponentProps<'a'>) => <a {...props}>{children}</a> }))
 const gtag = vi.fn()
 let provider: () => Promise<Response>
-let limit: number
 let requests: {url: string; options?: RequestInit}[]
 function consent(accepted: boolean) {
  localStorage.setItem(ANALYTICS_CONSENT_KEY,JSON.stringify({accepted,savedAt:Date.now()}))
 }
 beforeEach(() => {
- requests=[];limit=1;provider=async()=>Response.json({id:'simulated-provider-receipt'})
- vi.stubEnv('RESEND_API_KEY','test-only');vi.stubEnv('UPSTASH_REDIS_REST_URL','https://redis.example');vi.stubEnv('UPSTASH_REDIS_REST_TOKEN','test-only');vi.stubEnv('VERCEL','1')
+ resetContactRateLimits()
+ requests=[];provider=async()=>Response.json({id:'simulated-provider-receipt'})
+ vi.stubEnv('RESEND_API_KEY','test-only');vi.stubEnv('VERCEL','1')
  Object.assign(window,{gtag});consent(true)
  vi.stubGlobal('fetch',vi.fn(async (url: string, options?: RequestInit) => {
   requests.push({url,options})
@@ -30,7 +31,6 @@ beforeEach(() => {
    const {signal: _clientSignal, ...serverOptions}=options ?? {}
    return POST(new Request('https://www.linklady.cz/api/poptavka',{...serverOptions,headers:{'Content-Type':'application/json',origin:'https://www.linklady.cz','x-vercel-forwarded-for':'192.0.2.1'}}))
   }
-  if(url==='https://redis.example') return Response.json({result:limit})
   if(url==='https://api.resend.com/emails') return provider()
   throw new Error('Unexpected network access')
  }))
@@ -78,7 +78,12 @@ it.each([Response.json({id:'ignored'},{status:503}),Response.json({ok:true})])('
  expect(screen.getByLabelText('E-mail *')).toHaveProperty('value','test@example.com')
 })
 it('rejects exhausted limits without sending and preserves the form',async()=>{
- limit=0;fireEvent.submit(fill());await screen.findByRole('alert')
+ for(let i=0;i<5;i++){
+  const res=await POST(new Request('https://www.linklady.cz/api/poptavka',{method:'POST',headers:{'Content-Type':'application/json',origin:'https://www.linklady.cz','x-vercel-forwarded-for':'192.0.2.1'},body:JSON.stringify({name:'Test',email:'test@example.com',subject:'SEO',message:`Zpráva ${i}`,requestId:`00000000-0000-4000-8000-00000000000${i}`})}))
+  expect(res.status).toBe(200)
+ }
+ requests=[]
+ fireEvent.submit(fill());await screen.findByRole('alert')
  expect(screen.getByRole('alert').textContent).toContain('limitu')
  expect(requests.some(r=>r.url.includes('resend.com'))).toBe(false);expect(leads()).toHaveLength(0)
 })
