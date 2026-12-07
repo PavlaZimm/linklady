@@ -51,6 +51,7 @@ export const guides: Guide[] = [
         paragraphs: [
           'Zkratka E-E-A-T stojí za čtyřmi pojmy: zkušenost (Experience), odbornost (Expertise), autorita (Authoritativeness) a důvěryhodnost (Trustworthiness). Často se o ní mluví jako o skóre, které si na webu zapnete pluginem, ale v praxi takhle nefunguje.',
           'Sám Google v nápovědě k užitečnému obsahu uvádí, že E-E-A-T není samostatný přímý hodnoticí faktor. Slouží jako vodítko pro lidské hodnotitele kvality i pro kombinaci automatických signálů. Největší váhu z celé čtveřice má důvěryhodnost: bez ní ostatní tři body nestačí.',
+          'Zvlášť přísně se kvalita posuzuje u témat, která mohou ovlivnit zdraví, peníze, právo nebo bezpečnost čtenáře (takzvaná oblast YMYL). Pokud píšete v takovém oboru, AI text nestačí jen jazykově učesat, musí ho věcně zkontrolovat člověk s reálnou praxí v dané profesi.',
         ],
         table: {
           headers: ['Pilíř', 'Co Google sleduje', 'Co doplníte na vlastní web'],
@@ -73,6 +74,7 @@ export const guides: Guide[] = [
           'Kdo za textem stojí. Má článek konkrétního autora s proklikem na jeho profil, nebo je pod ním anonymní „Redakce“? U firemního webu chce čtenář vědět, kdo mu radí a jakou má praxi.',
           'Jak obsah vznikl. Jsou v něm vlastní měření, ceny, postup z vaší firmy, nebo jde o shrnutí prvních tří výsledků z vyhledávání? Pokud si pomáháte AI, někdo musí ověřit každé číslo i tvrzení.',
           'Proč stránka vznikla. Pomáhá člověku rozhodnout se, objednat službu nebo vyřešit konkrétní úkol, anebo vznikla jen proto, že nástroj na klíčová slova ukázal vysokou hledanost?',
+          'Odkud jsou údaje a kam stránka vede. Každé cizí číslo má primární zdroj s datem ověření a článek přirozeně odkazuje na související službu nebo další návody na webu.',
         ],
       },
       {
@@ -120,7 +122,7 @@ export const guides: Guide[] = [
           'Delší text neznamená lepší pozici. Nafouknout článek obecnými frázemi, aby měl přes dva tisíce slov, čtenáři nepomůže a AI výstup se z něj pozná po prvním odstavci.',
           'Strukturovaná data sama o sobě pozice nezvednou. Schéma Article nebo Person pomáhá vyhledávačům správně přečíst autora a vazby na webu, ale nenahradí chybějící obsah ani důvěryhodnost.',
         ],
-        links: [{ href: 'https://developers.google.com/search/docs/appearance/ai-features', label: 'Google Search Central: AI funkce ve vyhledávání a váš web' }],
+        links: [{ href: 'https://developers.google.com/search/docs/fundamentals/ai-optimization-guide', label: 'Google Search Central: AI funkce ve vyhledávání a váš web' }],
       },
       {
         id: 'mereni-a-cena',
