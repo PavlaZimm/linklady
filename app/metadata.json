@@ -165,10 +165,10 @@
       "url": "https://www.linklady.cz/automatizace",
       "images": [
         {
-          "url": "/profile.jpg",
-          "width": 665,
-          "height": 1000,
-          "alt": "Automatizace procesů pro firmy: Make.com a n8n workflow"
+          "url": "/blog/automatizace.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "Ilustrační schéma automatizace: opakovaná ruční práce, propojení aplikací podle pravidel a ušetřený čas v barvách LinkLady."
         }
       ]
     }
@@ -229,10 +229,10 @@
       "url": "https://www.linklady.cz/vibecoding",
       "images": [
         {
-          "url": "/profile.jpg",
-          "width": 665,
-          "height": 1000,
-          "alt": "Vibecoding: školení tvorby aplikací pomocí AI nástrojů"
+          "url": "/blog/vibecoding.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "Ilustrační schéma vibecodingu: zadání aplikace, návrh kódu s AI a kontrola člověkem včetně testů a bezpečnosti v barvách LinkLady."
         }
       ]
     }
@@ -287,10 +287,10 @@
       "url": "https://www.linklady.cz/ai-agent",
       "images": [
         {
-          "url": "/profile.jpg",
-          "width": 665,
-          "height": 1000,
-          "alt": "AI agent: průvodce od Pavly Zimmermannové"
+          "url": "/blog/ai-agent.webp",
+          "width": 1200,
+          "height": 630,
+          "alt": "Ilustrační schéma AI agenta: zadaný úkol a pravidla, agent s omezeným přístupem a kontrola člověkem v barvách LinkLady."
         }
       ]
     }

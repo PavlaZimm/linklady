@@ -9,6 +9,8 @@ export type Guide = {
   heroAlt?: string;
   ctaLabel?: string;
   date: string;
+  /** Datum poslední podstatné obsahové změny (ne jen stylistické úpravy). */
+  updated?: string;
   intro: string;
   sections: {
     id: string;
@@ -29,6 +31,8 @@ export const guides: Guide[] = [
     description: 'Jak optimalizovat vstupní stránky webu pro Google i AI vyhledávání (GEO): titulky, popisky, nadpisy, odkazy, obrázky, Open Graph a co dnes už neplatí.',
     topic: 'SEO',
     date: '2026-12-07',
+    heroImage: '/blog/seo-optimalizace-webu.webp',
+    heroAlt: 'Ilustrační schéma optimalizace stránky: titulek a meta popisek, nadpisy a odkazy, obrázky a strukturovaná data v barvách LinkLady.',
     ctaLabel: 'Chci probrat SEO a GEO pro svůj web',
     intro: 'Máte hotový firemní web, na počítači i mobilu vypadá slušně, ale z Googlu ani z AI odpovědí skoro nikdo nechodí. Dobrá SEO a GEO optimalizace nezačíná chrlěním článků, ale správně postavenými vstupními stránkami. Níže máte přehled všech prvků, které Google a AI vyhledávače čtou, ověřený proti aktuální dokumentaci Googlu k prosinci 2026.',
     sections: [
@@ -143,6 +147,8 @@ export const guides: Guide[] = [
     description: 'Praktický postup, jak získat recenze do Firemního profilu na Googlu: přímý odkaz, modelový text prosby, pravidla Googlu proti manipulaci a odpovědi.',
     topic: 'SEO',
     date: '2026-12-07',
+    heroImage: '/blog/jak-ziskat-recenze-na-google.webp',
+    heroAlt: 'Ilustrační schéma získávání recenzí: dokončená zakázka, prosba s přímým odkazem a odpověď ve Firemním profilu v barvách LinkLady.',
     ctaLabel: 'Chci probrat lokální SEO a profil',
     intro: 'Zákazník si hledá kadeřnictví, účetní nebo servis ve svém městě a ještě před samotnými weby na něj v Googlu vyskočí mapa se třemi firmami. Vedle dvou svítí hvězdičky a desítky hodnocení, u třetí stojí „Žádné recenze“. Dokud tam tenhle popisek zůstane, i dobrý web ztrácí kliky zbytečně.',
     sections: [
@@ -243,6 +249,8 @@ export const guides: Guide[] = [
     description: 'Jak psát texty na web s pomocí AI tak, aby obstály u čtenářů i v Googlu. Zásady E-E-A-T, rozdělení práce, modelové srovnání a časté mýty.',
     topic: 'SEO',
     date: '2026-12-07',
+    heroImage: '/blog/jak-psat-texty-eeat-ai.webp',
+    heroAlt: 'Ilustrační schéma psaní s AI: vlastní zkušenost, návrh od AI a kontrola autorky podle otázek kdo, jak a proč v barvách LinkLady.',
     ctaLabel: 'Chci probrat texty a SEO',
     intro: 'Otevřete AI nástroj, zadáte mu popis své firmy a za deset vteřin máte pět hladkých odstavců na stránku služeb nebo na blog. Text působí uhlazeně, jenže kdybyste v něm vyměnili název firmy, seděl by na dalších dvacet konkurentů. Právě v tomhle bodě rozhoduje, jestli stránka přivede poptávky, nebo zapadne.',
     sections: [
@@ -371,6 +379,8 @@ export const guides: Guide[] = [
     description: 'Lokální SEO v praxi: z čeho Google skládá místní výsledky, co zvládnete sami, co stojí odborná pomoc a jak výsledek poznáte v Search Console.',
     topic: 'SEO',
     date: '2026-12-07',
+    heroImage: '/blog/lokalni-seo.webp',
+    heroAlt: 'Ilustrační schéma lokálního SEO: firemní profil, místní vyhledávání v mapách a výsledky v podobě telefonátů a poptávek v barvách LinkLady.',
     ctaLabel: 'Chci probrat lokální SEO',
     intro: 'Lokální SEO je práce na tom, aby Google nabídl vaši firmu člověku, který hledá službu ve svém okolí. Sám Google v nápovědě uvádí, že místní výsledky staví na relevanci, vzdálenosti a významu firmy. Z toho plyne i to, co od lokálního SEO čekat můžete a co ne.',
     sections: [
@@ -510,6 +520,8 @@ export const guides: Guide[] = [
     description: 'Jak připravit reporting a vlastní dashboard: výběr ukazatelů, datové zdroje, aktualizace a zadání. S modelovým příkladem přehledu pro malou agenturu.',
     topic: 'Weby',
     date: '2026-10-31',
+    heroImage: '/blog/reporting-a-dashboard.webp',
+    heroAlt: 'Ilustrační schéma reportingu: otázka, data z měřicích nástrojů a dashboard s klíčovými ukazateli v barvách LinkLady.',
     intro: 'Můžete mít dashboard plný grafů a přesto nevědět, co máte ve firmě udělat dál. Dobrý reporting proto začíná otázkou, na kterou potřebujete odpověď. Teprve potom vybíráte čísla, jejich zdroje a podobu přehledu. Ukážu, jak si v tom udělat pořádek.',
     sections: [
       {
@@ -589,6 +601,9 @@ export const guides: Guide[] = [
     description: 'Orientační ceny webů Linklady, porovnání nabídek a rozpočet na provoz. Co si ověřit před objednávkou a které náklady čekat další rok.',
     topic: 'Weby',
     date: '2026-10-16',
+    updated: '2026-11-23',
+    heroImage: '/blog/kolik-stoji-webove-stranky.webp',
+    heroAlt: 'Ilustrační schéma rozpočtu na web: zadání, nacenění práce a orientační ceny webu a e-shopu v barvách LinkLady.',
     intro: 'U Linklady začíná jednoduchý web na 9 000 Kč, firemní web na 25 000 Kč a e-shop na 40 000 Kč. Jsou to orientační ceny „od“, potvrzené k 16. říjnu 2026. Konečná nabídka závisí na rozsahu. Před porovnáním cen si proto napište, co má dodavatel za danou částku skutečně odevzdat.',
     sections: [
       {
@@ -663,6 +678,8 @@ export const guides: Guide[] = [
     description: 'Připravte zadání webu s použitelným vzorem. Ujasněte si obsah, rozpočet, přesun starých URL a konkrétní podmínky pro kontrolu hotového webu.',
     topic: 'Weby',
     date: '2026-10-16',
+    heroImage: '/blog/zadani-webu.webp',
+    heroAlt: 'Ilustrační schéma zadání webu: zákazník a cíl, podklady a inspirace, kontrola při předání v barvách LinkLady.',
     intro: 'Zadání nového webu nemusí mít dvacet stránek. Mělo by ale jasně říkat, pro koho web vzniká, co na něm návštěvník potřebuje udělat a co od dodavatele očekáváte. Stačí začít společným dokumentem. Technologie můžete vybrat později; cíle, obsah a odpovědnosti si ujasněte už před naceněním.',
     sections: [
       {
@@ -737,6 +754,8 @@ export const guides: Guide[] = [
     description: 'Jak převést analýzu klíčových slov do struktury webu a plánu obsahu. Konkrétní mapování služeb a článků na příkladu Linklady.',
     topic: 'SEO',
     date: '2026-10-16',
+    heroImage: '/blog/analyza-klicovych-slov.webp',
+    heroAlt: 'Ilustrační schéma analýzy klíčových slov: nabídka firmy, roztřídění dotazů a mapa stránek webu v barvách LinkLady.',
     intro: 'Zákazník často hledá službu jinými slovy, než používáte na webu vy. Analýza klíčových slov pomůže zjistit, na co se lidé ptají a které stránky jim mají odpovědět. Nestačí ale tabulka hledaných výrazů. Důležité je přiřadit témata ke konkrétním URL a rozhodnout, co na webu upravit, doplnit nebo zatím nechat být.',
     sections: [
       {

@@ -5,6 +5,8 @@ import type { Metadata } from 'next'
 import JsonLd from '@/components/json-ld'
 import SiteFooter from '@/components/site-footer'
 import { getPageMetadata } from '@/lib/page-metadata'
+import ArticleHeroImage from '@/components/article-hero-image'
+import { blogImages } from '@/lib/blog-images'
 
 export const metadata: Metadata = getPageMetadata('/vibecoding')
 
@@ -89,6 +91,10 @@ export default function VibecodingPage() {
               </Link></div>
         </div>
       </header>
+
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-16">
+        <ArticleHeroImage src={blogImages.vibecoding.src} alt={blogImages.vibecoding.alt} className="" />
+      </div>
 
       {/* Co je vibecoding */}
       <section id="co-je-vibecoding" className="py-24 bg-gradient-to-br from-gray-50 to-purple-50/30">

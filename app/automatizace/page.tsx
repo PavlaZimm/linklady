@@ -5,6 +5,8 @@ import type { Metadata } from 'next'
 import JsonLd from '@/components/json-ld'
 import SiteFooter from '@/components/site-footer'
 import { getPageMetadata } from '@/lib/page-metadata'
+import ArticleHeroImage from '@/components/article-hero-image'
+import { blogImages } from '@/lib/blog-images'
 
 export const metadata: Metadata = getPageMetadata('/automatizace')
 
@@ -93,6 +95,7 @@ export default function AutomatizacePage() {
       {/* Article Content */}
       <article className="py-16">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <ArticleHeroImage src={blogImages['automatizace'].src} alt={blogImages['automatizace'].alt} />
 
           <p className="text-lg text-gray-700 leading-relaxed mb-8">
             Přepisování dat z formulářů do tabulky, posílání e-mailů novým zákazníkům a kopírování faktur do účetního systému zabere jednotlivě pár minut. Pokud se úkoly opakují každý den, nasčítají se hodiny práce.
