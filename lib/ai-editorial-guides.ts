@@ -4,6 +4,217 @@ import type { Guide } from './editorial-guides'
 // nikoli automaticky potvrzené funkce autorčina lokálního nástroje.
 export const aiGuides: Guide[] = [
   {
+    slug: 'nano-banana-3',
+    title: 'Nano Banana 3: úprava jednoho objektu na obrázku v Gemini',
+    description: 'Co umí Nano Banana 3 od Googlu: výběr a úprava jednoho objektu, vrstvy, průhledné pozadí a barvy podle HEX kódu. Kde ho najdete a na co si dát pozor.',
+    topic: 'AI',
+    date: '2026-12-09',
+    heroImage: '/blog/nano-banana-3.svg',
+    heroAlt: 'Ilustrační schéma úpravy obrázku s AI: výběr jednoho objektu, změna barvy podle HEX kódu a rozložení do vrstev v barvách LinkLady.',
+    ctaLabel: 'Chci zapojit AI do tvorby obsahu',
+    intro: 'Necháte si v Gemini vygenerovat obrázek k příspěvku a skoro všechno sedí. Jen hrnek v ruce má špatnou barvu a nápis na ceduli je s chybou. Dosud to obvykle znamenalo generovat znovu a doufat, že se nerozbije zbytek scény. Google 8. 12. 2026 vydal Nano Banana 3, který míří právě na tenhle problém: vyberete jednu věc na obrázku a změníte jen ji.',
+    sections: [
+      {
+        id: 'co-je-nano-banana-3',
+        title: 'Co je Nano Banana 3 a čím se liší od předchozích verzí',
+        paragraphs: [
+          'Nano Banana je přezdívka obrazového modelu v Gemini, tedy části, která kreslí a upravuje obrázky. Verze Pro vyšla v listopadu 2025 a soustředila se hlavně na kvalitu a čitelný text v obrázcích. Trojka posouvá důraz jinam: od generování celého obrázku k přesným úpravám po malých krocích.',
+          'Google ho ve svém oznámení označuje za svůj nejpřesnější obrazový model. Prakticky to znamená, že model lépe rozpozná jednotlivé objekty na obrázku a umí s nimi pracovat zvlášť.',
+        ],
+      },
+      {
+        id: 'uprava-jednoho-objektu',
+        title: 'Úprava jednoho objektu bez překreslení celé scény',
+        paragraphs: [
+          'V podporovaných aplikacích, například v Gemini, označíte objekt, který chcete změnit: klepnete na něj, obtáhnete ho tahem prstu nebo ho popíšete slovy. Model pak upraví jen vybranou část a zbytek scény nechá být. Gemini k tomu dostalo nové editační prostředí, které objekty na obrázku samo najde a nabídne k výběru.',
+          'Už nemusíte generovat celý obrázek znovu jen proto, že se vám nelíbí jedna drobnost. A to je pro tvorbu obsahu zásadní. Oprava jedné drobnosti už nemusí znamenat další várku pokusů.',
+        ],
+      },
+      {
+        id: 'co-dalsiho-umi',
+        title: 'Co dalšího Nano Banana 3 přináší',
+        paragraphs: [
+          'Kromě výběru objektů Google uvádí několik funkcí, které se hodí hlavně při práci na webu a sociálních sítích:',
+        ],
+        bullets: [
+          'Rozložení obrázku do vrstev: pozadí, objekty a text zvlášť. Model doplní i to, co bylo za objektem schované.',
+          'Průhledné pozadí: samolepky, ikony a loga, případně odstranění pozadí z hotového obrázku.',
+          'Barvy podle HEX kódu a styl písma podle názvu fontu, což se hodí pro barvy značky.',
+          'Export do SVG s upravitelným textem, zatím v API a v nástroji Google Flow.',
+          'Stejná postava nebo produkt napříč více obrázky a jednotný styl podle několika referenčních obrázků.',
+          'Úpravy v několika krocích za sebou, při kterých se předchozí změny neztrácejí.',
+          'Lepší text v obrázcích včetně překladu nápisů v hotové grafice.',
+          'Výstup v rozlišení 1K a 2K s možností zvětšení až na 4K a 8K.',
+        ],
+        links: [{ href: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/', label: 'Google: oznámení Nano Banana 3' }],
+      },
+      {
+        id: 'kde-ho-najdete',
+        title: 'Kde Nano Banana 3 najdete a kolik stojí',
+        paragraphs: [
+          'Google model zpřístupňuje postupně po celém světě od 8. 12. 2026. Pokud ho ve svém účtu ještě nevidíte, nejspíš na vás zatím nedošla řada. Některé funkce jsou podle Googlu v určitých produktech jen pro uživatele od 18 let.',
+        ],
+        table: {
+          headers: ['Kde', 'Pro koho', 'Poznámka'],
+          rows: [
+            ['Aplikace Gemini, Vyhledávání Google, Gemini Notebook', 'Všichni', 'Základní cesta, jak si model vyzkoušet zdarma'],
+            ['Google Dokumenty, Prezentace, Disk a aplikace Google Pics', 'Předplatitelé Google AI Pro a Ultra', 'Úpravy obrázků přímo v dokumentech'],
+            ['Google Flow, Adobe, Figma Weave, Comfy', 'Tvůrci a grafici', 'Ve Flow export do SVG, pro AI Pro a Ultra další nástroje'],
+            ['Gemini API, Google AI Studio, Antigravity', 'Vývojáři', 'Placený přístup, podle zpráv od 0,034 USD za obrázek v rozlišení 1K'],
+          ],
+        },
+      },
+      {
+        id: 'k-cemu-se-hodi',
+        title: 'K čemu se hodí na webu a v marketingu',
+        paragraphs: [
+          'Hodí se hlavně tam, kde jeden obrázek potřebujete v několika variantách nebo kde často opravujete drobnosti. Pár situací, ve kterých má smysl ho vyzkoušet:',
+        ],
+        bullets: [
+          'Grafika k příspěvkům a článkům: oprava jednoho detailu místo nového generování.',
+          'Barvy podle značky: přebarvení objektu přesně podle HEX kódu z brand manuálu.',
+          'Ikony a ilustrace na web s průhledným pozadím, bez další práce v grafickém programu.',
+          'Jazykové verze: přeložení nápisů v hotové grafice pro českou a německou verzi webu.',
+          'Série příspěvků se stejnou postavou nebo produktem, aby obrázky působily jednotně.',
+        ],
+      },
+      {
+        id: 'na-co-si-dat-pozor',
+        title: 'Na co si dát pozor',
+        paragraphs: [
+          'Každý obrázek vytvořený nebo upravený tímto modelem nese neviditelný vodoznak SynthID a údaje C2PA Content Credentials. Původ obrázku se dá ověřit v Gemini, ve Vyhledávání Google nebo v nástroji SynthID Detector. Počítejte s tím, že úprava pomocí AI je dohledatelná.',
+          'U fotek skutečných produktů měňte jen to, co odpovídá realitě. Přebarvit hrnek na barvu, kterou ve skutečnosti neprodáváte, je cesta k reklamacím a nedůvěře. A i když Google slibuje úpravy bez zásahu do zbytku scény, výsledek vždy zkontrolujte celý, hlavně okraje upraveného objektu a text.',
+        ],
+        links: [
+          { href: '/blog/jak-psat-texty-eeat-ai', label: 'Jak psát texty na web s AI podle E-E-A-T' },
+          { href: '/blog/automaticka-sprava-socialnich-siti', label: 'Automatická správa sociálních sítí: co zvládne AI a co ne' },
+        ],
+      },
+      {
+        id: 'zdroje',
+        title: 'Odkud jsou informace v článku',
+        paragraphs: [
+          'Funkce a dostupnost jsem 9. 12. 2026 ověřila v oficiálním oznámení Googlu. Cenu za použití přes API uvádějí technologické weby, Google ji v oznámení nezmiňuje. Model se zpřístupňuje postupně, takže se dostupnost v Česku může během prvních týdnů měnit.',
+        ],
+        links: [
+          { href: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/', label: 'Google: Nano Banana 3 brings precise creative control to your images' },
+          { href: 'https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/', label: 'TechCrunch: Nano Banana 3 adds layers' },
+          { href: 'https://thenextweb.com/news/google-nano-banana-3-image-model-layers-object-editing', label: 'The Next Web: Nano Banana 3 lets you edit one object' },
+        ],
+      },
+    ],
+    related: [
+      { href: '/blog/canva-cora', label: 'Canva Cora: AI asistent, který připraví celý projekt' },
+      { href: '/blog/automaticka-sprava-socialnich-siti', label: 'Automatická správa sociálních sítí: co zvládne AI a co ne' },
+      { href: '/sluzby/ai-automatizace', label: 'AI a automatizace pro firmy' },
+    ],
+  },
+  {
+    slug: 'canva-cora',
+    title: 'Canva Cora: AI asistent, který připraví celý projekt',
+    description: 'Co je Canva Cora, nový AI asistent v Canvě od 8. 12. 2026: celý projekt z jednoho zadání, upravitelné výstupy a práce se značkou. Dostupnost a limity.',
+    topic: 'AI',
+    date: '2026-12-09',
+    heroImage: '/blog/canva-cora.svg',
+    heroAlt: 'Ilustrační schéma práce AI asistenta: jeden brief, návrh od AI a balíček upravitelných výstupů k semináři v barvách LinkLady.',
+    ctaLabel: 'Chci probrat AI v marketingu',
+    intro: 'Připravujete seminář. Potřebujete prezentaci, pracovní list, pozvánku a příspěvky na sítě, takže v Canvě otevřete čtyři prázdné návrhy a skládáte je jeden po druhém. Canva 8. 12. 2026 představila Coru, AI asistenta, kterému místo toho zadáte jeden dobře připravený brief. Cora z něj podle Canvy připraví první verzi celého balíčku a všechno zůstane upravitelné.',
+    sections: [
+      {
+        id: 'co-je-cora',
+        title: 'Co je Canva Cora',
+        paragraphs: [
+          'Cora je nová generace Canva AI a v účtech uživatelů ji nahrazuje. Na rozdíl od běžného generátoru obrázků nebo textů pracuje jako jeden AI agent napříč celou Canvou a umí převzít celý kreativní projekt.',
+          'Podstatné je, že výstupy nejsou obrázky „natvrdo“. Všechno, co Cora vytvoří, je běžný návrh v Canvě. Kterýkoli prvek můžete upravit ručně, nebo o úpravu požádat Coru. Starší konverzace s Canva AI se při prvním otevření Cory propojí.',
+        ],
+      },
+      {
+        id: 'co-cora-umi',
+        title: 'Co Cora umí',
+        paragraphs: [
+          'Podle Canvy a prvních zpráv z oznámení zvládne Cora tohle:',
+        ],
+        bullets: [
+          'Připravit dokumenty, prezentace, tabulky, grafy, plakáty i webové stránky.',
+          'Navrhovat podle zvoleného stylu, podle staršího návrhu nebo podle vaší značky.',
+          'Čerpat z propojených aplikací: Slack, Salesforce, Gmail a Notion.',
+          'Pracovat dál v cloudu Canvy, i když zavřete notebook a děláte něco jiného.',
+          'Přizvat do rozpracovaného projektu kolegy, kteří na něm můžou dál stavět.',
+        ],
+      },
+      {
+        id: 'proc-me-to-zajima',
+        title: 'Proč mě to zajímá: od úkolů k celým projektům',
+        paragraphs: [
+          'Posouváme se od zadávání jednotlivých úkolů k zadávání celých projektů. A to je velký rozdíl. Dosud jste AI v Canvě žádali o jeden obrázek, jeden text nebo jednu prezentaci a výsledky pak ručně skládali dohromady. Cora má celý projekt držet pohromadě.',
+          'Tohle bych opravdu vyzkoušela. Výsledek bude podle mě stát hlavně na zadání. Následující brief je modelový příklad, nikoli výstup z vlastního testu:',
+        ],
+        table: {
+          headers: ['Co do briefu napsat', 'Příklad pro seminář'],
+          rows: [
+            ['Cíl', 'Půldenní seminář o SEO pro malé firmy, chci naplnit 20 míst'],
+            ['Pro koho', 'Majitelé živností a malých e-shopů, bez technických znalostí'],
+            ['Výstupy', 'Prezentace na 20 snímků, pracovní list A4, pozvánka, 3 příspěvky na Facebook a LinkedIn'],
+            ['Značka a tón', 'Moje barvy a písmo z brand kitu, srozumitelně a bez žargonu'],
+            ['Termín a podklady', 'Datum, místo, cena a osnova semináře v bodech'],
+          ],
+        },
+      },
+      {
+        id: 'dostupnost-a-tarify',
+        title: 'Dostupnost a tarify: zdarma i v placené Canvě',
+        paragraphs: [
+          'Cora je dostupná v bezplatném i v placených tarifech. AI nástroje v Canvě se dělí na úrovně Standard, Premium a Ultra, které čerpají ze společného měsíčního limitu. Jeho velikost závisí na tarifu a náročnější úlohy ho spotřebují rychleji. Úroveň Ultra je jen v placených tarifech. Kolik práce s Corou se do jednotlivých limitů vejde, Canva zatím nezveřejnila.',
+          'Coru najdete na úvodní stránce Canvy nebo pod tlačítkem C vlevo nahoře v editoru. Canva ji podle svého oznámení zpřístupňuje postupně po celém světě a přístup bude během následujících týdnů rozšiřovat. Pokud ji ve svém účtu ještě nevidíte, můžete se přímo v Canvě přihlásit do čekací listiny. Některé zprávy uvádějí, že spuštění začalo jen v několika zemích, takže v Česku může chvíli trvat.',
+        ],
+        links: [{ href: 'https://www.canva.com/pricing/', label: 'Canva: tarify a AI limity' }],
+      },
+      {
+        id: 'proc-canva-ai-prestavela',
+        title: 'Proč Canva svou AI postavila znovu',
+        paragraphs: [
+          'Cora navazuje na Canva AI 2.0 z dubna 2026, která skládala práci z více než desítky specializovaných agentů a opírala se o drahé modely třetích stran. Provozní ředitel Canvy Cliff Obrecht pro Fortune přiznal, že kvalita tehdy nebyla dostatečná a firma spuštění uspěchala.',
+          'Cora proto běží na vlastních modelech Canvy a pracuje přímo s jejím interním formátem návrhů. Canva tvrdí, že je provoz o 90 % levnější než u dubnové verze. Jde o údaj samotné Canvy, nezávisle zatím ověřený není.',
+        ],
+      },
+      {
+        id: 'na-co-si-dat-pozor',
+        title: 'Na co si dát pozor',
+        bullets: [
+          'Berte výstup jako první verzi. Fakta, ceny, data a texty vždy zkontrolujte, u češtiny zvlášť pečlivě.',
+          'Promyslete, k čemu Coru připojíte. Propojení s Gmailem nebo Notionem znamená, že k těmto datům získá přístup.',
+          'Zkontrolujte nastavení soukromí. Canva uvádí, že obsah zákazníků nepoužije ke zlepšování AI, pokud to nastavení nepovolí. Business a Enterprise mají správu AI pro celou organizaci.',
+          'Počítejte s omezenými právy. Výtvory jsou vaše, ale na AI návrhy nemusíte mít výhradní práva a Canva nezaručuje, že výstup lze bez rizika použít, hlavně když se podobá existujícím dílům.',
+        ],
+        paragraphs: [
+          'AI asistent přípravu zrychlí, ale za to, co nakonec zveřejníte nebo pošlete klientům, odpovídáte vy. Před ostrým použitím proto myslete na tohle:',
+        ],
+        links: [
+          { href: '/ai-agent', label: 'AI agent: jak funguje a kdy ho využít' },
+          { href: '/blog/jak-psat-texty-eeat-ai', label: 'Jak psát texty na web s AI podle E-E-A-T' },
+        ],
+      },
+      {
+        id: 'zdroje',
+        title: 'Odkud jsou informace v článku',
+        paragraphs: [
+          'Funkce, přístup, ochranu soukromí a práva k výstupům jsem 9. 12. 2026 ověřila na produktové stránce Cory a v jejích častých dotazech, tarify na ceníku Canvy. Údaje o nákladech a pozadí přestavby pocházejí z rozhovorů Canvy s TechCrunch a Fortune. Cora se zpřístupňuje postupně a Canva limity pro jednotlivé tarify zatím neupřesnila, takže se údaje mohou v dalších týdnech změnit.',
+        ],
+        links: [
+          { href: 'https://www.canva.com/canva-cora/', label: 'Canva: Cora a časté dotazy' },
+          { href: 'https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/', label: 'TechCrunch: Canva launches Cora' },
+          { href: 'https://fortune.com/2026/12/08/canva-jumped-the-gun-ai-cora-relaunch/', label: 'Fortune: Canva rebuilds its AI strategy around Cora' },
+          { href: 'https://siliconangle.com/2026/12/08/canva-unveils-cora-rebuilding-its-agentic-ai-platform-from-the-ground-up/', label: 'SiliconANGLE: Canva unveils Cora' },
+        ],
+      },
+    ],
+    related: [
+      { href: '/blog/nano-banana-3', label: 'Nano Banana 3: úprava jednoho objektu na obrázku v Gemini' },
+      { href: '/blog/automaticka-sprava-socialnich-siti', label: 'Automatická správa sociálních sítí: co zvládne AI a co ne' },
+      { href: '/sluzby/ai-automatizace', label: 'AI a automatizace pro firmy' },
+    ],
+  },
+  {
     slug: 'automaticky-strih-videa',
     title: 'Automatický střih videa: vlastní nástroj a možnosti využití',
     description: 'Jak stavím video-studio s Google Antigravity a Remotion skills: střih videa ze složky, použité nástroje a plán automatického publikování.',

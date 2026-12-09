@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Nano Banana 3: úprava jednoho objektu na obrázku</title>
+<desc id="desc">Ilustrace úpravy obrázku s AI: výběr jednoho objektu, změna barvy podle HEX kódu a rozložení do vrstev v barvách LinkLady.</desc>
+<defs><filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="15" flood-color="#151D32" flood-opacity=".13"/></filter><linearGradient id="wave" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3656F5"/><stop offset="1" stop-color="#A4EDD6"/></linearGradient></defs>
+<rect width="1200" height="630" rx="28" fill="#FAF9F5"/>
+<circle cx="-45" cy="620" r="245" fill="#A4EDD6" opacity=".3"/>
+<circle cx="1180" cy="40" r="220" fill="#FF795E" opacity=".12"/>
+<rect x="70" y="48" width="202" height="34" rx="17" fill="#A4EDD6"/>
+<text x="171" y="71" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#151D32">LINKLADY / AI</text>
+<text x="70" y="127" font-family="Arial,sans-serif" font-size="39" font-weight="800" fill="#151D32">Upravte jen to, co chcete změnit</text>
+<text x="70" y="160" font-family="Arial,sans-serif" font-size="20" fill="#526176">Výběr objektu → úprava → vrstvy</text>
+<rect x="75" y="225" width="255" height="287" rx="24" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="98" y="250" width="209" height="46" rx="12" fill="#E7EDFF"/>
+<text x="119" y="280" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#151D32">OBRÁZEK</text>
+<rect x="101" y="318" width="200" height="170" rx="13" fill="#E7EDFF"/>
+<circle cx="262" cy="348" r="16" fill="#FF795E" opacity=".7"/>
+<path d="M101 455l52-56 40 38 30-26 78 52v12a13 13 0 0 1-13 13H114a13 13 0 0 1-13-13z" fill="#A4EDD6"/>
+<rect x="168" y="388" width="46" height="54" rx="8" fill="#3656F5"/>
+<rect x="158" y="378" width="66" height="74" rx="10" fill="none" stroke="#FF795E" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="224" cy="378" r="7" fill="#FF795E"/>
+<path d="M340 369h65m-20-20 20 20-20 20" stroke="#FF795E" stroke-width="7" stroke-linecap="round" fill="none"/>
+<rect x="419" y="225" width="286" height="287" rx="24" fill="#151D32" filter="url(#shadow)"/>
+<circle cx="562" cy="293" r="38" fill="url(#wave)"/>
+<path d="M555 276l6 12 13 4-13 6-6 12-6-12-13-6 13-4z" fill="#FFFFFF"/>
+<text x="562" y="363" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">VÝBĚR OBJEKTU</text>
+<rect x="448" y="386" width="228" height="31" rx="12" fill="#FFFFFF" opacity=".12"/>
+<text x="562" y="408" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#FFFFFF">Klepnutí · tah · popis</text>
+<rect x="448" y="429" width="228" height="31" rx="12" fill="#FFFFFF" opacity=".12"/>
+<rect x="466" y="437" width="16" height="16" rx="4" fill="#3656F5"/>
+<text x="572" y="451" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#FFFFFF">Barva #3656F5</text>
+<path d="M713 369h68m-20-20 20 20-20 20" stroke="#FF795E" stroke-width="7" stroke-linecap="round" fill="none"/>
+<rect x="792" y="225" width="335" height="287" rx="24" fill="#FFFFFF" filter="url(#shadow)"/>
+<rect x="817" y="248" width="285" height="53" rx="13" fill="#E7EDFF"/>
+<text x="835" y="281" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#151D32">VRSTVY</text>
+<rect x="830" y="320" width="260" height="44" rx="11" fill="#FAF9F5" stroke="#E1E5E9" stroke-width="2"/>
+<rect x="846" y="334" width="16" height="16" rx="4" fill="#FF795E"/>
+<text x="876" y="348" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#151D32">Text</text>
+<rect x="830" y="374" width="260" height="44" rx="11" fill="#FAF9F5" stroke="#E1E5E9" stroke-width="2"/>
+<rect x="846" y="388" width="16" height="16" rx="4" fill="#3656F5"/>
+<text x="876" y="402" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#151D32">Objekty</text>
+<rect x="830" y="428" width="260" height="44" rx="11" fill="#FAF9F5" stroke="#E1E5E9" stroke-width="2"/>
+<rect x="846" y="442" width="16" height="16" rx="4" fill="#A4EDD6"/>
+<text x="876" y="456" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#151D32">Pozadí</text>
+<text x="959" y="496" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#526176">Zbytek scény zůstává beze změny</text>
+<text x="70" y="567" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#151D32">Jedna oprava místo nového generování celého obrázku.</text>
+<text x="70" y="601" font-family="Arial,sans-serif" font-size="14" fill="#526176">Ilustrační schéma · nejde o snímek aplikace Gemini</text>
+</svg>
