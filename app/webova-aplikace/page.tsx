@@ -16,8 +16,8 @@ const jsonLd = {
       "@type": "WebPage",
       "@id": "https://www.linklady.cz/webova-aplikace/#webpage",
       url: "https://www.linklady.cz/webova-aplikace",
-      name: "Webová aplikace: co to je, jak funguje a příklady z praxe",
-      description: "Srozumitelný průvodce webovými aplikacemi: co to je, jak funguje, příklady z praxe a kdy se vyplatí.",
+      name: "Webová aplikace: co to je, příklady a vývoj na míru",
+      description: "Srozumitelný průvodce webovými aplikacemi: co to je, typy, technologie a kdy se vyplatí.",
       isPartOf: { "@id": "https://www.linklady.cz/#website" },
       about: {
         "@type": "Thing",
@@ -50,6 +50,38 @@ const sectionClass = "scroll-mt-28 py-10 border-b border-gray-200"
 const headingClass = "text-2xl md:text-3xl font-bold text-gray-900 mb-6"
 const linkClass = "text-primary font-semibold underline underline-offset-4"
 
+const developmentSteps = [
+  {
+    title: "Zjištění potřeb",
+    description: "Projdeme, jak dnes práci řešíte, kdo bude aplikaci používat a kde vznikají potíže. Ověříme také, jestli vám stačí hotový nástroj.",
+    result: "Sepíšeme, co má první verze řešit a co může počkat.",
+  },
+  {
+    title: "Návrh řešení",
+    description: "Rozkreslíme hlavní obrazovky a cestu uživatele. Domluvíme, jaká data aplikace potřebuje a kdo k nim bude mít přístup.",
+    result: "Nad návrhem si upřesníme rozsah a odhad práce.",
+  },
+  {
+    title: "Prototyp",
+    description: "Na prototypu si vyzkoušíte hlavní postup, třeba zadání objednávky. Ukáže se, co chybí nebo se špatně ovládá.",
+    result: "Připomínky zapracujeme před dokončením funkcí.",
+  },
+  {
+    title: "Vývoj aplikace",
+    description: "Postupně připravím domluvené funkce, práci s daty a potřebná propojení. Rozpracovanou aplikaci spolu průběžně procházíme.",
+    result: "Můžete si ověřit, jestli aplikace odpovídá vašemu zadání.",
+  },
+  {
+    title: "Testování",
+    description: "Ověříme běžné použití i chybové situace: neúplný formulář, přístup bez oprávnění nebo neúspěšné uložení. Zkontroluji také ovládání na mobilu.",
+    result: "Nalezené chyby opravíme a dotčené funkce znovu vyzkoušíme.",
+  },
+  {
+    title: "Spuštění a předání",
+    description: "Aplikaci nasadím a předám přístupy ke kódu i hostingu. Projdeme obsluhu a domluvíme, kdo zajistí provoz a údržbu.",
+    result: "Další úpravy plánujeme podle zkušeností z používání.",
+  },
+]
 
 const projectExamples = [
   {
@@ -122,7 +154,7 @@ export default function WebovaAplikacePage() {
         <header className="cf-page-hero">
           <div className="cf-wrap">
             <p className="cf-eyebrow">LINKLADY / WEBOVÉ APLIKACE</p>
-            <h1>Webová aplikace: co to je, jak funguje a&nbsp;příklady z&nbsp;praxe</h1>
+            <h1>Webová aplikace: co to je, příklady a&nbsp;vývoj na&nbsp;míru</h1>
             <p>Webová aplikace je program, který používáte v&nbsp;prohlížeči. Můžete v&nbsp;ní vyřídit objednávku, upravit dokument nebo sledovat stav zakázky. Mezi známé příklady patří Gmail, Google Docs a&nbsp;Fakturoid.</p>
             <div className="cf-buttons">
               <a href="#priklady" className="cf-button">Podívat se na příklady</a>
@@ -155,7 +187,7 @@ export default function WebovaAplikacePage() {
           </section>
 
           <section id="priklady" className={sectionClass} aria-labelledby="priklady-nadpis">
-            <h2 id="priklady-nadpis" className={headingClass}>Příklady webových aplikací z praxe</h2>
+            <h2 id="priklady-nadpis" className={headingClass}>Příklady webových aplikací</h2>
             <p className="mb-6">V&nbsp;Google Docs upravujete dokument, ve Fakturoidu vystavujete faktury. Ve firmě může podobně fungovat klientský portál s&nbsp;doklady, evidence zakázek nebo rezervační systém.</p>
             <h3 className="text-xl font-semibold text-gray-900 mb-3">Moje ukázka: poptávkový systém pro Yes.cz</h3>
             <p className="mb-6">Pro Yes.cz jsem vytvořila formulář pro poptávky produktů. Zákazník zadá specifikaci a&nbsp;počet kusů, může přidat další položky stejné značky a&nbsp;vybere požadovaný termín dodání. Formulář je dostupný česky i&nbsp;anglicky.</p>
@@ -207,9 +239,11 @@ export default function WebovaAplikacePage() {
           </section>
 
           <section className={sectionClass} aria-labelledby="cena">
-            <h2 id="cena" className={headingClass}>Kolik stojí webová aplikace</h2>
-            <p className="mb-4">Cenu ovlivňuje hlavně to, kolik různých uživatelů bude aplikaci používat, co smí každý z&nbsp;nich dělat a&nbsp;s&nbsp;jakými daty pracuje. Do rozpočtu patří také napojení na další systémy, testování, nasazení a&nbsp;provoz: hosting a&nbsp;placené externí služby.</p>
-            <p>Moji sazbu, postup nacenění a&nbsp;to, co dostanete před zahájením práce, popisuji na stránce <Link href="/sluzby/webove-aplikace" className={linkClass}>vývoj webové aplikace na míru</Link>.</p>
+            <h2 id="cena" className={headingClass}>Kolik stojí webová aplikace na míru</h2>
+            <p className="mb-4">Moje hodinová sazba je 750&nbsp;Kč/h. Cenu aplikace odhaduji podle zadání a&nbsp;počtu hodin práce.</p>
+            <p className="mb-4">Rozsah ovlivňuje hlavně to, kolik různých uživatelů bude aplikaci používat, co smí každý z&nbsp;nich dělat a&nbsp;s&nbsp;jakými daty pracuje. Do odhadu patří také napojení na další systémy, testování a&nbsp;nasazení.</p>
+            <p className="mb-4">Nejdřív domluvíme funkce první verze. Když se zadání změní, řeknu vám předem, jak se změna projeví v&nbsp;odhadu. Hosting a&nbsp;placené externí služby je potřeba zahrnout do rozpočtu na provoz.</p>
+            <p>Podrobnosti spolupráce najdete na stránce <Link href="/sluzby/webove-aplikace" className={linkClass}>návrh a vývoj webových aplikací</Link>.</p>
           </section>
 
           <section className={sectionClass} aria-labelledby="fungovani">
@@ -222,14 +256,37 @@ export default function WebovaAplikacePage() {
           </section>
 
           <section className={sectionClass} aria-labelledby="postup">
-            <h2 id="postup" className={headingClass}>Jak webová aplikace vzniká</h2>
-            <p className="mb-4">Dobrá aplikace nevzniká ze seznamu všech funkcí, které by se jednou mohly hodit. Začíná jedním pracovním postupem a&nbsp;prototypem, na kterém si ho vyzkoušíte. Pak přijde první verze, kterou lidé opravdu používají, a&nbsp;další funkce přibývají podle zkušeností z&nbsp;provozu.</p>
-            <p>Jednotlivé kroky, přípravu zadání a&nbsp;nejčastější chyby rozebírám v&nbsp;návodu <Link href="/blog/jak-vytvorit-webovou-aplikaci" className={linkClass}>jak vytvořit webovou aplikaci</Link>. Jak probíhá spolupráce se mnou, najdete u&nbsp;služby <Link href="/sluzby/webove-aplikace" className={linkClass}>vývoj webové aplikace na míru</Link>.</p>
+            <h2 id="postup" className={headingClass}>Jak spolu připravíme aplikaci</h2>
+            <p className="mb-8">Od prvního zadání postupujeme po menších krocích. Testování probíhá i během vývoje; když při zkoušení něco nesedí, vrátíme se k návrhu a upravíme ho.</p>
+            <ol className="mb-8" aria-label="Postup přípravy webové aplikace">
+              {developmentSteps.map((step, index) => (
+                <li key={step.title} className="relative grid grid-cols-[2.5rem_minmax(0,1fr)] sm:grid-cols-[3rem_minmax(0,1fr)] gap-4 sm:gap-6 pb-8 last:pb-0">
+                  {index < developmentSteps.length - 1 && (
+                    <span aria-hidden="true" className="absolute left-5 sm:left-6 top-10 sm:top-12 bottom-0 border-l-2 border-gray-200" />
+                  )}
+                  <span aria-hidden="true" className="relative z-10 flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center rounded-full bg-[#171d32] text-white text-base font-semibold">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <div className="rounded-xl border border-gray-200 bg-gray-50 p-5 sm:p-6">
+                    <h3 className="text-xl font-semibold text-gray-900 mb-3">{step.title}</h3>
+                    <p className="text-base sm:text-lg">{step.description}</p>
+                    <p className="mt-4 border-t border-gray-200 pt-4 text-base text-gray-700">{step.result}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <p className="mb-4">Technologie vybírám podle projektu i možností další správy. Při vývoji používám také AI nástroje; kód kontroluji a testuji.</p>
+            <p>Jednotlivé fáze a&nbsp;přípravu zadání rozebírám v&nbsp;návodu <Link href="/blog/jak-vytvorit-webovou-aplikaci" className={linkClass}>jak vytvořit webovou aplikaci</Link>.</p>
           </section>
 
           <section className={sectionClass} aria-labelledby="otazky">
-            <h2 id="otazky" className={headingClass}>Bude webová aplikace fungovat v telefonu?</h2>
-            <p>Webovou aplikaci můžete otevřít v&nbsp;mobilním prohlížeči. Ovládání a&nbsp;zobrazení je potřeba navrhnout a&nbsp;otestovat i&nbsp;pro menší obrazovky. Samostatná aplikace do App Store je jiný typ projektu.</p>
+            <h2 id="otazky" className={headingClass}>Na co se ptáte před zadáním</h2>
+            <div className="space-y-6">
+              <div><h3 className="text-xl font-semibold text-gray-900 mb-2">Bude aplikace fungovat v telefonu?</h3><p>Webovou aplikaci můžete otevřít v&nbsp;mobilním prohlížeči. Ovládání a&nbsp;zobrazení je potřeba navrhnout a&nbsp;otestovat i&nbsp;pro menší obrazovky. Samostatná aplikace do App Store je jiný typ projektu.</p></div>
+              <div><h3 className="text-xl font-semibold text-gray-900 mb-2">Co když se zadání během práce změní?</h3><p>Účtuji po hodinách. Než se pustím do změny, domluvíme její rozsah a&nbsp;upravíme odhad práce.</p></div>
+              <div><h3 className="text-xl font-semibold text-gray-900 mb-2">Komu patří kód?</h3><p>Vám. Dostanete přístup do repozitáře i&nbsp;k&nbsp;hostingu, aby na práci mohl navázat další vývojář.</p></div>
+              <div><h3 className="text-xl font-semibold text-gray-900 mb-2">Jaké zakázky přijímáte?</h3><p>Zadání i&nbsp;průběh práce řešíte přímo se mnou. Velké e-shopy s&nbsp;napojením na skladové systémy a&nbsp;mobilní aplikace do App Store přenechávám specialistům. Termíny domlouvám s&nbsp;rezervou i&nbsp;pro případ nemoci.</p></div>
+            </div>
           </section>
 
           <div id="poptavka-aplikace" className="scroll-mt-28 mt-12">
