@@ -10,7 +10,7 @@ const image = blogImages['jak-vytvorit-webovou-aplikaci']
 
 export const metadata: Metadata = {
   title: 'Jak vytvořit webovou aplikaci: postup krok za krokem',
-  description: 'Jak vytvořit webovou aplikaci od nápadu po spuštění. Praktický postup, výběr technologií, testování, cena a nejčastější chyby.',
+  description: 'Jak vytvořit webovou aplikaci od nápadu po spuštění. Praktický postup, co patří do zadání, výběr způsobu vývoje, testování a nejčastější chyby.',
   authors: [{ name: 'Pavla Zimmermannová', url: 'https://www.linklady.cz/o-mne' }],
   alternates: { canonical: 'https://www.linklady.cz/blog/jak-vytvorit-webovou-aplikaci' },
   openGraph: {
@@ -40,7 +40,7 @@ const jsonLd = {
       description: 'Praktický postup vytvoření webové aplikace od zadání přes prototyp, vývoj a testování až po spuštění.',
       url: 'https://www.linklady.cz/blog/jak-vytvorit-webovou-aplikaci',
       datePublished: '2026-09-13',
-      dateModified: '2026-11-23',
+      dateModified: '2026-12-09',
       image: schemaImage(image),
       author: { '@id': 'https://www.linklady.cz/#person' },
       publisher: { '@id': 'https://www.linklady.cz/#business' },
@@ -125,7 +125,7 @@ export default function JakVytvoritWebovouAplikaciPage() {
           <div className="mt-6 text-sm opacity-75">
             <time dateTime="2026-09-13">13. září 2026</time>
             <span className="mx-2">|</span>
-            Aktualizováno <time dateTime="2026-11-23">23. listopadu 2026</time>
+            Aktualizováno <time dateTime="2026-12-09">9. prosince 2026</time>
             <span className="mx-2">|</span>
             <Link href="/o-mne" className="hover:text-[#A4EDD6]">Pavla Zimmermannová</Link>
           </div>
@@ -140,7 +140,7 @@ export default function JakVytvoritWebovouAplikaciPage() {
               Nezačínejte seznamem všech funkcí, které by se jednou mohly hodit. Vyberte jeden problém, navrhněte, jak ho člověk v aplikaci vyřeší, a postavte nejmenší použitelnou verzi. Tu otestujte s reálnými uživateli. Teprve když víte, co jim funguje a co překáží, má smysl přidávat další funkce.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed mb-10">
-              Pokud si nejste jistí rozdílem mezi běžným webem a aplikací, začněte přehledem <Link href="/webova-aplikace" className="text-primary font-semibold hover:underline">co je webová aplikace, jak funguje a kolik stojí</Link>.
+              Pokud si nejste jistí rozdílem mezi běžným webem a aplikací, začněte přehledem <Link href="/webova-aplikace" className="text-primary font-semibold hover:underline">co je webová aplikace, jak funguje a příklady z praxe</Link>.
             </p>
 
             <aside className="bg-blue-50 border border-blue-100 rounded-2xl p-6 md:p-8 mb-12">
@@ -220,34 +220,14 @@ export default function JakVytvoritWebovouAplikaciPage() {
               <Link href="/vibecoding" className="text-primary font-semibold hover:underline">Vibecoding</Link> umí vývoj výrazně zrychlit, ale nenahrazuje návrh architektury, testování ani odpovědnost za výsledek. U aplikace pracující s osobními nebo firemními daty je lidská kontrola zásadní.
             </p>
 
-            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mt-16 mb-6">Kolik vytvoření webové aplikace stojí</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mt-16 mb-6">Cena a příklady z praxe</h2>
             <p className="text-lg text-gray-700 leading-relaxed mb-6">
-              Cena se odvíjí hlavně od počtu uživatelských rolí, datového modelu, integrací a složitosti jednotlivých procesů. Proto je přesnější ocenit konkrétní funkce v hodinách než slibovat univerzální balíček.
+              Cena se odvíjí hlavně od počtu uživatelských rolí, dat, se kterými aplikace pracuje, napojení na další systémy a složitosti jednotlivých procesů. Proto je přesnější ocenit konkrétní funkce první verze než slibovat univerzální balíček. Moji sazbu a postup nacenění najdete u služby{' '}
+              <Link href="/sluzby/webove-aplikace" className="text-primary font-semibold hover:underline">vývoj webové aplikace na míru</Link>.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed mb-12">
-              Moje sazba je <strong>750 Kč/h</strong>. Po krátkém zadání dostanete odhad rozsahu i ceny předem. První verzi držím co nejmenší, abyste neplatili za funkce, které nakonec nikdo nepoužije.
-            </p>
-
-            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mt-16 mb-6">Příklady z praxe</h2>
-            <div className="grid gap-5 mb-12">
-              <div className="rounded-xl border border-gray-200 p-6">
-                <h3 className="font-bold text-gray-900 mb-2">Poptávkový systém</h3>
-                <p className="text-gray-700">Zákazník skládá produkty po značkách, doplňuje množství, termín a podmínky. Firma dostane strukturovanou poptávku místo neúplného e-mailu.</p>
-              </div>
-              <div className="rounded-xl border border-gray-200 p-6">
-                <h3 className="font-bold text-gray-900 mb-2">Obsah spravovaný bez programátora</h3>
-                <p className="text-gray-700">Autoškola si sama upravuje termíny kurzů, ceník a aktuality. Databáze odděluje obsah od kódu a snižuje náklady na běžnou správu.</p>
-              </div>
-              <div className="rounded-xl border border-gray-200 p-6">
-                <h3 className="font-bold text-gray-900 mb-2">Aplikace s aktuálními daty</h3>
-                <p className="text-gray-700">Sledování letů načítá informace z externího zdroje a převádí je do přehledu, který je použitelný i na telefonu.</p>
-              </div>
-            </div>
-            <p className="text-lg text-gray-700 leading-relaxed mb-12">
-              Podrobnější rozbor těchto i dalších realizací najdete v přehledu{' '}
-              <Link href="/blog/webove-aplikace-priklady" className="text-primary font-semibold hover:underline">
-                webové aplikace: příklady a využití ve firmách
-              </Link>.
+              Jak vypadají hotové aplikace, třeba poptávkový systém, správa obsahu autoškoly nebo sledování letů s živými daty, ukazuji v průvodci{' '}
+              <Link href="/webova-aplikace#priklady" className="text-primary font-semibold hover:underline">co je webová aplikace a příklady z praxe</Link>.
             </p>
 
             <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mt-16 mb-6">Nejčastější chyby</h2>

@@ -4,7 +4,6 @@ export type BlogImage = { src: string; alt: string }
 export const blogImages = {
   'co-obsahuje-seo-audit': { src: '/blog/co-obsahuje-seo-audit.webp', alt: "Ilustrační schéma SEO auditu: podklady z měřicích nástrojů, kontrola techniky a obsahu, nálezy seřazené podle priority v barvách LinkLady." },
   'jak-vytvorit-webovou-aplikaci': { src: '/blog/jak-vytvorit-webovou-aplikaci.webp', alt: "Ilustrační schéma vývoje webové aplikace: zadání procesu, prototyp a testování, spuštění a další verze v barvách LinkLady." },
-  'webove-aplikace-priklady': { src: '/blog/webove-aplikace-priklady.webp', alt: "Ilustrační schéma webové aplikace ve firmě: ruční proces, aplikace s daty na jednom místě a příklady využití v barvách LinkLady." },
   'prodej-firmy-strategicky-krok': { src: '/blog/prodej-firmy-strategicky-krok.webp', alt: "Ilustrační schéma prodeje firmy: příprava čísel a procesů, ocenění a výběr investora, jednání a předání v barvách LinkLady." },
   'ai-agent': { src: '/blog/ai-agent.webp', alt: "Ilustrační schéma AI agenta: zadaný úkol a pravidla, agent s omezeným přístupem a kontrola člověkem v barvách LinkLady." },
   'automatizace': { src: '/blog/automatizace.webp', alt: "Ilustrační schéma automatizace: opakovaná ruční práce, propojení aplikací podle pravidel a ušetřený čas v barvách LinkLady." },

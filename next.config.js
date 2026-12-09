@@ -17,6 +17,11 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        source: '/blog/webove-aplikace-priklady',
+        destination: '/webova-aplikace',
+        permanent: true,
+      },
+      {
         source: '/home',
         destination: '/',
         permanent: true,

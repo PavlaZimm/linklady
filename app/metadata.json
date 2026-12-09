@@ -296,25 +296,23 @@
     }
   },
   "/webova-aplikace": {
-    "title": "Webová aplikace: co to je, příklady a vývoj na míru",
-    "description": "Co je webová aplikace, jak funguje a čím se liší od webu? Podívejte se na příklady, cenu a postup vývoje aplikace na míru.",
+    "title": "Webová aplikace: co to je, jak funguje a příklady z praxe",
+    "description": "Co je webová aplikace, jak funguje a čím se liší od běžného webu. Příklady aplikací z praxe a jak poznat, kdy stačí hotový nástroj.",
     "keywords": [
       "webová aplikace",
       "webova aplikace",
-      "webová aplikace na míru",
-      "co je webová aplikace",
-      "progresivní webová aplikace",
       "webové aplikace",
-      "tvorba webových aplikací",
-      "webová aplikace vs web",
-      "webová aplikace pro firmy"
+      "co je webová aplikace",
+      "webové aplikace příklady",
+      "progresivní webová aplikace",
+      "webová aplikace vs web"
     ],
     "alternates": {
       "canonical": "https://www.linklady.cz/webova-aplikace"
     },
     "openGraph": {
-      "title": "Webová aplikace: co to je, příklady a vývoj na míru",
-      "description": "Co je webová aplikace, jak funguje a čím se liší od webu? Příklady, cena a postup vývoje aplikace na míru.",
+      "title": "Webová aplikace: co to je, jak funguje a příklady z praxe",
+      "description": "Co je webová aplikace, jak funguje a čím se liší od webu. Příklady z praxe a kdy stačí hotový nástroj.",
       "url": "https://www.linklady.cz/webova-aplikace",
       "images": [
         {
