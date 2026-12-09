@@ -3,6 +3,10 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import JsonLd from '@/components/json-ld'
 import SiteFooter from '@/components/site-footer'
+import ArticleHeroImage from '@/components/article-hero-image'
+import { blogImages, ogImage, schemaImage } from '@/lib/blog-images'
+
+const image = blogImages['jak-vytvorit-webovou-aplikaci']
 
 export const metadata: Metadata = {
   title: 'Jak vytvořit webovou aplikaci: postup krok za krokem',
@@ -16,18 +20,13 @@ export const metadata: Metadata = {
     siteName: 'Linklady.cz',
     title: 'Jak vytvořit webovou aplikaci: postup krok za krokem',
     description: 'Praktický postup od prvního zadání přes prototyp a testování až po spuštění webové aplikace.',
-    images: [{
-      url: '/profile.jpg',
-      width: 665,
-      height: 1000,
-      alt: 'Jak vytvořit webovou aplikaci: průvodce od Pavly Zimmermannové',
-    }],
+    images: [ogImage(image)],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Jak vytvořit webovou aplikaci krok za krokem',
     description: 'Od nápadu a prototypu až po bezpečné spuštění webové aplikace.',
-    images: ['/profile.jpg'],
+    images: [image.src],
   },
 }
 
@@ -41,7 +40,8 @@ const jsonLd = {
       description: 'Praktický postup vytvoření webové aplikace od zadání přes prototyp, vývoj a testování až po spuštění.',
       url: 'https://www.linklady.cz/blog/jak-vytvorit-webovou-aplikaci',
       datePublished: '2026-09-13',
-      dateModified: '2026-10-31',
+      dateModified: '2026-11-23',
+      image: schemaImage(image),
       author: { '@id': 'https://www.linklady.cz/#person' },
       publisher: { '@id': 'https://www.linklady.cz/#business' },
       isPartOf: { '@id': 'https://www.linklady.cz/blog/#webpage' },
@@ -125,6 +125,8 @@ export default function JakVytvoritWebovouAplikaciPage() {
           <div className="mt-6 text-sm opacity-75">
             <time dateTime="2026-09-13">13. září 2026</time>
             <span className="mx-2">|</span>
+            Aktualizováno <time dateTime="2026-11-23">23. listopadu 2026</time>
+            <span className="mx-2">|</span>
             <Link href="/o-mne" className="hover:text-[#A4EDD6]">Pavla Zimmermannová</Link>
           </div>
         </div>
@@ -133,6 +135,7 @@ export default function JakVytvoritWebovouAplikaciPage() {
       <main id="main-content">
         <article className="py-14 md:py-20">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <ArticleHeroImage src={image.src} alt={image.alt} />
             <p className="text-xl text-gray-800 leading-relaxed mb-6">
               Nezačínejte seznamem všech funkcí, které by se jednou mohly hodit. Vyberte jeden problém, navrhněte, jak ho člověk v aplikaci vyřeší, a postavte nejmenší použitelnou verzi. Tu otestujte s reálnými uživateli. Teprve když víte, co jim funguje a co překáží, má smysl přidávat další funkce.
             </p>

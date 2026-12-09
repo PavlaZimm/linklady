@@ -3,6 +3,10 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import JsonLd from '@/components/json-ld'
 import SiteFooter from '@/components/site-footer'
+import ArticleHeroImage from '@/components/article-hero-image'
+import { blogImages, ogImage, schemaImage } from '@/lib/blog-images'
+
+const image = blogImages['prodej-firmy-strategicky-krok']
 
 export const metadata: Metadata = {
   title: "Prodej firmy: průvodce M&A procesem",
@@ -28,20 +32,13 @@ export const metadata: Metadata = {
     siteName: "Linklady.cz",
     title: "Prodej firmy: průvodce M&A procesem",
     description: "Jak probíhá prodej firmy, ocenění podniku a výběr investora.",
-    images: [
-      {
-        url: "/profile.jpg",
-        width: 665,
-        height: 1000,
-        alt: "Prodej firmy: průvodce M&A procesem od Pavly Zimmermannové",
-      },
-    ],
+    images: [ogImage(image)],
   },
   twitter: {
     card: "summary_large_image",
     title: "Prodej firmy: průvodce M&A procesem",
     description: "Jak probíhá prodej firmy, ocenění, výběr investora a bezpečné uzavření transakce.",
-    images: ["/profile.jpg"],
+    images: [image.src],
   },
 }
 
@@ -56,6 +53,7 @@ const jsonLd = {
       url: "https://www.linklady.cz/blog/prodej-firmy-strategicky-krok",
       datePublished: "2026-02-27",
       dateModified: "2026-02-27",
+      image: schemaImage(image),
       author: {
         "@id": "https://www.linklady.cz/#person",
       },
@@ -117,6 +115,7 @@ export default function ProdejFirmyArticle() {
       {/* Article Content */}
       <article className="py-16">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <ArticleHeroImage src={image.src} alt={image.alt} />
 
           <p className="text-lg text-gray-700 leading-relaxed mb-8">
             Majitelé zvažují prodej firmy například kvůli únavě po desetiletích práce nebo proto, že v rodině nemají nástupce. Při procesu označovaném jako <strong>M&A</strong> (fúze a akvizice) řeší cenu i výběr partnera, který převezme podnik a naváže na jejich práci.

@@ -3,6 +3,10 @@ import type { Metadata } from 'next'
 import Navigation from '@/components/navigation'
 import SiteFooter from '@/components/site-footer'
 import JsonLd from '@/components/json-ld'
+import ArticleHeroImage from '@/components/article-hero-image'
+import { blogImages, ogImage, schemaImage } from '@/lib/blog-images'
+
+const image = blogImages['co-obsahuje-seo-audit']
 
 const title = 'Co obsahuje SEO audit: postup a ukázky nálezů'
 const description = 'Jak poznat použitelný SEO audit: technická kontrola, obsah, priority a ověření oprav. Konkrétní příklady z auditu webu Linklady.'
@@ -10,7 +14,8 @@ const url = 'https://www.linklady.cz/blog/co-obsahuje-seo-audit'
 export const metadata: Metadata = {
   title, description, alternates: { canonical: url },
   authors: [{ name: 'Pavla Zimmermannová', url: 'https://www.linklady.cz/o-mne' }],
-  openGraph: { type: 'article', title, description, url, locale: 'cs_CZ', publishedTime: '2026-10-16', modifiedTime: '2026-10-16' },
+  openGraph: { type: 'article', title, description, url, locale: 'cs_CZ', publishedTime: '2026-10-16', modifiedTime: '2026-10-16', images: [ogImage(image)] },
+  twitter: { card: 'summary_large_image', title, description, images: [image.src] },
 }
 const contents = [
   ['podklady', 'Jaké podklady si připravit'], ['kontrola', 'Co má audit zkontrolovat'],
@@ -22,7 +27,7 @@ export default function SeoAuditArticle() {
     <Navigation />
     <main id="main-content">
       <JsonLd data={{ '@context': 'https://schema.org', '@graph': [
-        { '@type': 'Article', headline: title, description, url, mainEntityOfPage: url, datePublished: '2026-10-16', dateModified: '2026-10-16', inLanguage: 'cs', author: { '@id': 'https://www.linklady.cz/#person' }, publisher: { '@id': 'https://www.linklady.cz/#business' } },
+        { '@type': 'Article', headline: title, description, url, mainEntityOfPage: url, datePublished: '2026-10-16', dateModified: '2026-10-16', inLanguage: 'cs', image: schemaImage(image), author: { '@id': 'https://www.linklady.cz/#person' }, publisher: { '@id': 'https://www.linklady.cz/#business' } },
         { '@type': 'BreadcrumbList', itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Úvod', item: 'https://www.linklady.cz' },
           { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.linklady.cz/blog' },
@@ -39,6 +44,7 @@ export default function SeoAuditArticle() {
         </div>
       </header>
       <article className="cf-wrap cf-section cf-service-body">
+        <ArticleHeroImage src={image.src} alt={image.alt} />
         <nav aria-label="Obsah článku" className="rounded-2xl bg-slate-50 p-6">
           <h2>V článku najdete</h2><ul>{contents.map(([id, label]) => <li key={id}><a href={`#${id}`} className="underline">{label}</a></li>)}</ul>
         </nav>

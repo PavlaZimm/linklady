@@ -39,3 +39,5 @@
 6. Kontrolovat zejména automatizaci a AI: nepsat o nedokončené integraci jako o hotové a nepopisovat vygenerovaný kód jako automaticky bezpečný.
 7. Po redakčním průchodu ověřit build, metadata a funkčnost článku.
 8. Pokud bude skutečný lokální skill `humanizer` zpřístupněný v repozitáři nebo do prostředí, spustit jej samostatně, porovnat diff a teprve potom schvalovat publikaci.
+9. Při podstatné obsahové změně (fakta, ceny, doporučení) vyplnit u článku pole `updated` / `dateModified`. Při stylistické úpravě datum neměnit.
+10. Každý článek má úvodní obrázek ve WebP 1200 × 630 (`public/blog/<slug>.webp`) s ALT textem, který popisuje, co je na obrázku.

@@ -3,6 +3,10 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import JsonLd from '@/components/json-ld'
 import SiteFooter from '@/components/site-footer'
+import ArticleHeroImage from '@/components/article-hero-image'
+import { blogImages, ogImage, schemaImage } from '@/lib/blog-images'
+
+const image = blogImages['webove-aplikace-priklady']
 
 export const metadata: Metadata = {
   title: 'Webové aplikace: příklady a využití ve firmách',
@@ -18,18 +22,13 @@ export const metadata: Metadata = {
     siteName: 'Linklady.cz',
     title: 'Webové aplikace: příklady z praxe a využití ve firmách',
     description: 'Pět skutečných realizací a další nápady, kde může webová aplikace odstranit ruční práci.',
-    images: [{
-      url: '/profile.jpg',
-      width: 665,
-      height: 1000,
-      alt: 'Webové aplikace: příklady z praxe od Pavly Zimmermannové',
-    }],
+    images: [ogImage(image)],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Webové aplikace: příklady a využití ve firmách',
     description: 'Pět skutečných realizací a praktické nápady pro firemní webovou aplikaci.',
-    images: ['/profile.jpg'],
+    images: [image.src],
   },
 }
 
@@ -114,6 +113,7 @@ const jsonLd = {
       url: 'https://www.linklady.cz/blog/webove-aplikace-priklady',
       datePublished: '2026-09-14',
       dateModified: '2026-09-14',
+      image: schemaImage(image),
       author: { '@id': 'https://www.linklady.cz/#person' },
       publisher: { '@id': 'https://www.linklady.cz/#business' },
       isPartOf: { '@id': 'https://www.linklady.cz/blog/#webpage' },
@@ -171,6 +171,7 @@ export default function WeboveAplikacePrikladyPage() {
       <main id="main-content">
         <article className="py-14 md:py-20">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <ArticleHeroImage src={image.src} alt={image.alt} />
             <p className="text-xl text-gray-800 leading-relaxed mb-6">
               Mezi webové aplikace patří klientské portály, rezervační systémy, interní evidence, kalkulačky, e-shopy i nástroje pracující s živými daty. Uživatel v nich zadává údaje, mění stav nebo získává výsledek podle svého vstupu.
             </p>

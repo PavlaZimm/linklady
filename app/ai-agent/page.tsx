@@ -5,6 +5,8 @@ import type { Metadata } from 'next'
 import JsonLd from '@/components/json-ld'
 import SiteFooter from '@/components/site-footer'
 import { getPageMetadata } from '@/lib/page-metadata'
+import ArticleHeroImage from '@/components/article-hero-image'
+import { blogImages } from '@/lib/blog-images'
 
 export const metadata: Metadata = getPageMetadata('/ai-agent')
 
@@ -69,6 +71,7 @@ export default function AiAgentPage() {
       {/* Article Content */}
       <article className="py-16">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <ArticleHeroImage src={blogImages['ai-agent'].src} alt={blogImages['ai-agent'].alt} />
 
           <p className="text-lg text-gray-700 leading-relaxed mb-8">
             AI agent dostane úkol a s pomocí dostupných nástrojů postupuje k jeho splnění. Může například prohledat web, porovnat údaje a připravit report.
