@@ -38,7 +38,7 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# macaly internal files
+# local shell and tool files
 .sandbox
 .profile
 .bashrc
