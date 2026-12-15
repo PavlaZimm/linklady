@@ -8,7 +8,7 @@ Doména: linklady.cz
 - **Framework**: Next.js 15 (App Router)
 - **Language**: TypeScript (strict mode)
 - **Backend/DB**: Convex (BaaS)
-- **Auth**: Convex Auth + ResendOTP
+- **Auth**: žádné – web nemá přihlašování (Convex Auth odstraněn 12/2026, nikde se nepoužíval)
 - **UI**: Tailwind CSS 3, Radix UI, Framer Motion
 - **Forms**: React Hook Form + Zod
 - **Email**: Resend
@@ -50,7 +50,7 @@ Doména: linklady.cz
 ## Project Structure
 - `app/` — Next.js App Router pages and layouts
 - `components/` — React components
-- `convex/` — Convex backend (schema, mutations, queries, auth)
+- `convex/` — Convex backend (schema, mutations, queries)
 - `lib/` — Utilities
 - `public/` — Static assets
 - `middleware.ts` — Security headers (CSP, HSTS, etc.)
