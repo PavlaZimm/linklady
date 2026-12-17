@@ -10,7 +10,7 @@ import { resetContactRateLimits } from '../lib/contact-resend'
 
 // The only external boundaries are mocked. The component, route, validation,
 // rate limiter, Resend adapter and event/consent helper are real code.
-vi.mock('convex/browser', () => ({ ConvexHttpClient: vi.fn(() => { throw new Error('Unexpected database access') }) }))
+vi.mock('convex/browser', () => ({ ConvexHttpClient: vi.fn(function () { throw new Error('Unexpected database access') }) }))
 vi.mock('next/link', () => ({ default: ({children, ...props}: React.ComponentProps<'a'>) => <a {...props}>{children}</a> }))
 const gtag = vi.fn()
 let provider: () => Promise<Response>
