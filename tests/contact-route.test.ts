@@ -2,7 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { ConvexError } from 'convex/values'
 const { mutation, mail } = vi.hoisted(() => ({ mutation: vi.fn(), mail: vi.fn() }))
 vi.mock('../lib/contact-resend', () => ({ sendContactEmail: mail }))
-vi.mock('convex/browser', () => ({ ConvexHttpClient: vi.fn(() => ({ mutation })) }))
+vi.mock('convex/browser', () => ({ ConvexHttpClient: vi.fn(function () { return { mutation } }) }))
 import { POST } from '../app/api/poptavka/route'
 import { contactSchema } from '../lib/contact-validation'
 
