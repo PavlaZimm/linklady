@@ -4,6 +4,76 @@ import type { Guide } from './editorial-guides'
 // nikoli automaticky potvrzené funkce autorčina lokálního nástroje.
 export const aiGuides: Guide[] = [
   {
+    "slug": "gemini-titanium",
+    "title": "Gemini Titanium: co znamená pro bezpečnost webů",
+    "description": "Google představil Gemini Titanium pro kyberobranu. Zjistěte, kdo k němu má přístup a co zkontrolovat na webu vytvořeném s pomocí AI.",
+    "topic": "AI",
+    "date": "2026-12-17",
+    "heroImage": "/blog/gemini-titanium.webp",
+    "heroAlt": "Tři oblasti kontroly webové aplikace: účty, platby a klíče k API.",
+    "intro": "Google DeepMind představil Gemini Titanium 16. prosince 2026 jako model pro kybernetickou obranu. Pomáhá bezpečnostním týmům hledat slabiny v softwaru, posuzovat hlášení a navrhovat opravy. Přístup mají schválení partneři Googlu. Jestli vám AI pomohla postavit e-shop nebo klientskou aplikaci, na Titanium čekat nemusíte. Hodně práce udělá už kontrola toho, co který účet smí vidět a měnit.",
+    "sections": [
+      {
+        "id": "dostupnost",
+        "title": "Kdo může Gemini Titanium používat",
+        "paragraphs": [
+          "Google poskytuje přímý přístup schváleným organizacím v programu Fairwind Beacon. Patří mezi ně například provozovatelé kritické infrastruktury a oprávnění poskytovatelé bezpečnostního výzkumu. K 17. prosinci 2026 nejde o veřejnou volbu v běžném Gemini. Samotné předplatné Gemini vám přístup k Titaniu nezajistí.",
+          "Google ve svém oznámení uvádí, že během 48hodinového programu pět výzkumníků a výzkumných skupin s pomocí modelu našlo a nahlásilo přes 100 dříve neznámých zranitelností. Nálezy podle firmy procházejí koordinovaným zveřejňováním. Číslo popisuje konkrétní zkoušku Googlu; neříká, s jakou spolehlivostí by model našel chyby na vašem webu."
+        ],
+        "links": [
+          {
+            "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+            "label": "Google DeepMind: oznámení Gemini Titanium"
+          },
+          {
+            "href": "https://deepmind.google/fairwind-program/?hl=cs",
+            "label": "Google DeepMind: podmínky programu Fairwind"
+          }
+        ]
+      },
+      {
+        "id": "kontrola-webu",
+        "title": "Co zkontrolovat na vlastním webu už teď",
+        "paragraphs": [
+          "Představte si e-shop, kde testovací objednávka projde a přijde potvrzovací e-mail. Tím máte ověřeno, že nákup funguje. Pořád ale potřebujete ověřit, že každý zákazník vidí jen svoje objednávky a že o stavu „zaplaceno“ rozhoduje potvrzení platební brány. Zkoušejte to v neveřejné kopii webu s testovacími účty a platbami nanečisto."
+        ],
+        "bullets": [
+          "Přístupy: Sepište, co smí návštěvník, přihlášený zákazník a správce. Ověřte, že pravidla hlídá server. Samotné skrytí tlačítka v prohlížeči nestačí.",
+          "Platby: V testovacím režimu projděte nedokončenou i úspěšnou platbu. Ověřte, že se stav objednávky změní až po potvrzení od platební brány.",
+          "API klíče a aktualizace: Klíče k placeným službám držte na serveru. Požádejte správce webu o kontrolu verzí knihoven a seznam bezpečnostních aktualizací, které je potřeba nasadit."
+        ]
+      },
+      {
+        "id": "kde-zacit",
+        "title": "Jak kontrolu zopakovat po každé změně",
+        "paragraphs": [
+          "Začněte jedním scénářem z vlastního webu, třeba platbou. Napište, co přesně se má stát při úspěchu a co při nedokončené platbě. Až budete mít oba výsledky ověřené, máte konkrétní kontrolu, kterou můžete zopakovat po každé změně objednávkového procesu.",
+          "Pro podrobnější kontrolu se dá použít standard OWASP ASVS, který popisuje bezpečnostní požadavky na webové aplikace. Jak bezpečnost zařadit do samotného vývoje, popisuje rámec bezpečného vývoje od NIST."
+        ],
+        "links": [
+          {
+            "href": "https://asvs.owasp.org/",
+            "label": "OWASP: požadavky na bezpečnost webových aplikací (ASVS)"
+          },
+          {
+            "href": "https://csrc.nist.gov/pubs/sp/800/218/final",
+            "label": "NIST: rámec pro bezpečný vývoj softwaru (SSDF)"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "href": "/vibecoding",
+        "label": "Jak funguje vibe coding"
+      },
+      {
+        "href": "/blog/jak-vytvorit-webovou-aplikaci",
+        "label": "Jak vytvořit webovou aplikaci krok za krokem"
+      }
+    ]
+  },
+  {
     slug: 'nano-banana-3',
     title: 'Nano Banana 3: úprava jednoho objektu na obrázku v Gemini',
     description: 'Co umí Nano Banana 3 od Googlu: výběr a úprava jednoho objektu, vrstvy, průhledné pozadí a barvy podle HEX kódu. Kde ho najdete a na co si dát pozor.',
