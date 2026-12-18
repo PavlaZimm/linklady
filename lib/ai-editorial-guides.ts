@@ -4,6 +4,123 @@ import type { Guide } from './editorial-guides'
 // nikoli automaticky potvrzené funkce autorčina lokálního nástroje.
 export const aiGuides: Guide[] = [
   {
+    "slug": "search-console-ai-overviews-kliky-api",
+    "title": "Jak měřit kliknutí z Google AI Overviews a AI Mode",
+    "description": "Search Console API umí měřit kliknutí z AI Overviews a AI Mode. Jak nastavit report, co ukáže GA4 a jak poznat, kterým stránkám se věnovat.",
+    "topic": "SEO",
+    "date": "2026-12-18",
+    "heroImage": "/blog/search-console-ai-overviews-kliky-api.webp",
+    "heroAlt": "Schéma toku dat z AI výsledků Googlu přes Search Console do reportu stránek.",
+    "ctaLabel": "Chci probrat reporting pro svůj web",
+    "intro": "V Search Console vám přibývají zobrazení z AI, ale nevíte, jestli z nich někdo opravdu chodí na web? Od 9. prosince 2026 můžete kliknutí z AI Overviews a AI Mode stáhnout i přes Search Console API. Hodí se to, když sledujete víc webů nebo nechcete každý týden ručně exportovat report. Ukážu, které údaje se dají použít při úpravách webu a kde by vás mohly svést ke špatnému závěru.",
+    "sections": [
+      {
+        "id": "kde-data-najdete",
+        "title": "Kde najdete kliknutí z AI výsledků Googlu",
+        "paragraphs": [
+          "Pokud sledujete jeden web, začněte přímo v Search Console. Otevřete přehled výkonu generativní AI ve Vyhledávání a přepněte tabulku na stránky. Uvidíte, ze kterých URL si uživatelé web otevřeli a které se v AI výsledcích spíš jen zobrazují. Pokud přehled nevidíte, podle Googlu bývá nejčastějším důvodem málo zobrazení. Samo o sobě to neznamená chybu měření ani nulovou viditelnost.",
+          "Od 10. prosince 2026 najdete obdobný přehled stránek i v Google Analytics 4, pokud máte Search Console propojenou s webovým datovým streamem. Jsou to pořád data z vyhledávání Googlu: kliknutí, zobrazení a míra prokliku (CTR). Kliknutí z tohoto přehledu není totéž co návštěva nebo nákup změřený v GA4."
+        ],
+        "links": [
+          {
+            "href": "https://support.google.com/webmasters/answer/16984139",
+            "label": "Google: přehled generativní AI v Search Console"
+          },
+          {
+            "href": "https://support.google.com/analytics/answer/19061024",
+            "label": "Google: přehled generativní AI v GA4"
+          },
+          {
+            "href": "https://support.google.com/analytics/answer/9164320?hl=en",
+            "label": "Google Analytics: oznámení z 10. prosince 2026"
+          }
+        ]
+      },
+      {
+        "id": "api-generative-ai",
+        "title": "Jak stáhnout AI kliknutí přes Search Console API",
+        "paragraphs": [
+          "Na začátku prosince byly nové metriky nejdřív v samotné Search Console. Starší návody proto správně popisovaly ruční export jako řešení. Oznámení z 9. prosince situaci změnilo: stejný přehled lze stáhnout přes API.",
+          "V existujícím volání searchanalytics.query přidejte do těla požadavku parametr „scope“ s hodnotou „generativeAi“. Pro textové vyhledávání nastavte „type“ na „web“ a pro porovnání vstupních stránek použijte „dimensions“ s hodnotou [„page“]. Vlastní dashboard pak může načítat údaje automaticky; stávající sběr běžného výkonu měnit nemusíte.",
+          "Pro první kontrolu zvolte celé období, třeba 1.–30. listopadu 2026. Data jsou podle Googlu dostupná od 18. května 2026. API v tomto režimu podporuje „web“, „webMultimodal“ a „discover“. Pokud web v daném období neměl žádná zobrazení z příslušných AI funkcí, API nevrátí žádné řádky. Chybu přístupu ale nevyhodnocujte jako nulu."
+        ],
+        "table": {
+          "headers": [
+            "Co nastavit",
+            "Hodnota pro první přehled"
+          ],
+          "rows": [
+            [
+              "Období (startDate / endDate)",
+              "2026-11-01 až 2026-11-30"
+            ],
+            [
+              "Typ vyhledávání (type)",
+              "web"
+            ],
+            [
+              "Rozsah (scope)",
+              "generativeAi"
+            ],
+            [
+              "Členění (dimensions)",
+              "page"
+            ]
+          ]
+        },
+        "links": [
+          {
+            "href": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+            "label": "Google Search Central: oznámení a vzor požadavku na API"
+          },
+          {
+            "href": "https://linki.cz/search-console-ai-kliky-api/",
+            "label": "Linki: původní test před zpřístupněním metrik v API"
+          }
+        ]
+      },
+      {
+        "id": "co-report-neukaze",
+        "title": "Co v reportu nenajdete",
+        "paragraphs": [
+          "Nedostanete seznam konkrétních dotazů ani průměrnou pozici. V textovém přehledu nečekejte ani samostatný součet pro AI Overviews a druhý pro AI Mode. Nejste tu v reportu ChatGPT, Perplexity ani aplikace Gemini. Data z pokusných funkcí Search Labs Google nezahrnuje.",
+          "Kliknutí z AI funkcí už jsou součástí celkového výkonu vyhledávání. V reportu je proto ukazujte jako podmnožinu, ne jako další návštěvy, které k celkovým kliknutím přičtete. Chcete-li spočítat podíl AI na kliknutích, porovnejte shodné období, typ vyhledávání, zemi a úroveň členění."
+        ],
+        "links": [
+          {
+            "href": "https://support.google.com/webmasters/answer/16984139",
+            "label": "Google: jaké funkce a údaje přehled zahrnuje"
+          }
+        ]
+      },
+      {
+        "id": "jak-rozhodnout",
+        "title": "Co podle dat upravit na webu",
+        "paragraphs": [
+          "Začala bych stránkami, které mají opakovaně hodně zobrazení v AI, ale málo kliknutí. Nejprve si položte otázku, jestli má člověk po přečtení odpovědi vůbec důvod stránku otevřít. Jednoduchá odpověď typu „kdy je otevřeno“ může jeho potřebu vyřešit přímo v Googlu. Smysl má doplnit to, co mu pomůže s dalším krokem, třeba přehled výjimek, aktuální ceník s datem ověření nebo srovnání variant.",
+          "Příklad: 2 000 zobrazení a 10 kliknutí znamená CTR 0,5 %. To ještě neříká, že stránka potřebuje nový titulek nebo že jí AI vzala návštěvnost. Nejdřív se podívejte na stejnou URL v celkovém výkonu vyhledávání, srovnejte stejná období a prověřte sezónu. Když se AI zobrazení zvyšují a celková zobrazení i kliknutí na téže stránce klesají, je to podnět k bližší kontrole, ne důkaz příčiny.",
+          "Do týdenního přehledu bych dala jen URL, zobrazení, kliknutí, CTR a srovnání s minulým obdobím. Nejdřív si vyberte jednu stránku, u které data ukazují opakovaný rozdíl. Udělejte věcnou úpravu, zapište si datum a výsledek vyhodnoťte až s odstupem. Tak zjistíte víc než hromadným přepisováním článků po prvním výkyvu."
+        ],
+        "links": [
+          {
+            "href": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+            "label": "Google: jak rozlišit příčiny poklesu návštěvnosti"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "href": "/blog/seo-optimalizace-webu",
+        "label": "Jak připravit web pro Google i AI vyhledávání"
+      },
+      {
+        "href": "/blog/jak-psat-texty-eeat-ai",
+        "label": "Jak psát užitečný obsah s pomocí AI"
+      }
+    ]
+  },
+  {
     "slug": "gemini-titanium",
     "title": "Gemini Titanium: co znamená pro bezpečnost webů",
     "description": "Google představil Gemini Titanium pro kyberobranu. Zjistěte, kdo k němu má přístup a co zkontrolovat na webu vytvořeném s pomocí AI.",
