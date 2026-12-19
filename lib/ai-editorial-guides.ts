@@ -4,6 +4,85 @@ import type { Guide } from './editorial-guides'
 // nikoli automaticky potvrzené funkce autorčina lokálního nástroje.
 export const aiGuides: Guide[] = [
   {
+    "slug": "gemini-helium",
+    "title": "Gemini Helium: kdy se vyplatí nový model od Googlu?",
+    "description": "Co umí Gemini Helium, kolik stojí přes API a jak si na vlastních datech ověřit, jestli se pro automatizaci vyplatí.",
+    "topic": "AI",
+    "date": "2026-12-19",
+    "ctaLabel": "Chci probrat automatizaci pro svou firmu",
+    "intro": "Google 18. prosince představil Gemini Helium. Je určený pro úkoly, které potřebujete zvládat rychle a opakovaně: třeba vytáhnout údaje z dokumentů, roztřídit poptávky nebo upravit kód. Je dostupný v Gemini API i v Google AI Studio. Pokud už podobný model používáte, je dobré porovnat nejen cenu, ale i to, kolik výsledků ještě musíte opravit ručně.",
+    "sections": [
+      {
+        "id": "dostupnost",
+        "title": "Kde si Gemini Helium vyzkoušet",
+        "paragraphs": [
+          "V Google AI Studio si můžete vybrat přímo model gemini-helium. V aplikaci Gemini Google na bezplatných účtech vybírá Helium automaticky podle dotazu, takže ho nemusíte vidět jako samostatnou volbu."
+        ],
+        "links": [
+          {
+            "href": "https://aistudio.google.com/prompts/new_chat?model=gemini-helium",
+            "label": "Vyzkoušet Gemini Helium v Google AI Studio"
+          },
+          {
+            "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+            "label": "Oficiální oznámení Googlu z 18. prosince"
+          }
+        ]
+      },
+      {
+        "id": "mene-tokenu",
+        "title": "Co znamená o 40 % méně tokenů",
+        "paragraphs": [
+          "V testu Googlu dosáhlo Helium při výchozím nastavení stejného skóre jako Gemini 4 Hydrogen a spotřebovalo o více než 40 % méně výstupních tokenů. To není příslib o 40 % nižší faktury. Platíte i za vstup a úsporu může snížit třeba to, že některé výstupy musíte opravit nebo celý požadavek zopakovat."
+        ],
+        "links": [
+          {
+            "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+            "label": "Google: srovnání Helia a Hydrogenu"
+          }
+        ]
+      },
+      {
+        "id": "cena-api",
+        "title": "Kolik stojí Gemini Helium přes API",
+        "paragraphs": [
+          "V placeném standardním tarifu stojí milion vstupních tokenů 1,50 USD a milion výstupních 7,50 USD. Do výstupu Google počítá také tokeny spotřebované při uvažování modelu.",
+          "Pro představu: tisíc zpracovaných poptávek po 2 000 vstupních a 500 účtovaných výstupních tokenech vyjde na 6,75 USD za samotné tokeny. Je to modelový příklad bez dalších služeb a opakovaných pokusů."
+        ],
+        "links": [
+          {
+            "href": "https://aistudio.google.com/docs/pricing#gemini-helium",
+            "label": "Oficiální ceník Gemini API pro Helium"
+          }
+        ]
+      },
+      {
+        "id": "prvni-test",
+        "title": "Kde bych Helium zkusila jako první",
+        "paragraphs": [
+          "Začala bych tříděním poptávek. Dejte původnímu modelu i Heliu stejných 30 anonymizovaných zpráv a nechte je vypsat typ požadavku, termín a údaje, které chybí. Vedle rychlosti a ceny si poznamenejte, kolik výsledků jste museli ručně opravit. Levnější model má smysl jen tehdy, když vám nepřidá práci jinde.",
+          "Pokud vaše řešení vyžaduje zpracování přes evropský koncový bod Google Cloud, Helium ho podle vývojářské dokumentace aktuálně nepodporuje. Google pro tento případ uvádí Hydrogen nebo Neon."
+        ],
+        "links": [
+          {
+            "href": "https://docs.cloud.google.com/gemini/platform/models/guides/gemini-helium",
+            "label": "Google Cloud: vývojářský průvodce a podporované regiony"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "href": "/blog/gemini-titanium",
+        "label": "Gemini Titanium: co znamená pro bezpečnost webů"
+      },
+      {
+        "href": "/blog/search-console-ai-overviews-kliky-api",
+        "label": "Jak měřit kliknutí z Google AI Overviews a AI Mode"
+      }
+    ]
+  },
+  {
     "slug": "search-console-ai-overviews-kliky-api",
     "title": "Jak měřit kliknutí z Google AI Overviews a AI Mode",
     "description": "Search Console API umí měřit kliknutí z AI Overviews a AI Mode. Jak nastavit report, co ukáže GA4 a jak poznat, kterým stránkám se věnovat.",
