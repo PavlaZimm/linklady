@@ -3,21 +3,32 @@ import { AnalyticsSettings } from "./analytics-consent";
 export default function SiteFooter() {
   return (
     <>
-      <section className="cf-contact-band">
-        <div className="cf-wrap cf-split">
-          <div>
-            <p className="cf-eyebrow">CHCETE PROBRAT SVŮJ WEB?</p>
-            <h2>
-              Napište mi,
-              <br />
-              co potřebujete. <span aria-hidden="true">✳</span>
-            </h2>
-          </div>
-          <Link href="/kontakt" className="cf-button cf-navy">
-            Probrat projekt ↗
+      <div className="ll">
+        <footer>
+          <a href="#">Nahoru ↑</a>
+          <Link href="/kontakt">
+            Napsat mi
+            <svg
+              className="mail"
+              viewBox="0 0 100 90"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="5"
+              strokeLinejoin="round"
+              strokeLinecap="round"
+              aria-hidden="true"
+            >
+              <path className="lid" d="M7 25L50 57L93 25Z" fill="#ff532e" />
+              <g className="letter">
+                <rect x="17" y="30" width="66" height="43" fill="#f8f7f2" />
+                <path strokeWidth="3" d="M28 42H69M28 50H55" />
+              </g>
+              <path d="M7 25L50 57L93 25V80H7Z" fill="#ff532e" />
+              <path d="M8 79L39 49M92 79L61 49" />
+            </svg>
           </Link>
-        </div>
-      </section>
+        </footer>
+      </div>
       <footer className="cf-footer">
         <div className="cf-wrap">
           <div className="cf-footer-grid">

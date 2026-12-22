@@ -34,8 +34,26 @@ export const guides: Guide[] = [
     heroImage: '/blog/seo-optimalizace-webu.webp',
     heroAlt: 'Ilustrační schéma optimalizace stránky: titulek a meta popisek, nadpisy a odkazy, obrázky a strukturovaná data v barvách LinkLady.',
     ctaLabel: 'Chci probrat SEO a GEO pro svůj web',
-    intro: 'Máte hotový firemní web, na počítači i mobilu vypadá slušně, ale z Googlu ani z AI odpovědí skoro nikdo nechodí. Dobrá SEO a GEO optimalizace nezačíná chrlěním článků, ale správně postavenými vstupními stránkami. Níže máte přehled všech prvků, které Google a AI vyhledávače čtou, ověřený proti aktuální dokumentaci Googlu k prosinci 2026.',
+    updated: '2026-12-22',
+    intro: 'Zkuste si otevřít svůj web na telefonu. Kolik kliknutí vás dělí od ceny služby nebo termínu kurzu? Právě u takové otázky začíná úprava stránky pro vyhledávání. Ukážu vám, co napsat do titulku, kam dát odpověď a jak v Search Console ověřit, jestli lidé stránku nacházejí.',
     sections: [
+      {
+        id: 'prosincova-aktualizace',
+        title: 'Po aktualizaci Googlu klesly prokliky. Kde začít?',
+        paragraphs: [
+          'Prosincová aktualizace hlavního algoritmu skončila 18. prosince 2026. Google doporučuje s vyhodnocením počkat alespoň týden. Letos do srovnání zasáhnou Vánoce, takže u některých služeb bude užitečné podívat se i na stejné období loni.',
+          'Představte si, že u stránky „Autoškola Bílina“ klesly prokliky ze 40 na 20. Pokud se zároveň počet zobrazení snížil z 1 000 na 500, míra prokliku zůstala na 4 %. Samotná čísla tedy nestačí k závěru, že potřebujete lepší titulek.',
+        ],
+        bullets: [
+          'V přehledu Výkon v Search Console porovnejte stejně dlouhá období před aktualizací a po ní. Dny samotného zavádění vynechte.',
+          'Na kartě Stránky vyberte konkrétní adresu. V Dotazech zjistěte, zda pokles souvisí s názvem firmy, cenou kurzu nebo třeba termíny jízd.',
+          'Porovnejte výsledky na mobilu a počítači. Pokud lidé hledají cenu, zkuste ji sami najít na telefonu. Zkontrolujte i to, jestli se tabulka vejde na obrazovku.',
+        ],
+        links: [
+          { href: 'https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X', label: 'Google Search Status Dashboard – prosinec 2026' },
+          { href: 'https://developers.google.com/search/docs/ranking/core-updates', label: 'Jak Google doporučuje vyhodnotit změny návštěvnosti' },
+        ],
+      },
       {
         id: 'seo-vs-geo',
         title: 'Co je SEO a co k němu přidává GEO',
@@ -52,14 +70,14 @@ export const guides: Guide[] = [
         id: 'titulek-a-popisek',
         title: 'Titulek stránky a meta popisek',
         paragraphs: [
-          'Každá vstupní stránka má cílit na jeden okruh příbuzných dotazů a mít vlastní, unikátní titulek (<title>) i meta popisek. Titulek je nejsilnější signál pro vyhledávač i první řádek, podle kterého se člověk rozhoduje, jestli klikne.',
-          'Starší návody často doporučovaly dávat před titulek dekorativní znaky typu šipek nebo do popisku skládat několik emoji. V roce 2026 už to nefunguje: Google takové ozdoby běžně vynechává nebo titulek přepíše podle nadpisu H1 na stránce.',
+          'Pro každou stránku napište výstižný titulek. Google při sestavování odkazu ve výsledcích využívá také hlavní nadpis, další text na stránce nebo text odkazů, které na ni vedou.',
+          'U stránky autoškoly bych místo „Naše nabídka“ zvolila „Řidičský průkaz skupiny B v Bílině | Autoškola Jana“. Když na ní uvádíte cenu a termín nejbližšího kurzu, zmiňte je i v popisku. Google může pro každý dotaz vybrat jiný úryvek přímo z textu. Pro titulek ani popisek nestanovuje pevný počet znaků.',
         ],
         table: {
           headers: ['Prvek', 'Co funguje v roce 2026', 'Čemu se vyhnout'],
           rows: [
-            ['Titulek (<title>)', '40 až 60 znaků včetně názvu webu, hlavní téma na začátku, přesná shoda s obsahem stránky', 'Stejný titulek na více stránkách, vycpávání klíčovými slovy, dekorativní znaky a emoji'],
-            ['Meta popisek', 'Nejdůležitější sdělení do prvních 120 znaků, celkem nejvýš 155 znaků, konkrétní přínos pro čtenáře', 'Obecné fráze bez důkazu, prázdný popisek u hlavních služeb, shluky emotikonů'],
+            ['Titulek (<title>)', 'Hlavní téma na začátku, případně lokalita a název firmy', 'Stejný titulek na více stránkách, vycpávání klíčovými slovy, dekorativní znaky a emoji'],
+            ['Meta popisek', 'Stručné shrnutí s konkrétní informací, kterou čtenář na stránce najde', 'Obecné fráze bez důkazu, prázdný popisek u hlavních služeb, shluky emotikonů'],
           ],
         },
         links: [
@@ -72,7 +90,7 @@ export const guides: Guide[] = [
         title: 'Nadpisy, sémantika a text pro SEO i GEO',
         paragraphs: [
           'Stránka má mít jeden hlavní nadpis H1 a pod ním logicky poskládané podnadpisy H2 a H3 bez přeskakování úrovní. Pomáhá to čtenářům na mobilu, čtečkám obrazovky i AI systémům, které si z textu vybírají samostatné sekce.',
-          'Staré pravidlo o povinném počtu slov a tučném zvýrazňování klíčových slov pro roboty už neplatí. Google hodnotí užitečnost a skutečnou zkušenost (E-E-A-T), ne délku textu. Tučné písmo používejte jen tam, kde usnadní lidem orientaci, a česká klíčová slova normálně skloňujte.',
+          'Google neudává doporučený počet slov. U ceníku může stačit tabulka a vysvětlení, co je v ceně. U návodu na výběr kurzu se hodí i příklady. Tučně zvýrazněte údaje, které lidé hledají při rychlém čtení.',
         ],
         bullets: [
           'Pod otázkovým podnadpisem odpovězte přímo a věcně hned v prvním odstavci, bez zdlouhavé omáčky.',
@@ -110,7 +128,7 @@ export const guides: Guide[] = [
         title: 'Open Graph a strukturovaná data (JSON-LD)',
         paragraphs: [
           'Když někdo sdílí váš odkaz na LinkedInu, Facebooku nebo v chatu, vzhled náhledové karty řídí Open Graph značky. Základní pětice je og:url (kanonická adresa), og:title, og:description, og:type (website nebo article) a og:image v rozměru 1200 × 630 px (poměr stran 1,91 : 1).',
-          'Pro Google a AI vyhledávání k tomu přidejte čistá strukturovaná data JSON-LD, která přesně odpovídají viditelnému obsahu stránky: Article pro články, BreadcrumbList pro drobečkovou navigaci, Organization nebo LocalBusiness pro firmu a Person pro autora. Zastaralé schéma FAQPage už Google u běžných webů nezobrazuje, takže ho do nových článků nepřidávám.',
+          'Strukturovaná data pomáhají vyhledávači rozpoznat článek, jeho autora nebo drobečkovou navigaci. Uvádějte jen údaje, které odpovídají tomu, co čtenář vidí. Ani správně vyplněná data nezaručují rozšířený výsledek ve vyhledávání.',
         ],
       },
       {
@@ -249,17 +267,31 @@ export const guides: Guide[] = [
     description: 'Jak psát texty na web s pomocí AI tak, aby obstály u čtenářů i v Googlu. Zásady E-E-A-T, rozdělení práce, modelové srovnání a časté mýty.',
     topic: 'SEO',
     date: '2026-12-07',
+    updated: '2026-12-22',
     heroImage: '/blog/jak-psat-texty-eeat-ai.webp',
     heroAlt: 'Ilustrační schéma psaní s AI: vlastní zkušenost, návrh od AI a kontrola autorky podle otázek kdo, jak a proč v barvách LinkLady.',
     ctaLabel: 'Chci probrat texty a SEO',
     intro: 'Otevřete AI nástroj, zadáte mu popis své firmy a za deset vteřin máte pět hladkých odstavců na stránku služeb nebo na blog. Text působí uhlazeně, jenže kdybyste v něm vyměnili název firmy, seděl by na dalších dvacet konkurentů. Právě v tomhle bodě rozhoduje, jestli stránka přivede poptávky, nebo zapadne.',
     sections: [
       {
+        id: 'ukazka-z-projektu',
+        title: 'Co AI z popisu zakázky nevyčte',
+        paragraphs: [
+          'Když do zadání napíšu jen „formulář pro Yes.cz“, snadno vznikne věta „Moderní formulář šetří zákazníkům čas.“ Kolik času? Bez měření to nevím. Navíc se z textu vytratilo to nejdůležitější. Formulář je součástí aukčního systému.',
+          'Na web bych dala tuhle verzi. „Pro Yes.cz jsem vytvořila aukční systém. Zákazník může do jedné poptávky přidat několik produktů, u každého zadat množství a zvolit požadovaný termín dodání. Formulář je k dispozici v češtině i angličtině.“',
+          'Při kontrole návrhu označte každé tvrzení, které slibuje výsledek. Dokážete ho doložit daty, ukázkou práce nebo vyjádřením klienta? Pokud máte jen snímek obrazovky, popište, co na něm zákazník dokáže udělat.',
+        ],
+        links: [
+          { href: '/projekty/yes', label: 'Ukázka aukčního systému Yes.cz' },
+          { href: 'https://developers.google.com/search/docs/fundamentals/creating-helpful-content', label: 'Otázky Googlu pro kontrolu kvality obsahu' },
+        ],
+      },
+      {
         id: 'co-vadi-googlu',
         title: 'Co Googlu na AI textech skutečně vadí',
         paragraphs: [
           'Google samotné použití umělé inteligence nezakazuje. Ve své dokumentaci k AI obsahu opakovaně uvádí, že hodnotí užitečnost a kvalitu výsledného textu bez ohledu na to, jakým nástrojem vznikl.',
-          'Problém nastává jinde. Zásady proti spamu výslovně míří na takzvané hromadné zneužívání obsahu (scaled content abuse), tedy chrlění desítek či stovek zaměnitelných stránek jen kvůli pozicím ve vyhledávání. Nezáleží přitom, jestli takové texty vygenerovala AI, nebo je narychlo přepsal člověk.',
+          'Problém nastává jinde. Zásady proti spamu výslovně míří na takzvané hromadné zneužívání obsahu (scaled content abuse), tedy chrlení desítek či stovek zaměnitelných stránek jen kvůli pozicím ve vyhledávání. Nezáleží přitom, jestli takové texty vygenerovala AI, nebo je narychlo přepsal člověk.',
           'Užitečnost obsahu navíc Google vyhodnocuje i za web jako celek. Když na firemní web nasypete dvacet prázdných článků bez vlastní zkušenosti a ověřených údajů, mohou stáhnout dolů i stránky, na kterých vám záleží.',
         ],
         links: [

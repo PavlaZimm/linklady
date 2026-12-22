@@ -22,10 +22,10 @@ export default function AnalyticsConsent() {
     if (openedByUser.current) document.getElementById('analytics-settings')?.focus()
   }
   if (!open) return null
-  return <section aria-labelledby="analytics-heading" className="border-t border-slate-300 bg-white px-5 py-6">
+  return <section aria-labelledby="analytics-heading" className="ll-consent">
     <div className="mx-auto max-w-5xl">
-      <h2 ref={heading} tabIndex={-1} id="analytics-heading" className="text-xl font-bold">Pomůžete mi zlepšovat web?</h2>
-      <p className="mt-2 max-w-3xl">S vaším souhlasem použiju Google Analytics a Ahrefs Analytics k měření návštěvnosti a používání webu. Bez souhlasu tyto nástroje nenačítám. Volbu můžete změnit v patičce. <Link href="/soukromi" className="underline">Informace o údajích a měření</Link></p>
+      <h2 ref={heading} tabIndex={-1} id="analytics-heading" className="text-xl font-bold">Můžu měřit návštěvnost?</h2>
+      <p className="mt-2 max-w-3xl">Google Analytics a Ahrefs spustím jen se souhlasem. Volbu změníte v patičce. <Link href="/soukromi" className="underline">Podrobnosti</Link></p>
       <div className="mt-4 flex flex-wrap gap-3">
         <button type="button" onClick={() => choose(false)} className="rounded-full border-2 border-[#151D32] px-5 py-3 font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">Bez analytiky</button>
         <button type="button" onClick={() => choose(true)} className="rounded-full border-2 border-[#151D32] bg-[#151D32] px-5 py-3 font-semibold text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">Povolit analytiku</button>

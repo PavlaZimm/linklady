@@ -5,8 +5,8 @@ import sitemap from "../app/sitemap";
 import { pageMetadata } from "../lib/creative-metadata";
 
 describe("Creative Flow URL and content integrity", () => {
-  it("contains nine distinct projects and six featured projects in the agreed order", () => {
-    expect(new Set(projects.map((p) => p.slug)).size).toBe(9);
+  it("contains twelve distinct projects and six featured projects in the agreed order", () => {
+    expect(new Set(projects.map((p) => p.slug)).size).toBe(12);
     expect(projects.slice(0, 6).map((p) => p.slug)).toEqual([
       "flyqueens",
       "spacelady",
@@ -15,9 +15,9 @@ describe("Creative Flow URL and content integrity", () => {
       "tripradar",
       "bilinsko",
     ]);
-    expect(projects.filter((p) => p.category === "apps")).toHaveLength(2);
+    expect(projects.filter((p) => p.category === "apps")).toHaveLength(4);
     expect(projects.filter((p) => p.category === "content")).toHaveLength(4);
-    expect(projects.filter((p) => p.category === "other")).toHaveLength(3);
+    expect(projects.filter((p) => p.category === "other")).toHaveLength(4);
   });
   it("preserves legacy SEO URLs and excludes unfinished case studies from sitemap", () => {
     const urls = sitemap().map((p) => p.url);

@@ -189,8 +189,8 @@ export default function WebovaAplikacePage() {
           <section id="priklady" className={sectionClass} aria-labelledby="priklady-nadpis">
             <h2 id="priklady-nadpis" className={headingClass}>Příklady webových aplikací</h2>
             <p className="mb-6">V&nbsp;Google Docs upravujete dokument, ve Fakturoidu vystavujete faktury. Ve firmě může podobně fungovat klientský portál s&nbsp;doklady, evidence zakázek nebo rezervační systém.</p>
-            <h3 className="text-xl font-semibold text-gray-900 mb-3">Moje ukázka: poptávkový systém pro Yes.cz</h3>
-            <p className="mb-6">Pro Yes.cz jsem vytvořila formulář pro poptávky produktů. Zákazník zadá specifikaci a&nbsp;počet kusů, může přidat další položky stejné značky a&nbsp;vybere požadovaný termín dodání. Formulář je dostupný česky i&nbsp;anglicky.</p>
+            <h3 className="text-xl font-semibold text-gray-900 mb-3">Moje ukázka: aukční systém pro Yes.cz</h3>
+            <p className="mb-6">Pro Yes.cz jsem vytvořila aukční systém. Jeho součástí je formulář pro poptávky produktů. Zákazník zadá specifikaci a&nbsp;počet kusů, může přidat další položky stejné značky a&nbsp;vybere požadovaný termín dodání. Formulář je dostupný česky i&nbsp;anglicky.</p>
             <figure className="mb-6">
               <Image src="/projects/yes-rfq-formular.jpg" alt="Formulář Yes.cz s výběrem značky, specifikací produktu, počtem kusů a tlačítkem pro přidání další položky" width={1440} height={710} sizes="(max-width: 768px) 100vw, 704px" className="w-full h-auto rounded-lg border border-gray-200" />
               <figcaption className="text-sm mt-3">Snímek obrazovky poptávkového formuláře Yes.cz: výběr produktů a&nbsp;zadání množství.</figcaption>

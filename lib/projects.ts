@@ -142,14 +142,15 @@ export const projects: Project[] = [
     category: "other",
     tag: "SPOLKOVÝ WEB",
     heading: "Web ČSZ Novosedlice.",
-    description: "Projekt pro ČSZ Novosedlice.",
+    description: "Web Českého svazu žen v Novosedlicích.",
     url: "https://csznovosedlice.cz/",
     paragraphs: [
-      "Webový projekt pro ČSZ Novosedlice. Odkaz na web najdete níže.",
+      "Na nový web jsem přenesla texty i fotografie. Členky spolku si samy upravují kontakty a doplňují fotogalerii z akcí.",
     ],
-    features: [],
+    features: ["Fotogalerie akcí","Správa kontaktů"],
+    screenshot:{src:"/showcase/csznovosedlice.cz.webp",alt:"Web Českého svazu žen",caption:"ČSZ Novosedlice",href:"https://csznovosedlice.cz/"},
     source: "https://csznovosedlice.cz/",
-    pending: true,
+
   },
   {
     slug: "vse-pro-mineraly",
@@ -188,6 +189,9 @@ export const projects: Project[] = [
     ],
     source: "/webova-aplikace",
   },
+{"slug": "traseto", "name": "Traseto", "art": "truck", "tag": "DOPRAVA", "category": "apps", "heading": "Doklady k přepravě přímo z telefonu.", "description": "Doklady k přepravě přímo z telefonu.", "url": "https://traseto.cz/", "paragraphs": ["Řidič po předání nákladu vyfotí doklady telefonem. V kanceláři hned vidí, kde doklady chybí a které přepravy už můžou fakturovat."], "features": ["Přehled přeprav", "Kontrola dokladů"], "source": "https://traseto.cz/", "screenshot": {"src": "/showcase/traseto.cz.webp", "alt": "Traseto s přehledem přeprav a stavem dokladů", "caption": "Traseto", "href": "https://traseto.cz/"}},
+{"slug": "autoschool", "name": "Autoschool", "art": "auto", "tag": "VÝUKA", "category": "apps", "heading": "Příprava na řidičák.", "description": "Příprava na řidičák.", "url": "https://autoschool.cz/", "paragraphs": ["Kdo má na křižovatce přednost? Vyzkoušejte si otázky k řidičáku, přečtěte si vysvětlení a najděte autoškolu poblíž."], "features": ["Cvičné otázky", "Mapa autoškol"], "source": "https://autoschool.cz/", "screenshot": {"src": "/showcase/autoschool.cz.webp", "alt": "Autoschool s ukázkovou otázkou o přednosti na křižovatce", "caption": "Autoschool", "href": "https://autoschool.cz/"}},
+{"slug": "yes", "name": "Yes.cz", "art": "yes", "tag": "AUKČNÍ SYSTÉM", "category": "other", "heading": "Od výběru produktů po termín dodání.", "description": "Od výběru produktů po termín dodání.", "url": "https://yes.cz/", "paragraphs": ["Pro Yes.cz jsem vytvořila aukční systém. V jeho českém i anglickém formuláři zákazník zadá více produktů, množství a termín dodání."], "features": ["Více položek v jedné poptávce", "Česká a anglická verze"], "source": "/webova-aplikace", "screenshot": {"src": "/showcase/yes-rfq-formular.webp", "alt": "Zadání poptávky v aukčním systému Yes.cz", "caption": "Yes.cz", "href": "https://yes.cz/"}},
 ];
 export const categories = [
   { id: "all", label: "Všechny" },

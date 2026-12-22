@@ -1,10 +1,5 @@
 import "./globals.css";
-import { Manrope } from "next/font/google";
-const manrope = Manrope({
-  subsets: ["latin", "latin-ext"],
-  display: "swap",
-  variable: "--font-manrope",
-});
+import "./redesign.css";
 
 import { headers } from "next/headers";
 import type { Metadata } from "next";
@@ -96,7 +91,7 @@ const jsonLd = {
       "@type": "Person",
       "@id": "https://www.linklady.cz/#person",
       name: "Pavla Zimmermannová",
-      url: "https://www.linklady.cz",
+      url: "https://www.linklady.cz/o-mne",
       image: "https://www.linklady.cz/profile.jpg",
       jobTitle: "Online marketing specialistka",
       description:
@@ -192,7 +187,7 @@ export default async function RootLayout({
   const nonce = (await headers()).get("x-nonce") ?? "";
 
   return (
-    <html lang="cs" className={manrope.variable}>
+    <html lang="cs">
       <head>
         <script
           nonce={nonce}

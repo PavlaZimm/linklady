@@ -38,7 +38,7 @@ export default async function GuidePage({params}:Props) {
       <p>{guide.intro}</p>
       <p className="text-sm"><Link href="/o-mne" className="underline">Pavla Zimmermannová</Link> · <time dateTime={guide.date}>{formatDate(guide.date)}</time>{guide.updated && <> · Aktualizováno <time dateTime={guide.updated}>{formatDate(guide.updated)}</time></>}</p>
     </div></header>
-    <article className="cf-wrap cf-section cf-service-body">
+    <article className="cf-wrap cf-section cf-service-body reading">
       {guide.heroImage && <ArticleHeroImage src={guide.heroImage} alt={guide.heroAlt ?? guide.title} />}
       <nav aria-label="Obsah článku" className="rounded-2xl bg-slate-50 p-6"><h2>Obsah článku</h2><ul>{guide.sections.map(s => <li key={s.id}><a href={`#${s.id}`} className="underline">{s.title}</a></li>)}</ul></nav>
       {guide.sections.map(section => <section key={section.id} id={section.id}>
@@ -52,9 +52,9 @@ export default async function GuidePage({params}:Props) {
             <tbody>{section.table.rows.map((row,i) => <tr key={i}>{row.map((cell,j) => j === 0 ? <th key={j} scope="row">{cell}</th> : <td key={j} style={{ ['--cell-label' as string]: JSON.stringify(section.table!.headers[j] ?? '') }}>{cell}</td>)}</tr>)}</tbody>
           </table>
         </div>}
-        {section.links?.map(link => <p key={link.href}><Link className="cf-text-link" href={link.href}>{link.label} ↗</Link></p>)}
+        {section.links?.map(link => <p key={link.href}><Link className="cf-text-link" href={link.href}>{link.label}</Link></p>)}
       </section>)}
-      <section><h2>Navazující čtení a služby</h2><ul>{guide.related.map(link => <li key={link.href}><Link className="cf-text-link" href={link.href}>{link.label} ↗</Link></li>)}</ul><p>Autorka: <Link href="/o-mne" className="underline">Pavla Zimmermannová</Link>, SEO, tvorba webů a aplikací.</p><div className="cf-buttons"><Link href="/kontakt" className="cf-button">{guide.ctaLabel ?? "Probrat vlastní projekt"} ↗</Link></div></section>
+      <section><h2>Navazující čtení a služby</h2><ul>{guide.related.map(link => <li key={link.href}><Link className="cf-text-link" href={link.href}>{link.label}</Link></li>)}</ul><p>Autorka: <Link href="/o-mne" className="underline">Pavla Zimmermannová</Link>, SEO, tvorba webů a aplikací.</p><div className="cf-buttons"><Link href="/kontakt" className="cf-button">{guide.ctaLabel ?? "Probrat vlastní projekt"}</Link></div></section>
     </article>
   </main><SiteFooter /></>
 }

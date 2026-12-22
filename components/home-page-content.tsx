@@ -1,243 +1,161 @@
+/* eslint-disable @next/next/no-img-element -- Local precompressed WebP screenshots in fixed aspect-ratio containers. */
 import Link from "next/link";
-import Image from "next/image";
 import SiteFooter from "./site-footer";
-import ProjectCard from "./project-card";
-import { projects } from "@/lib/projects";
-import GoogleReviews from "./google-reviews";
+import InteractiveHero from "./interactive-hero";
+import WorkSamples from "./work-samples";
 export default function HomePageContent() {
   return (
     <>
-      <main id="main-content">
-        <section className="cf-hero">
-          <div className="cf-wrap cf-hero-grid">
-            <div className="cf-hero-copy">
-              <p className="cf-eyebrow">PAVLA ZIMMERMANNOVÁ / LINKLADY</p>
-              <h1>
-                Weby pro firmy.
-                <br />
-                <em>SEO pro váš web.</em>
-                <span className="cf-star" aria-hidden="true">
-                  ✳
-                </span>
-              </h1>
-              <p className="cf-hero-description">
-                Tvořím webové stránky a pomáhám firmám se SEO. Připravím
-                obsah a technické řešení tak, aby zákazníci našli vaši
-                nabídku, rozuměli jí a snadno se vám ozvali.
+      <main id="main-content" className="ll">
+        <InteractiveHero />
+        <section className="clients" id="prace">
+          <div className="clienthead">
+            <h2>Pro klienty</h2>
+            <a href="#vlastni" className="line">
+              Moje vlastní projekty ↓
+            </a>
+          </div>
+          <div className="cases">
+            <Link href="/projekty/autoskola-jana">
+              <figure>
+                <img
+                  loading="lazy"
+                  src="/showcase/autoskolajana.cz.webp"
+                  alt="Web Autoškoly Jana v Bílině"
+                />
+              </figure>
+              <h3>Autoškola Jana</h3>
+              <p>
+                Škola si na webu sama upraví ceník, vypíše termíny kurzů a přidá
+                aktuality.
               </p>
-              <div className="cf-buttons">
-                <Link href="/kontakt" className="cf-button">
-                  Probrat projekt ↗
-                </Link>
-                <Link href="/projekty" className="cf-button cf-outline">
-                  Moje práce →
-                </Link>
-              </div>
-            </div>
-            <div className="cf-hero-art" aria-hidden="true">
-              <div className="cf-orbit" />
-              <div className="cf-browser">
-                <div className="cf-browser-bar">
-                  <span>● ● ●</span> LINKLADY / WEBY A SEO
-                </div>
-                <h2>
-                  S čím vám
-                  <br />pomůžu.
-                </h2>
-                <div>
-                  <b>01 ↗</b> SEO & obsah
-                </div>
-                <div>
-                  <b>02 ↗</b> Web & UX
-                </div>
-                <div>
-                  <b>03 ✳</b> AI & automatizace
-                </div>
-              </div>
-              <span className="cf-sticker">OD NÁPADU K WEBU</span>
-              <span className="cf-sticker cf-sticker-lower">
-                WEBY OD PAVLY
-              </span>
-            </div>
-          </div>
-        </section>
-        <div className="cf-ticker" aria-hidden="true">
-          <div className="cf-wrap">
-            {[
-              "SEO & OBSAH",
-              "MODERNÍ WEBY",
-              "WEBOVÉ APLIKACE",
-              "AI AUTOMATIZACE",
-            ].map((t) => (
-              <span key={t}>✳ {t}</span>
-            ))}
-          </div>
-        </div>
-        <section className="cf-section cf-wrap">
-          <p className="cf-eyebrow">01 / CO PRO VÁS UMÍM</p>
-          <h2>
-            Tvorba webů
-            <br />
-            a péče o ně.
-          </h2>
-          <p className="cf-lede">
-            Potřebujete nový web, nebo chcete zlepšit ten současný?
-            Začneme tím, co pomůže vašim zákazníkům najít vás a pochopit vaši nabídku.
-          </p>
-          <div className="cf-service-grid cf-primary-services">
-            {[
-              {
-                title: "SEO služby a konzultace",
-                description:
-                  "Audity, klíčová slova, technické SEO, obsah a linkbuilding. Úvodní 15min konzultace zdarma · Audit od 5 000 Kč · Správa od 8 000 Kč/měs.",
-                href: "/sluzby/seo",
-                symbol: "↗",
-                label: "SEO služby a ceník",
-              },
-              {
-                title: "Tvorba webových stránek",
-                description: "Firemní weby na míru, promyšlená struktura, obsah a SEO od začátku. Jednoduchý web od 9 000 Kč, konkrétní cena předem.",
-                href: "/sluzby/tvorba-webu",
-                symbol: "▧",
-                label: "Tvorba webů",
-              },
-            ].map((s) => (
-              <article className="cf-service" key={s.title}>
-                <span className="cf-service-symbol" aria-hidden="true">
-                  {s.symbol}
-                </span>
-                <h3>{s.title}</h3>
-                <p>{s.description}</p>
-                <Link className="cf-text-link" href={s.href}>
-                  {s.label} ↗
-                </Link>
-              </article>
-            ))}
-          </div>
-          <aside className="cf-supporting-services" aria-label="Navazující služby">
-            <div>
-              <h3>Potřebujete aplikaci nebo automatizaci?</h3>
-              <p>Web můžeme doplnit aplikací nebo propojit s nástroji, které vám usnadní každodenní práci.</p>
-            </div>
-            <div className="cf-supporting-links">
-              <Link className="cf-text-link" href="/sluzby/webove-aplikace">Webové aplikace ↗</Link>
-              <Link className="cf-text-link" href="/sluzby/ai-automatizace">AI a automatizace ↗</Link>
-            </div>
-          </aside>
-        </section>
-        <section className="cf-project-section">
-          <div className="cf-wrap cf-section">
-            <div className="cf-split">
-              <div>
-                <p className="cf-eyebrow">02 / VYBRANÉ PROJEKTY</p>
-                <h2>
-                  Weby a aplikace,
-                  <br />
-                  které jsem vytvořila.
-                </h2>
-              </div>
-              <Link className="cf-text-link" href="/projekty">
-                Všech devět projektů ↗
-              </Link>
-            </div>
-            <p className="cf-lede">
-              Od leteckých dat přes vesmír až po cestování a místa kolem nás.
-            </p>
-            <p className="cf-art-note">
-              Ilustrace představují zaměření projektů; nejsou snímky jejich
-              webů.
-            </p>
-            <div className="cf-project-grid">
-              {projects.slice(0, 6).map((p) => (
-                <ProjectCard project={p} key={p.slug} />
-              ))}
-            </div>
-            <div className="cf-center">
-              <Link className="cf-button cf-blue" href="/projekty">
-                Prohlédnout celé portfolio ↗
-              </Link>
-            </div>
-          </div>
-        </section>
-        <GoogleReviews />
-        <section className="cf-wrap cf-section cf-about">
-          <div className="cf-portrait">
-            <Image
-              src="/profile.jpg"
-              alt="Pavla Zimmermannová"
-              width={665}
-              height={1000}
-              sizes="(max-width: 700px) 90vw, 40vw"
-            />
-            <span>PAVLA / LINKLADY ✳</span>
-          </div>
-          <div>
-            <p className="cf-eyebrow">03 / ZA ZNAČKOU LINKLADY</p>
-            <h2>
-              Ahoj, já jsem Pavla.
-              <br />A mám ráda, když
-              <br />
-              věci fungují.
-            </h2>
-            <p className="cf-lede">
-              V online marketingu pracuji od roku 2015. Věnuji se SEO,
-              obsahu a správě webů, při vývoji používám také AI. Baví
-              mě vymýšlet a tvořit weby, které lidé využijí.
-            </p>
-            <Link className="cf-button cf-blue" href="/o-mne">
-              Více o mně ↗
+              <span className="line">Detail projektu</span>
+            </Link>
+            <Link href="/projekty/yes">
+              <figure>
+                <img
+                  loading="lazy"
+                  src="/showcase/yes-rfq-formular.webp"
+                  alt="Zadání poptávky v aukčním systému Yes.cz"
+                />
+              </figure>
+              <h3>Yes.cz</h3>
+              <p>
+                Pro Yes.cz jsem vytvořila aukční systém. V jeho českém i
+                anglickém formuláři zákazník zadá více produktů, množství a
+                termín dodání.
+              </p>
+              <span className="line">Detail projektu</span>
+            </Link>
+            <Link href="/projekty/csz-novosedlice">
+              <figure>
+                <img
+                  loading="lazy"
+                  src="/showcase/csznovosedlice.cz.webp"
+                  alt="Web Českého svazu žen v Novosedlicích"
+                />
+              </figure>
+              <h3>Český svaz žen Novosedlice</h3>
+              <p>
+                Na nový web jsem přenesla texty i fotky. Členky spolku si teď
+                samy upraví kontakty a doplní fotogalerii z akcí.
+              </p>
+              <span className="line">Detail projektu</span>
+            </Link>
+            <Link href="/projekty/vse-pro-mineraly">
+              <figure>
+                <img
+                  loading="lazy"
+                  src="/showcase/vsepromineraly.cz.webp"
+                  alt="Katalog vitrín a vybavení pro sběratele minerálů"
+                />
+              </figure>
+              <h3>Vše pro minerály</h3>
+              <p>
+                Pro rodinnou firmu jsem připravila katalog s filtry, košíkem a
+                anglickou verzí. Produkty si firma spravuje sama.
+              </p>
+              <span className="line">Detail projektu</span>
             </Link>
           </div>
         </section>
-        <section className="cf-wrap cf-section cf-process">
-          <p className="cf-eyebrow">04 / JAK SPOLUPRACUJI</p>
-          <h2>
-            Jak se domluvíme
-            <br />a pustíme do práce.
-          </h2>
-          <div className="cf-service-grid">
-            {[
-              [
-                "01",
-                "Probereme zadání",
-                "Probereme váš záměr, současný web i to, co potřebujete změnit.",
-              ],
-              [
-                "02",
-                "Domluvíme postup",
-                "Navrhnu postup a společně domluvíme rozsah práce i priority.",
-              ],
-              [
-                "03",
-                "Připravím a otestuji řešení",
-                "Řešení připravím, otestuji a projdeme si ho před spuštěním.",
-              ],
-            ].map(([n, t, d]) => (
-              <article key={n}>
-                <p className="cf-eyebrow">{n}</p>
-                <h3>{t}</h3>
-                <p>{d}</p>
-              </article>
-            ))}
+        <WorkSamples />
+        <section className="services" id="sluzby">
+          <h2>S čím vám pomůžu</h2>
+          <div className="offers">
+            <Link href="/sluzby/tvorba-webu">
+              <svg viewBox="0 0 72 64" aria-hidden="true">
+                <circle cx="27" cy="33" r="23" fill="#ff502b" stroke="none" />
+                <path fill="#f8f7f2" d="M16 9H65V47H16Z" />
+                <path d="M16 19H65M22 14h1m4 0h1m4 0h1M23 26h20M23 32h12" />
+                <path
+                  fill="#181818"
+                  d="M43 32L64 47L54 48L59 58L53 61L48 50L41 58Z"
+                />
+              </svg>
+              <b>Tvorba webů</b>
+              <p>
+                Navrhnu strukturu, připravím texty a postavím web. Cena platí
+                pro jednoduchou prezentaci.
+              </p>
+              <span className="line">Od 9 000 Kč</span>
+            </Link>
+            <Link href="/sluzby/seo">
+              <svg viewBox="0 0 72 64" aria-hidden="true">
+                <circle cx="42" cy="24" r="20" fill="#ff502b" stroke="none" />
+                <circle cx="29" cy="28" r="21" />
+                <path d="M12 38L25 25L31 31L45 17M37 17H45V25" />
+                <path strokeWidth="7" d="M45 44L60 59" />
+              </svg>
+              <b>SEO audit</b>
+              <p>
+                Prověřím, kde ve vyhledávání ztrácíte návštěvníky. Dostanete
+                seznam oprav podle důležitosti.
+              </p>
+              <span className="line">Od 5 000 Kč</span>
+            </Link>
+            <Link href="/sluzby/ai-automatizace">
+              <svg viewBox="0 0 72 64" aria-hidden="true">
+                <circle cx="32" cy="32" r="18" fill="#ff502b" stroke="none" />
+                <ellipse
+                  cx="35"
+                  cy="32"
+                  rx="33"
+                  ry="12"
+                  transform="rotate(-35 35 32)"
+                />
+                <ellipse
+                  cx="35"
+                  cy="32"
+                  rx="33"
+                  ry="12"
+                  transform="rotate(35 35 32)"
+                />
+                <circle cx="56" cy="14" r="5" fill="#181818" />
+              </svg>
+              <b>AI aplikace</b>
+              <p>
+                Propojím nástroje, které už používáte. Třeba tak, aby se z
+                e-mailů samy připravily podklady pro nabídku.
+              </p>
+              <span className="line">Podle zadání</span>
+            </Link>
           </div>
-          <div className="cf-faq">
-            <details>
-              <summary>Musím mít hotové zadání?</summary>
-              <p>
-                Nemusíte. Napište, co řešíte, a společně upřesníme, kde začít.
-              </p>
-            </details>
-            <details>
-              <summary>Můžeme navázat na můj současný web?</summary>
-              <p>
-                Ano. Nejdřív se podíváme na jeho obsah, technický stav a cíle.
-                Podle toho zvolíme vhodné úpravy.
-              </p>
-            </details>
-            <details>
-              <summary>Spolupracujete i na dálku?</summary>
-              <p>Ano, zadání i jednotlivé kroky můžeme probrat online.</p>
-            </details>
+        </section>
+        <section id="pavla" className="end">
+          <h2>
+            Za Linklady stojím já,
+            <br />
+            Pavla Zimmermannová.
+          </h2>
+          <div>
+            <p>
+              Od roku 2015 se věnuju online marketingu. A když chci vyzkoušet
+              nový nápad, stavím vlastní weby.
+            </p>
+            <Link className="line" href="/o-mne">
+              Víc o mně
+            </Link>
           </div>
         </section>
       </main>
