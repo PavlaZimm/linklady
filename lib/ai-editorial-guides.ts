@@ -4,6 +4,379 @@ import type { Guide } from './editorial-guides'
 // nikoli automaticky potvrzené funkce autorčina lokálního nástroje.
 export const aiGuides: Guide[] = [
   {
+    "slug": "claude-opus-5-6",
+    "title": "Claude Opus 5.6: cena, výkon a Claude Code",
+    "description": "Co umí Claude Opus 5.6, kolik stojí API a jak si na vlastním projektu ověřit, zda se vyplatí přechod z Opus 5.5.",
+    "topic": "AI",
+    "date": "2026-12-22",
+    "heroImage": "/blog/claude-opus-5-6.webp",
+    "heroAlt": "Ilustrační schéma práce modelu Claude Opus 5.6: zadání, změny kódu a ověření výsledku.",
+    "ctaLabel": "Chci probrat vývoj vlastní aplikace",
+    "intro": "Anthropic 21. prosince 2026 představil Claude Opus 5.6 a Sonnet 5.6. U Opusu jde o výraznější posun u složitých úkolů: práce s rozsáhlým kódem, vizualizace, čtení dokumentů i kontrola vlastních výstupů. Cena API se vůči Opusu 5.5 nezměnila. Pokud Claude používáte na vývoj webových aplikací, stojí za to vědět, co novinka řeší lépe a které části existujícího projektu při přechodu zkontrolovat.",
+    "sections": [
+      {
+        "id": "claude-opus-5-6-1",
+        "title": "Cena a parametry Claude Opus 5.6",
+        "paragraphs": [
+          "Při jednom požadavku s 50 000 vstupními a 10 000 účtovanými výstupními tokeny vychází základní cena na 0,40 USD. Jde o výpočet z ceníku, nikoli naměřenou cenu úlohy. Další volání, nástroje a cache mohou konečnou spotřebu změnit. Cena API se také nerovná limitům předplatného Claude Code."
+        ],
+        "links": [
+          {
+            "href": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+            "label": "Anthropic: parametry a cena Opus 5.6"
+          }
+        ],
+        "table": {
+          "headers": [
+            "Parametr",
+            "Claude Opus 5.6"
+          ],
+          "rows": [
+            [
+              "Datum vydání",
+              "21. 12. 2026"
+            ],
+            [
+              "Kontext",
+              "1 milion tokenů"
+            ],
+            [
+              "Maximální výstup",
+              "128 tisíc tokenů"
+            ],
+            [
+              "Cena vstupu v API",
+              "4 USD / milion tokenů"
+            ],
+            [
+              "Cena výstupu v API",
+              "20 USD / milion tokenů"
+            ],
+            [
+              "Identifikátor API",
+              "claude-opus-5-6"
+            ],
+            [
+              "Přemýšlení",
+              "Adaptivní, stále zapnuté"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "claude-opus-5-6-2",
+        "title": "Je Opus 5.6 lepší než 5.5?",
+        "paragraphs": [
+          "V hodnocení FrontierCode 2.0 zveřejněném Anthropicem dosáhl Opus 5.6 výsledku 57,6 %, zatímco 5.5 měl 47,3 %. V Terminal-Bench 4.1 jsou výsledky 73,0 % a 69,2 %. Velký rozdíl je i v BenchCAD 2.1 s nástroji: 91,4 % oproti 65,3 %. Testy nejsou zárukou výsledku v konkrétním projektu; liší se nastavení náročnosti a podmínky hodnocení."
+        ],
+        "links": [
+          {
+            "href": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+            "label": "Anthropic: oficiální oznámení a výsledky testů"
+          }
+        ]
+      },
+      {
+        "id": "claude-opus-5-6-3",
+        "title": "Kde bych Opus 5.6 použila při vývoji webu",
+        "paragraphs": [
+          "Určitě při práci, kde chyba může znamenat hodiny oprav. Například když potřebujete předělat přihlášení v existující aplikaci, ale nesmíte rozbít obnovu hesla, přístup k datům ani přihlášení starších uživatelů. Místo požadavku „oprav přihlášení“ mu dejte konkrétní scénáře, pravidla a testy.",
+          "Druhým příkladem je úprava většího webu. Nechte model nejprve projít související soubory, zjistit, jak jsou vykreslovány články, a navrhnout nejmenší bezpečnou změnu. Teprve potom má smysl upravovat šablony. Při kontrole výsledku sledujte i mobil, ne jen to, zda build prošel.",
+          "Praktické zadání pro Claude Code: „Projdi stávající implementaci této funkce. Nejprve popiš skutečnou příčinu problému a dotčené soubory. Navrhni minimální opravu, zachovej veřejné URL a existující data. Ověř funkčnost automatickými testy i při běžném použití. Neprováděj nasazení bez mého potvrzení.“"
+        ],
+        "links": [
+          {
+            "href": "/vibecoding",
+            "label": "Vibecoding: tvorba webu pomocí AI"
+          }
+        ]
+      },
+      {
+        "id": "claude-opus-5-6-4",
+        "title": "Na co dát pozor při přechodu na API",
+        "paragraphs": [
+          "Pokud vyvíjíte vlastní aplikaci, nejde vždy jen o přepsání názvu modelu. Přemýšlení nelze vypnout; jeho rozsah lze řídit parametrem effort. Staré nastavení vzorkování nebo předvyplněná odpověď asistenta mohou způsobit chybu. U JSON výstupů je třeba počítat i s nekompletními výsledky. Dokumentace také uvádí požadavek na 30denní uchovávání dat u Opusu 5.6, pokud organizace nemá způsobilost pro výjimku s nulovým uchováváním. To zkontrolujte hlavně před zpracováním zákaznických dat."
+        ],
+        "links": [
+          {
+            "href": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
+            "label": "Anthropic: migrační návod Opus 5.6"
+          },
+          {
+            "href": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+            "label": "Anthropic: požadavky na uchovávání dat"
+          }
+        ]
+      },
+      {
+        "id": "claude-opus-5-6-5",
+        "title": "Je potřeba používat Opus na všechno?",
+        "paragraphs": [
+          "Nemyslím si. U menšího úkolu s jasným zadáním dává smysl začít Sonnetem. Opus bych nasadila na komplikované analýzy, složitější změny a závěrečnou kontrolu důležitých částí. Úspěch projektu totiž neurčuje jen model, ale kvalita zadání, použité nástroje a skutečné ověření výsledku."
+        ]
+      }
+    ],
+    "related": [
+      {
+        "href": "/blog/claude-sonnet-5-6",
+        "label": "Claude Sonnet 5.6: cena a srovnání s Opusem"
+      },
+      {
+        "href": "/blog/gemini-helium",
+        "label": "Gemini Helium: kdy se vyplatí nový model od Googlu?"
+      },
+      {
+        "href": "/sluzby/webove-aplikace",
+        "label": "Vývoj webových aplikací na míru"
+      }
+    ]
+  },
+  {
+    "slug": "claude-sonnet-5-6",
+    "title": "Claude Sonnet 5.6: cena a srovnání s Opusem",
+    "description": "Claude Sonnet 5.6 je dostupný zdarma. Porovnání ceny, výkonu a využití oproti Opus 5.6 v programování a automatizaci.",
+    "topic": "AI",
+    "date": "2026-12-22",
+    "heroImage": "/blog/claude-sonnet-5-6.webp",
+    "heroAlt": "Ilustrační schéma srovnání nákladů na vstupní a výstupní tokeny modelů Sonnet 5.6 a Opus 5.6.",
+    "ctaLabel": "Chci probrat využití AI ve firmě",
+    "intro": "Claude Sonnet 5.6 je nový model Anthropicu z 21. prosince 2026. Stal se výchozím modelem bezplatného Claude a je dostupný i v placených tarifech. Pro každodenní práci, například zpracování podkladů, úpravu článků, menší opravy kódu a opakované automatizace, může být zajímavější než dražší Opus. Především tehdy, když máte úlohu dobře ohraničenou.",
+    "sections": [
+      {
+        "id": "claude-sonnet-5-6-1",
+        "title": "Sonnet 5.6 vs. Opus 5.6: ceny a parametry",
+        "paragraphs": [
+          "Sonnet má poloviční základní cenu za token, ale celková cena záleží na skutečné spotřebě. Například při 100 000 vstupních a 20 000 účtovaných výstupních tokenech stojí samotné zpracování 0,40 USD u Sonnetu a 0,80 USD u Opusu. Nezapočítáváme další nástroje ani případná opakování."
+        ],
+        "links": [
+          {
+            "href": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+            "label": "Anthropic: parametry a cena Sonnet 5.6"
+          }
+        ],
+        "table": {
+          "headers": [
+            "Parametr",
+            "Sonnet 5.6",
+            "Opus 5.6"
+          ],
+          "rows": [
+            [
+              "API vstup / milion tokenů",
+              "2 USD",
+              "4 USD"
+            ],
+            [
+              "API výstup / milion tokenů",
+              "10 USD",
+              "20 USD"
+            ],
+            [
+              "Kontext",
+              "1 milion",
+              "1 milion"
+            ],
+            [
+              "Maximální výstup",
+              "128 tisíc",
+              "128 tisíc"
+            ],
+            [
+              "Relativní odezva podle dokumentace",
+              "Rychlá",
+              "Střední"
+            ],
+            [
+              "Výchozí model Claude Free",
+              "Ano",
+              "Ne"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "claude-sonnet-5-6-2",
+        "title": "Co říkají výsledky testů",
+        "paragraphs": [
+          "V hodnocení FrontierCode 2.0 zveřejnil Anthropic zlepšení z 42,2 % u Sonnetu 5.5 na 52,1 % u 5.6. U BenchCAD 2.1 s nástroji stoupl výsledek z 60,9 % na 82,0 %. Není ovšem lepší úplně ve všem: v Terminal-Bench 4.1 má Sonnet 5.6 výsledek 67,9 %, předchůdce 68,8 %. Nový model má tedy smysl otestovat na vlastní práci, ne jej automaticky považovat za nejlepší v každé situaci."
+        ],
+        "links": [
+          {
+            "href": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+            "label": "Anthropic: oficiální oznámení a výsledky testů"
+          }
+        ]
+      },
+      {
+        "id": "claude-sonnet-5-6-3",
+        "title": "Kdy používat Sonnet a kdy Opus",
+        "paragraphs": [
+          "Představte si e-shop, kde potřebujete připravit 500 podkladů k produktům. Sonnet může podle přesně určené šablony zpracovat popisy, vypsat chybějící údaje a sjednotit strukturu. Na několika vzorcích nejdřív ověřte, že nevymýšlí parametry. Následně řešte pouze výjimky.",
+          "U práce s webem bych Sonnetu dala například opravu rozbitého tlačítka nebo přidání jednoduché tabulky do zavedené šablony. Opus bych zapojila tehdy, když se úprava dotýká více systémů a je obtížné odhadnout následky.",
+          "U redakční práce zase může Sonnet připravovat první text z ověřených podkladů. Člověk nebo zkušenější model pak kontroluje fakta, pokrytí dotazu a styl. Automatizace není důvod vydávat obsah bez kontroly."
+        ]
+      },
+      {
+        "id": "claude-sonnet-5-6-4",
+        "title": "Důležitá změna pro automatizace s JSON",
+        "paragraphs": [
+          "Sonnet 5.6 má vždy aktivní adaptivní přemýšlení. Pokud jste dříve používali vypnuté přemýšlení, přechod vyžaduje úpravu nastavení. Navíc strukturovaná odpověď může skončit s HTTP 200 a kódem schema_enforcement_failed, aniž by obsahovala platný JSON odpovídající vašemu schématu. Neposílejte proto takový výstup přímo do databáze nebo do fakturačního systému.",
+          "Při výměně modelu doporučuji:"
+        ],
+        "bullets": [
+          "1. Nechat běžet starou verzi v produkci a novou zkoušet vedle ní.",
+          "2. Ověřit stejný vzorek skutečných úloh, včetně neúplných vstupních dat.",
+          "3. Kontrolovat stav ukončení a schéma před zpracováním odpovědi.",
+          "4. Nastavit omezený počet opakování, nikoli nekonečnou smyčku.",
+          "5. Porovnat skutečnou cenu za správně dokončenou úlohu."
+        ],
+        "links": [
+          {
+            "href": "https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide",
+            "label": "Anthropic: migrační návod Sonnet 5.6"
+          }
+        ]
+      },
+      {
+        "id": "claude-sonnet-5-6-5",
+        "title": "Jak Sonnet 5.6 vyzkoušet zdarma",
+        "paragraphs": [
+          "Otevřete Claude a zkontrolujte zvolený model. Sonnet 5.6 je podle oznámení výchozí pro bezplatný tarif. Limity používání nadále platí. Pro první porovnání zkuste stejný přesný úkol, který jste dřív řešili v Sonnetu 5.5, a sledujte nejen délku odpovědi, ale počet oprav, které musíte udělat ručně."
+        ],
+        "links": [
+          {
+            "href": "https://claude.ai/",
+            "label": "Vyzkoušet Claude"
+          },
+          {
+            "href": "/automatizace",
+            "label": "Automatizace pro malé firmy"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "href": "/blog/claude-opus-5-6",
+        "label": "Claude Opus 5.6: cena, výkon a Claude Code"
+      },
+      {
+        "href": "/blog/gemini-helium",
+        "label": "Gemini Helium: kdy se vyplatí nový model od Googlu?"
+      },
+      {
+        "href": "/sluzby/ai-automatizace",
+        "label": "AI automatizace pro firmy"
+      }
+    ]
+  },
+  {
+    "slug": "claude-3d-builds",
+    "title": "Claude 3D Builds: tvorba a tisk 3D modelů",
+    "description": "Jak funguje Claude 3D Builds, jak navrhnout editovatelný model, kde funkci najít a jak exportovat STL, 3MF nebo STEP pro 3D tisk.",
+    "topic": "AI",
+    "date": "2026-12-22",
+    "heroImage": "/blog/claude-3d-builds.webp",
+    "heroAlt": "Ilustrační schéma návrhu organizéru z náčrtu přes prostorový model až k exportu pro 3D tisk.",
+    "ctaLabel": "Chci probrat využití AI ve firmě",
+    "intro": "Máte doma zásuvku, do které se nevejdou běžné organizéry? Nebo potřebujete vytvořit vlastní stojánek na vizitky? Od 21. prosince 2026 nabízí Claude funkci 3D Builds v beta verzi. Dokáže z vašeho popisu, fotografie, náčrtu nebo podporovaného souboru vytvořit editovatelný 3D návrh. V prostředí Claude jej můžete upravovat a připravovat pro další zpracování. Nejedná se jen o obrázek předmětu. Výsledkem je návrh, s nímž lze dál pracovat, včetně výstupu pro 3D tisk či kompatibilní CAD software. Funkce má zatím omezení a pro díly, na kterých závisí bezpečnost, nenahrazuje skutečné odborné posouzení a fyzické testy.",
+    "sections": [
+      {
+        "id": "claude-3d-builds-1",
+        "title": "Kde Claude 3D Builds najdu a kolik stojí?",
+        "paragraphs": [
+          "Anthropic funkci zařadil do beta verze placených tarifů Pro, Max a Ultra. Dostupná je na webu, v desktopové i mobilní aplikaci. Jeden návrh spotřebuje více z dostupného limitu než běžná konverzace. Na iOS a Safari jsou podle nápovědy potřeba verze 26.2 nebo novější. V nastavení Claude v části Capabilities povolte Cloud code execution and file creation (v novějším rozhraní Create and edit files)."
+        ],
+        "links": [
+          {
+            "href": "https://claude.com/changelog/design-3d-parts-in-claude",
+            "label": "Anthropic: oznámení Claude 3D Builds"
+          }
+        ]
+      },
+      {
+        "id": "claude-3d-builds-2",
+        "title": "Jak vytvořit první 3D model",
+        "paragraphs": [],
+        "bullets": [
+          "1. Otevřete Claude a požádejte o použití 3D Builds. Alternativně otevřete knihovnu či Artifacts a zvolte nový 3D Build.",
+          "2. Popište předmět a připojte rozměry. U obrázku přidejte měřítko, protože samotná fotografie skutečné rozměry neurčí.",
+          "3. Prohlédněte návrh a upravte požadované části. Zkontrolujte, že změna jednoho rozměru neovlivní související části nežádoucím způsobem.",
+          "4. Pokud potřebujete díly vytisknout, otevřete část Build it a zkontrolujte jednotlivé součásti. Export otevřete ve sliceru, který připravuje data pro tiskárnu; ověřte měřítko, rozměry a vhodnou orientaci."
+        ]
+      },
+      {
+        "id": "claude-3d-builds-3",
+        "title": "Jaké formáty lze exportovat",
+        "paragraphs": [
+          "STEP export nepřenáší historii konstrukčních kroků. Model založený na polygonové síti, například některé skeny, do STEP exportovat nelze."
+        ],
+        "links": [
+          {
+            "href": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds",
+            "label": "Claude Help Center: ovládání a export modelů"
+          }
+        ],
+        "table": {
+          "headers": [
+            "Formát",
+            "Kdy ho zvolit"
+          ],
+          "rows": [
+            [
+              "STL",
+              "Jednoduchá geometrie pro běžné programy a slicery"
+            ],
+            [
+              "3MF",
+              "Tiskový projekt včetně podporovaných informací o barvách a nastavení"
+            ],
+            [
+              "STEP",
+              "Další úpravy tvarů v CAD softwaru"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "claude-3d-builds-4",
+        "title": "Praktický prompt: organizér na vizitky",
+        "paragraphs": [
+          "„Použij 3D Builds. Navrhni jednoduchý stolní organizér na vizitky o rozměru 90 × 50 mm. Chci dvě přihrádky, aby se daly vizitky snadno vyjmout. Vnější rozměry předmětu nesmí překročit 120 × 80 × 50 mm. Použiji běžnou domácí 3D tiskárnu a PLA. Ukaž rozměry, díly i export do 3MF. Nejasnosti označ a nezaokrouhluj skutečné vnitřní rozměry bez mého souhlasu.“",
+          "Jde o návrh zadání na vyzkoušení, nikoli o již otestovaný výrobek. Než spustíte tisk celého modelu, můžete prověřit rozměry na menším vzorku."
+        ]
+      },
+      {
+        "id": "claude-3d-builds-5",
+        "title": "Co zvládne simulace a kde končí možnosti AI",
+        "paragraphs": [
+          "3D Builds umožňuje zkoumat chování objektu a orientačně vyhodnotit namáhání součástí. To může pomoci odhalit problém při návrhu; výsledek však není bezpečnostní certifikace. Materiál, přesnost výroby, způsob tisku a reálné zatížení se mohou od simulace lišit. U nosných, elektrických nebo jinak bezpečnostně důležitých výrobků se nespoléhejte jen na AI.",
+          "Funkci bych zatím viděla především jako nástroj na rychlé prototypy: organizéry, dekorace, nenosné krytky nebo vizualizaci nápadu ještě před objednávkou výroby. Proč je to zajímavé i mimo 3D tisk? Vyzkoušíte několik variant a lépe popíšete podklady výrobci nebo designérovi."
+        ],
+        "links": [
+          {
+            "href": "https://claude.com/resources/articles/claude-3d-builds",
+            "label": "Anthropic: představení 3D Builds"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "href": "/blog/claude-opus-5-6",
+        "label": "Claude Opus 5.6: cena, výkon a Claude Code"
+      },
+      {
+        "href": "/blog/canva-cora",
+        "label": "Canva Cora: AI pro tvorbu vizuálů"
+      },
+      {
+        "href": "/sluzby/ai-automatizace",
+        "label": "AI automatizace pro firmy"
+      }
+    ]
+  },
+  {
     "slug": "gemini-helium",
     "title": "Gemini Helium: kdy se vyplatí nový model od Googlu?",
     "description": "Co umí Gemini Helium, kolik stojí přes API a jak si na vlastních datech ověřit, jestli se pro automatizaci vyplatí.",
@@ -72,6 +445,7 @@ export const aiGuides: Guide[] = [
       }
     ],
     "related": [
+      {"href": "/blog/claude-sonnet-5-6", "label": "Claude Sonnet 5.6: cena a srovnání s Opusem"},
       {
         "href": "/blog/gemini-titanium",
         "label": "Gemini Titanium: co znamená pro bezpečnost webů"
@@ -259,6 +633,7 @@ export const aiGuides: Guide[] = [
       }
     ],
     "related": [
+      {"href": "/blog/claude-opus-5-6", "label": "Claude Opus 5.6: cena, výkon a Claude Code"},
       {
         "href": "/vibecoding",
         "label": "Jak funguje vibe coding"
@@ -475,6 +850,7 @@ export const aiGuides: Guide[] = [
       },
     ],
     related: [
+      { href: '/blog/claude-3d-builds', label: 'Claude 3D Builds: tvorba a tisk 3D modelů' },
       { href: '/blog/nano-banana-3', label: 'Nano Banana 3: úprava jednoho objektu na obrázku v Gemini' },
       { href: '/blog/automaticka-sprava-socialnich-siti', label: 'Automatická správa sociálních sítí: co zvládne AI a co ne' },
       { href: '/sluzby/ai-automatizace', label: 'AI a automatizace pro firmy' },
