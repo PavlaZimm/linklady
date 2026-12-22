@@ -1,3 +1,4 @@
+import Byline from '@/components/byline'
 import Navigation from '@/components/navigation'
 import Link from 'next/link'
 import type { Metadata } from 'next'
@@ -104,9 +105,9 @@ export default function ProdejFirmyArticle() {
           <p className="cf-eyebrow">LINKLADY / BLOG</p>
           <h1>
               Prodej firmy: jak domluvit cenu a pokračování podniku
-            </h1>
+            </h1><Byline date="2026-02-27"/>
           <p>
-              M&A proces od ocenění přes výběr investora až po uzavření transakce
+              Jak postupovat od ocenění firmy přes výběr investora až po předání podniku.
             </p>
           <div className="cf-buttons"><Link href="/" className="cf-button">Úvod</Link><Link href="/blog" className="cf-button">Blog</Link></div>
         </div>

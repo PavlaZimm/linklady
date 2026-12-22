@@ -1,3 +1,5 @@
+import {articleNode,articles} from '@/lib/site-schema'
+import Byline from '@/components/byline'
 import Navigation from '@/components/navigation'
 import ContactForm from '@/components/contact-form'
 import Link from 'next/link'
@@ -13,8 +15,10 @@ export const metadata: Metadata = getPageMetadata('/vibecoding')
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
+    articleNode("vibecoding",metadata.description??""),
     {
       "@type": "WebPage",
+      mainEntity:{"@id":"https://www.linklady.cz/vibecoding#article"},
       "@id": "https://www.linklady.cz/vibecoding/#webpage",
       url: "https://www.linklady.cz/vibecoding",
       name: "Vibecoding: co je to a jak s ním začít | Linklady.cz",
@@ -80,9 +84,9 @@ export default function VibecodingPage() {
         <div className="cf-wrap">
           <p className="cf-eyebrow">LINKLADY / SEO · WEBY · AI</p>
           <h1>
-              Vibecoding<br />
+              Vibecoding <br />
               <span className="text-[#A4EDD6]">Programování pomocí AI</span>
-            </h1>
+            </h1><Byline {...articles["vibecoding"]}/>
           <p>
               Při tvorbě webu nebo aplikace popisujete AI, co chcete vytvořit. Vygenerovaný kód pak zkoušíte a upravujete.
             </p>

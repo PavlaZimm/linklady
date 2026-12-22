@@ -1,3 +1,5 @@
+import JsonLd from '@/components/json-ld'
+import {pageGraph} from '@/lib/site-schema'
 import Link from "next/link";
 import Navigation from "@/components/navigation";
 import SiteFooter from "@/components/site-footer";
@@ -12,7 +14,7 @@ export default function Services() {
   return (
     <>
       <Navigation />
-      <main id="main-content">
+      <main id="main-content"><JsonLd data={pageGraph("/sluzby","Služby",orderedServices.map(s=>({href:"/sluzby/"+s.slug,title:s.title})))}/>
         <header className="cf-page-hero">
           <div className="cf-wrap">
             <p className="cf-eyebrow">SLUŽBY / LINKLADY</p>

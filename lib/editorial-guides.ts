@@ -32,7 +32,7 @@ export const guides: Guide[] = [
     topic: 'SEO',
     date: '2026-12-07',
     heroImage: '/blog/seo-optimalizace-webu.webp',
-    heroAlt: 'Ilustrační schéma optimalizace stránky: titulek a meta popisek, nadpisy a odkazy, obrázky a strukturovaná data v barvách LinkLady.',
+    heroAlt: "Graf návštěvnosti pod lupou",
     ctaLabel: 'Chci probrat SEO a GEO pro svůj web',
     updated: '2026-12-22',
     intro: 'Zkuste si otevřít svůj web na telefonu. Kolik kliknutí vás dělí od ceny služby nebo termínu kurzu? Právě u takové otázky začíná úprava stránky pro vyhledávání. Ukážu vám, co napsat do titulku, kam dát odpověď a jak v Search Console ověřit, jestli lidé stránku nacházejí.',
@@ -166,7 +166,7 @@ export const guides: Guide[] = [
     topic: 'SEO',
     date: '2026-12-07',
     heroImage: '/blog/jak-ziskat-recenze-na-google.webp',
-    heroAlt: 'Ilustrační schéma získávání recenzí: dokončená zakázka, prosba s přímým odkazem a odpověď ve Firemním profilu v barvách LinkLady.',
+    heroAlt: "Hodnocení zákazníka s hvězdičkou",
     ctaLabel: 'Chci probrat lokální SEO a profil',
     intro: 'Zákazník si hledá kadeřnictví, účetní nebo servis ve svém městě a ještě před samotnými weby na něj v Googlu vyskočí mapa se třemi firmami. Vedle dvou svítí hvězdičky a desítky hodnocení, u třetí stojí „Žádné recenze“. Dokud tam tenhle popisek zůstane, i dobrý web ztrácí kliky zbytečně.',
     sections: [
@@ -269,7 +269,7 @@ export const guides: Guide[] = [
     date: '2026-12-07',
     updated: '2026-12-22',
     heroImage: '/blog/jak-psat-texty-eeat-ai.webp',
-    heroAlt: 'Ilustrační schéma psaní s AI: vlastní zkušenost, návrh od AI a kontrola autorky podle otázek kdo, jak a proč v barvách LinkLady.',
+    heroAlt: "Rozepsaný článek se značkou ověření",
     ctaLabel: 'Chci probrat texty a SEO',
     intro: 'Otevřete AI nástroj, zadáte mu popis své firmy a za deset vteřin máte pět hladkých odstavců na stránku služeb nebo na blog. Text působí uhlazeně, jenže kdybyste v něm vyměnili název firmy, seděl by na dalších dvacet konkurentů. Právě v tomhle bodě rozhoduje, jestli stránka přivede poptávky, nebo zapadne.',
     sections: [
@@ -411,8 +411,9 @@ export const guides: Guide[] = [
     description: 'Lokální SEO v praxi: z čeho Google skládá místní výsledky, co zvládnete sami, co stojí odborná pomoc a jak výsledek poznáte v Search Console.',
     topic: 'SEO',
     date: '2026-12-07',
+    updated: '2026-12-22',
     heroImage: '/blog/lokalni-seo.webp',
-    heroAlt: 'Ilustrační schéma lokálního SEO: firemní profil, místní vyhledávání v mapách a výsledky v podobě telefonátů a poptávek v barvách LinkLady.',
+    heroAlt: "Mapa se značkou místa",
     ctaLabel: 'Chci probrat lokální SEO',
     intro: 'Lokální SEO je práce na tom, aby Google nabídl vaši firmu člověku, který hledá službu ve svém okolí. Sám Google v nápovědě uvádí, že místní výsledky staví na relevanci, vzdálenosti a významu firmy. Z toho plyne i to, co od lokálního SEO čekat můžete a co ne.',
     sections: [
@@ -446,9 +447,13 @@ export const guides: Guide[] = [
         title: 'Co lokální SEO reálně přinese',
         paragraphs: [
           'Místní panel s mapou je u lokálních dotazů pořád běžný. Whitespark v květnu 2025 ručně zadal 540 dotazů: u dotazů s jasně lokálním záměrem se panel objevil u 93 % z nich, napříč celým vzorkem u 39 %.',
-          'Jak často k tomu Google přidá AI odpověď, si dva rozbory odporují. Ahrefs v září 2025 prošel 146 milionů výsledkových stránek a u lokálních dotazů našel AI odpověď v 7,9 % případů. Whitespark u dotazů na typ místního podniku naměřil 68 %. Liší se, co každý z nich měří: Ahrefs bere velký automatický vzorek, Whitespark malý ruční výběr z USA a z oborů služeb. Odhady se zatím rozcházejí a česká čísla z nich nevyčtete.',
-          'Pomáhá taky konkrétnost. Na obsahových webech, které spravuju, vyrostl obsah s cenou a otevírací dobou meziročně o 12 %. U obecných průvodců to bylo naopak.',
+          'Dva rozbory uvádějí rozdílné podíly výsledků s AI odpovědí. Ahrefs v září 2025 prošel 146 milionů výsledkových stránek a u lokálních dotazů našel AI odpověď v 7,9 % případů. Whitespark u dotazů na typ místního podniku naměřil 68 %. Liší se, co každý z nich měří: Ahrefs bere velký automatický vzorek, Whitespark malý ruční výběr z USA a z oborů služeb. Odhady se zatím rozcházejí a česká čísla z nich nevyčtete.',
+          'U provozovny porovnejte otevírací dobu na webu, ve Firemním profilu a přímo na dveřích. Pokud má o svátcích zavřeno, nastavte zvláštní otevírací dobu. Zákazníkovi tím můžete ušetřit zbytečnou cestu.',
           'Profil a texty na webu navíc nezmizí v den, kdy přestanete platit reklamu. Bez péče ale zestárnou: otevírací doba přes svátky, zrušená služba nebo starý telefon udělají škodu rychle.',
+        ],
+        links: [
+          { href: 'https://whitespark.ca/blog/case-study-the-prevalence-of-ai-overviews-in-local-search/', label: 'Whitespark – ruční test místního vyhledávání' },
+          { href: 'https://ahrefs.com/blog/ai-overview-triggers/', label: 'Ahrefs – rozbor 146 milionů výsledků' },
         ],
       },
       {
@@ -535,7 +540,6 @@ export const guides: Guide[] = [
         paragraphs: [
           'Pravidla i podmínky jsem 7. 12. 2026 ověřila přímo v nápovědě Firemního profilu na Googlu. Podíly vyhledávačů jsou z přehledu StatCounter Global Stats pro Česko za listopad 2026, opsané téhož dne.',
           'Čísla o místním panelu a AI odpovědích jsou z rozborů Ahrefs (září 2025, 146 milionů výsledkových stránek) a Whitespark (květen 2025, 540 ručně zadaných dotazů v USA, obory služeb). Oba vzorky jsou zahraniční, česká čísla z nich nevyčtete. Rozšíření jednotek agregátorů a dodavatelů v Evropském hospodářském prostoru na dotazy na místní podniky je změna v dokumentaci Google Search Central z 18. září 2026.',
-          'Údaj o 12% meziročním růstu obsahu s cenami a otevírací dobou je z mého vlastního měření na obsahových webech, které spravuju, a nevztahuje se k žádné klientské zakázce.',
         ],
         links: [{ href: 'https://gs.statcounter.com/search-engine-market-share/all/czech-republic', label: 'StatCounter Global Stats: podíl vyhledávačů v Česku' }],
       },
@@ -552,10 +556,17 @@ export const guides: Guide[] = [
     description: 'Jak připravit reporting a vlastní dashboard: výběr ukazatelů, datové zdroje, aktualizace a zadání. S modelovým příkladem přehledu pro malou agenturu.',
     topic: 'Weby',
     date: '2026-10-31',
+    updated: '2026-12-22',
     heroImage: '/blog/reporting-a-dashboard.webp',
-    heroAlt: 'Ilustrační schéma reportingu: otázka, data z měřicích nástrojů a dashboard s klíčovými ukazateli v barvách LinkLady.',
+    heroAlt: "Koláčový a spojnicový graf",
     intro: 'Můžete mít dashboard plný grafů a přesto nevědět, co máte ve firmě udělat dál. Dobrý reporting proto začíná otázkou, na kterou potřebujete odpověď. Teprve potom vybíráte čísla, jejich zdroje a podobu přehledu. Ukážu, jak si v tom udělat pořádek.',
     sections: [
+      {
+        id: 'priklad-z-praxe',
+        title: 'Proč se počet poptávek liší od počtu událostí v GA4?',
+        paragraphs: ['V evidenci máte deset přijatých poptávek, ale v GA4 jen sedm událostí generate_lead. Nejdřív si ověřte, že porovnáváte stejné dny a stejné formuláře. Potom odešlete testovací poptávku se souhlasem s měřením. Událost má vzniknout jednou, až po potvrzení přijetí. U webu, který bez souhlasu analytiku nespouští, může být rozdíl přirozený. Tržby a skutečné poptávky proto vyhodnocujte z firemní evidence.'],
+        links: [{href:'https://developers.google.com/analytics/devguides/collection/ga4/reference/events#generate_lead',label:'Google Analytics – událost generate_lead'}],
+      },
       {
         id: 'reporting-a-dashboard',
         title: 'Jaký je rozdíl mezi reportingem a dashboardem',
@@ -635,7 +646,7 @@ export const guides: Guide[] = [
     date: '2026-10-16',
     updated: '2026-11-23',
     heroImage: '/blog/kolik-stoji-webove-stranky.webp',
-    heroAlt: 'Ilustrační schéma rozpočtu na web: zadání, nacenění práce a orientační ceny webu a e-shopu v barvách LinkLady.',
+    heroAlt: "Kalkulačka a peněženka pro rozpočet webu",
     intro: 'U Linklady začíná jednoduchý web na 9 000 Kč, firemní web na 25 000 Kč a e-shop na 40 000 Kč. Jsou to orientační ceny „od“, potvrzené k 16. říjnu 2026. Konečná nabídka závisí na rozsahu. Před porovnáním cen si proto napište, co má dodavatel za danou částku skutečně odevzdat.',
     sections: [
       {
@@ -711,7 +722,7 @@ export const guides: Guide[] = [
     topic: 'Weby',
     date: '2026-10-16',
     heroImage: '/blog/zadani-webu.webp',
-    heroAlt: 'Ilustrační schéma zadání webu: zákazník a cíl, podklady a inspirace, kontrola při předání v barvách LinkLady.',
+    heroAlt: "Seznam požadavků na web a tužka",
     intro: 'Zadání nového webu nemusí mít dvacet stránek. Mělo by ale jasně říkat, pro koho web vzniká, co na něm návštěvník potřebuje udělat a co od dodavatele očekáváte. Stačí začít společným dokumentem. Technologie můžete vybrat později; cíle, obsah a odpovědnosti si ujasněte už před naceněním.',
     sections: [
       {
@@ -786,10 +797,17 @@ export const guides: Guide[] = [
     description: 'Jak převést analýzu klíčových slov do struktury webu a plánu obsahu. Konkrétní mapování služeb a článků na příkladu Linklady.',
     topic: 'SEO',
     date: '2026-10-16',
+    updated: '2026-12-22',
     heroImage: '/blog/analyza-klicovych-slov.webp',
-    heroAlt: 'Ilustrační schéma analýzy klíčových slov: nabídka firmy, roztřídění dotazů a mapa stránek webu v barvách LinkLady.',
+    heroAlt: "Vyhledávání v textu a klíč",
     intro: 'Zákazník často hledá službu jinými slovy, než používáte na webu vy. Analýza klíčových slov pomůže zjistit, na co se lidé ptají a které stránky jim mají odpovědět. Nestačí ale tabulka hledaných výrazů. Důležité je přiřadit témata ke konkrétním URL a rozhodnout, co na webu upravit, doplnit nebo zatím nechat být.',
     sections: [
+      {
+        id: 'priklad-z-praxe',
+        title: 'Kam patří tři dotazy na autoškolu?',
+        paragraphs: ['„Autoškola Bílina“ je dotaz na školu v konkrétním městě. Na hlavní stránce by měl zájemce najít místo výuky, nabídku kurzů a kontakt. „Autoškola Bílina cena“ ho vede k ceníku. Pro „kolik jízd má kurz B“ se hodí vysvětlení průběhu kurzu. Pokud to všechno přehledně pokrývá jedna stránka, klidně na ni odkažte z více řádků analýzy.'],
+        links: [{href:'/projekty/autoskola-jana',label:'Jak si Autoškola Jana spravuje ceník a termíny'}],
+      },
       {
         id: 'nabidka',
         title: 'Nejdřív nabídka, potom seznam dotazů',

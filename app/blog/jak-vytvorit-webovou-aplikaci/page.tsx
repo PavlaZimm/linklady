@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   authors: [{ name: 'Pavla Zimmermannová', url: 'https://www.linklady.cz/o-mne' }],
   alternates: { canonical: 'https://www.linklady.cz/blog/jak-vytvorit-webovou-aplikaci' },
   openGraph: {
-    type: 'article',
+    type: 'article',publishedTime:'2026-09-13',modifiedTime:'2026-12-22',
     locale: 'cs_CZ',
     url: 'https://www.linklady.cz/blog/jak-vytvorit-webovou-aplikaci',
     siteName: 'Linklady.cz',
@@ -40,7 +40,7 @@ const jsonLd = {
       description: 'Praktický postup vytvoření webové aplikace od zadání přes prototyp, vývoj a testování až po spuštění.',
       url: 'https://www.linklady.cz/blog/jak-vytvorit-webovou-aplikaci',
       datePublished: '2026-09-13',
-      dateModified: '2026-12-09',
+      dateModified: '2026-12-22',
       image: schemaImage(image),
       author: { '@id': 'https://www.linklady.cz/#person' },
       publisher: { '@id': 'https://www.linklady.cz/#business' },
@@ -105,7 +105,7 @@ export default function JakVytvoritWebovouAplikaciPage() {
       <JsonLd data={jsonLd} />
       <Navigation />
 
-      <header className="hero-gradient text-white py-16 md:py-20">
+      <main id="main-content"><header className="hero-gradient text-white py-16 md:py-20">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <nav aria-label="Breadcrumb" className="mb-6 text-sm opacity-80">
             <ol className="flex flex-wrap items-center justify-center gap-2">
@@ -125,14 +125,14 @@ export default function JakVytvoritWebovouAplikaciPage() {
           <div className="mt-6 text-sm opacity-75">
             <time dateTime="2026-09-13">13. září 2026</time>
             <span className="mx-2">|</span>
-            Aktualizováno <time dateTime="2026-12-09">9. prosince 2026</time>
+            Aktualizováno <time dateTime="2026-12-22">22. prosince 2026</time>
             <span className="mx-2">|</span>
             <Link href="/o-mne" className="hover:text-[#A4EDD6]">Pavla Zimmermannová</Link>
           </div>
         </div>
       </header>
 
-      <main id="main-content">
+
         <article className="py-14 md:py-20">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
             <ArticleHeroImage src={image.src} alt={image.alt} />
@@ -143,6 +143,9 @@ export default function JakVytvoritWebovouAplikaciPage() {
               Pokud si nejste jistí rozdílem mezi běžným webem a aplikací, začněte přehledem <Link href="/webova-aplikace" className="text-primary font-semibold hover:underline">co je webová aplikace, jak funguje a příklady z praxe</Link>.
             </p>
 
+            <h2 className="text-2xl font-bold mb-4">Jak poznáte, že první verze funguje?</h2>
+            <p className="mb-6">Vezměte třeba <Link className="underline" href="/projekty/yes">aukční systém Yes.cz</Link>. Požadavek „přidat formulář“ je pro testování příliš obecný. Zkuste ho přepsat na úkol pro člověka, který aplikaci vidí poprvé.</p>
+            <p className="mb-8">„Do jedné poptávky vložte dva různé produkty. U prvního zadejte deset kusů, u druhého tři. Změňte první množství na osm a vyberte termín dodání.“ Při kontrole pak porovnejte, zda příjemce vidí obě správná množství i zvolený termín. Stejný scénář zkuste na telefonu.</p>
             <aside className="bg-blue-50 border border-blue-100 rounded-2xl p-6 md:p-8 mb-12">
               <h2 className="text-xl font-bold text-gray-900 mb-4">Nejdřív rozhodněte, zda aplikaci opravdu potřebujete</h2>
               <ul className="space-y-3 text-gray-700">

@@ -10,7 +10,7 @@ export const aiGuides: Guide[] = [
     "topic": "AI",
     "date": "2026-12-22",
     "heroImage": "/blog/claude-opus-5-6.webp",
-    "heroAlt": "Ilustrační schéma práce modelu Claude Opus 5.6: zadání, změny kódu a ověření výsledku.",
+    "heroAlt": "Kontrola kódu v Claude Opus",
     "ctaLabel": "Chci probrat vývoj vlastní aplikace",
     "intro": "Anthropic 21. prosince 2026 představil Claude Opus 5.6 a Sonnet 5.6. U Opusu jde o výraznější posun u složitých úkolů: práce s rozsáhlým kódem, vizualizace, čtení dokumentů i kontrola vlastních výstupů. Cena API se vůči Opusu 5.5 nezměnila. Pokud Claude používáte na vývoj webových aplikací, stojí za to vědět, co novinka řeší lépe a které části existujícího projektu při přechodu zkontrolovat.",
     "sections": [
@@ -138,7 +138,7 @@ export const aiGuides: Guide[] = [
     "topic": "AI",
     "date": "2026-12-22",
     "heroImage": "/blog/claude-sonnet-5-6.webp",
-    "heroAlt": "Ilustrační schéma srovnání nákladů na vstupní a výstupní tokeny modelů Sonnet 5.6 a Opus 5.6.",
+    "heroAlt": "Váhy a mince při srovnání cen modelů",
     "ctaLabel": "Chci probrat využití AI ve firmě",
     "intro": "Claude Sonnet 5.6 je nový model Anthropicu z 21. prosince 2026. Stal se výchozím modelem bezplatného Claude a je dostupný i v placených tarifech. Pro každodenní práci, například zpracování podkladů, úpravu článků, menší opravy kódu a opakované automatizace, může být zajímavější než dražší Opus. Především tehdy, když máte úlohu dobře ohraničenou.",
     "sections": [
@@ -277,7 +277,7 @@ export const aiGuides: Guide[] = [
     "topic": "AI",
     "date": "2026-12-22",
     "heroImage": "/blog/claude-3d-builds.webp",
-    "heroAlt": "Ilustrační schéma návrhu organizéru z náčrtu přes prostorový model až k exportu pro 3D tisk.",
+    "heroAlt": "Trojrozměrná kostka s pravítkem",
     "ctaLabel": "Chci probrat využití AI ve firmě",
     "intro": "Máte doma zásuvku, do které se nevejdou běžné organizéry? Nebo potřebujete vytvořit vlastní stojánek na vizitky? Od 21. prosince 2026 nabízí Claude funkci 3D Builds v beta verzi. Dokáže z vašeho popisu, fotografie, náčrtu nebo podporovaného souboru vytvořit editovatelný 3D návrh. V prostředí Claude jej můžete upravovat a připravovat pro další zpracování. Nejedná se jen o obrázek předmětu. Výsledkem je návrh, s nímž lze dál pracovat, včetně výstupu pro 3D tisk či kompatibilní CAD software. Funkce má zatím omezení a pro díly, na kterých závisí bezpečnost, nenahrazuje skutečné odborné posouzení a fyzické testy.",
     "sections": [
@@ -382,6 +382,8 @@ export const aiGuides: Guide[] = [
     "description": "Co umí Gemini Helium, kolik stojí přes API a jak si na vlastních datech ověřit, jestli se pro automatizaci vyplatí.",
     "topic": "AI",
     "date": "2026-12-19",
+    "heroImage": "/blog/gemini-helium.webp",
+    "heroAlt": "Rychloměr a mince při porovnání výkonu a nákladů",
     "ctaLabel": "Chci probrat automatizaci pro svou firmu",
     "intro": "Google 18. prosince představil Gemini Helium. Je určený pro úkoly, které potřebujete zvládat rychle a opakovaně: třeba vytáhnout údaje z dokumentů, roztřídit poptávky nebo upravit kód. Je dostupný v Gemini API i v Google AI Studio. Pokud už podobný model používáte, je dobré porovnat nejen cenu, ale i to, kolik výsledků ještě musíte opravit ručně.",
     "sections": [
@@ -463,7 +465,7 @@ export const aiGuides: Guide[] = [
     "topic": "SEO",
     "date": "2026-12-18",
     "heroImage": "/blog/search-console-ai-overviews-kliky-api.webp",
-    "heroAlt": "Schéma toku dat z AI výsledků Googlu přes Search Console do reportu stránek.",
+    "heroAlt": "Sloupcový graf s ukazatelem kliknutí",
     "ctaLabel": "Chci probrat reporting pro svůj web",
     "intro": "V Search Console vám přibývají zobrazení z AI, ale nevíte, jestli z nich někdo opravdu chodí na web? Od 9. prosince 2026 můžete kliknutí z AI Overviews a AI Mode stáhnout i přes Search Console API. Hodí se to, když sledujete víc webů nebo nechcete každý týden ručně exportovat report. Ukážu, které údaje se dají použít při úpravách webu a kde by vás mohly svést ke špatnému závěru.",
     "sections": [
@@ -580,7 +582,7 @@ export const aiGuides: Guide[] = [
     "topic": "AI",
     "date": "2026-12-17",
     "heroImage": "/blog/gemini-titanium.webp",
-    "heroAlt": "Tři oblasti kontroly webové aplikace: účty, platby a klíče k API.",
+    "heroAlt": "Ochranný štít a přístupový klíč",
     "intro": "Google DeepMind představil Gemini Titanium 16. prosince 2026 jako model pro kybernetickou obranu. Pomáhá bezpečnostním týmům hledat slabiny v softwaru, posuzovat hlášení a navrhovat opravy. Přístup mají schválení partneři Googlu. Jestli vám AI pomohla postavit e-shop nebo klientskou aplikaci, na Titanium čekat nemusíte. Hodně práce udělá už kontrola toho, co který účet smí vidět a měnit.",
     "sections": [
       {
@@ -651,7 +653,7 @@ export const aiGuides: Guide[] = [
     topic: 'AI',
     date: '2026-12-09',
     heroImage: '/blog/nano-banana-3.webp',
-    heroAlt: 'Ilustrační schéma úpravy obrázku s AI: výběr jednoho objektu, změna barvy podle HEX kódu a rozložení do vrstev v barvách LinkLady.',
+    heroAlt: "Obrázek s nástrojem pro oříznutí",
     ctaLabel: 'Chci zapojit AI do tvorby obsahu',
     intro: 'Necháte si v Gemini vygenerovat obrázek k příspěvku a skoro všechno sedí. Jen hrnek v ruce má špatnou barvu a nápis na ceduli je s chybou. Dosud to obvykle znamenalo generovat znovu a doufat, že se nerozbije zbytek scény. Google 8. 12. 2026 vydal Nano Banana 3, který míří právě na tenhle problém: vyberete jednu věc na obrázku a změníte jen ji.',
     sections: [
@@ -701,9 +703,10 @@ export const aiGuides: Guide[] = [
             ['Aplikace Gemini, Vyhledávání Google, Gemini Notebook', 'Všichni', 'Základní cesta, jak si model vyzkoušet zdarma'],
             ['Google Dokumenty, Prezentace, Disk a aplikace Google Pics', 'Předplatitelé Google AI Pro a Ultra', 'Úpravy obrázků přímo v dokumentech'],
             ['Google Flow, Adobe, Figma Weave, Comfy', 'Tvůrci a grafici', 'Ve Flow export do SVG, pro AI Pro a Ultra další nástroje'],
-            ['Gemini API, Google AI Studio, Antigravity', 'Vývojáři', 'Placený přístup, podle zpráv od 0,034 USD za obrázek v rozlišení 1K'],
+            ['Gemini API, Google AI Studio, Antigravity', 'Vývojáři', 'U API záleží na rozlišení a režimu zpracování. Započítejte i vstupní data.'],
           ],
         },
+        links: [{href:'https://ai.google.dev/gemini-api/docs/pricing#gemini-nano-banana-3',label:'Ceník Gemini API pro Nano Banana 3'}],
       },
       {
         id: 'k-cemu-se-hodi',
@@ -757,7 +760,7 @@ export const aiGuides: Guide[] = [
     topic: 'AI',
     date: '2026-12-09',
     heroImage: '/blog/canva-cora.webp',
-    heroAlt: 'Ilustrační schéma práce AI asistenta: jeden brief, návrh od AI a balíček upravitelných výstupů k semináři v barvách LinkLady.',
+    heroAlt: "Vrstvy grafického návrhu a štětec",
     ctaLabel: 'Chci probrat AI v marketingu',
     intro: 'Připravujete seminář. Potřebujete prezentaci, pracovní list, pozvánku a příspěvky na sítě, takže v Canvě otevřete čtyři prázdné návrhy a skládáte je jeden po druhém. Canva 8. 12. 2026 představila Coru, AI asistenta, kterému místo toho zadáte jeden dobře připravený brief. Cora z něj podle Canvy připraví první verzi celého balíčku a všechno zůstane upravitelné.',
     sections: [
@@ -864,7 +867,7 @@ export const aiGuides: Guide[] = [
     date: '2026-11-22',
     intro: 'Natočím záběry, přesunu je do složky a dál už chci nechat pracovat počítač. Na MacBooku proto stavím video-studio pomocí Google Antigravity a nainstalovaných skills. Střih teď zkouším a ladím, automatické publikování mám v plánu jako další krok. Tady ukážu, jak jsem se k tomu dostala a co používám.',
     heroImage: '/blog/automaticky-strih-videa.webp',
-    heroAlt: 'Ilustrační schéma automatického střihu: zdrojové video, zpracování a krátká videa pro sociální sítě v barvách LinkLady.',
+    heroAlt: "Filmový pás a nůžky",
     ctaLabel: 'Chci automatizovat střih svých videí',
     sections: [
       {
@@ -1050,7 +1053,7 @@ export const aiGuides: Guide[] = [
     date: '2026-11-22',
     intro: 'Video je sestříhané. Jenže práce nekončí: ještě napsat popisek, vybrat správný formát, naplánovat zveřejnění a zkontrolovat výsledek. Co z toho může udělat automatizace? Porovnám hotové plánovače s vlastním řešením a ukážu, proč chci střih časem propojit i s publikováním.',
     heroImage: '/blog/automaticka-sprava-socialnich-siti.webp',
-    heroAlt: 'Ilustrační schéma správy sociálních sítí: návrhy příspěvků, schválení a publikační kalendář v barvách LinkLady.',
+    heroAlt: "Publikační kalendář a odeslání příspěvku",
     ctaLabel: 'Chci vlastní automatizaci sociálních sítí',
     sections: [
       {

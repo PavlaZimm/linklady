@@ -16,7 +16,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "AboutPage",
+      "@type": "ProfilePage",
       "@id": "https://www.linklady.cz/o-mne/#webpage",
       url: "https://www.linklady.cz/o-mne",
       name: "O mně: Pavla Zimmermannová | Online marketing specialistka",
@@ -42,40 +42,7 @@ const jsonLd = {
         },
       ],
     },
-    {
-      "@type": "Person",
-      "@id": "https://www.linklady.cz/#person",
-      name: "Pavla Zimmermannová",
-      url: "https://www.linklady.cz/o-mne",
-      image: {
-        "@type": "ImageObject",
-        url: "https://www.linklady.cz/profile.jpg",
-        width: 665,
-        height: 1000,
-      },
-      jobTitle: "Online marketing specialistka",
-      description: "V online marketingu působím od roku 2015. Specializuji se na SEO, content marketing, AI nástroje a automatizaci marketingu.",
-      worksFor: { "@id": "https://www.linklady.cz/#business" },
-      knowsAbout: [
-        "SEO optimalizace",
-        "AI agenti",
-        "Automatizace marketingu",
-        "Content marketing",
-        "Lokální SEO",
-        "Make.com",
-        "Tvorba webových stránek",
-      ],
-      sameAs: [
-        "https://www.linkedin.com/in/pavla-zimmermannov%C3%A1-750112ab/",
-      ],
-      alumniOf: [
-        {
-          "@type": "Organization",
-          name: "Czechitas",
-          url: "https://www.czechitas.cz/",
-        },
-      ],
-    },
+
   ],
 }
 
@@ -103,7 +70,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
             <div>
               <Image
-                src="/profile.jpg"
+                src="/profile.webp"
                 alt="Pavla Zimmermannová"
                 width={400}
                 height={500}

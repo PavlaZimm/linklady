@@ -21,21 +21,10 @@ const jsonLd = {
       inLanguage: "cs",
     },
     {
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Úvod",
-          item: "https://www.linklady.cz",
-        },
-      ],
-    },
-    {
       "@type": "ItemList",
       "@id": "https://www.linklady.cz/#services",
       name: "Služby online marketingu",
-      itemListElement: orderedServices.map((service, index) => ({
+      itemListElement: orderedServices.filter(s=>["tvorba-webu","seo","ai-automatizace"].includes(s.slug)).map((service, index) => ({
         "@type": "ListItem",
         position: index + 1,
         name: service.seoTitle ?? service.title,
@@ -48,7 +37,7 @@ const jsonLd = {
 export default function Home() {
   return (
     <>
-      <JsonLd data={jsonLd} />
+      <link rel="preload" as="image" href="/showcase/pavla.webp" fetchPriority="high" /><JsonLd data={jsonLd} />
       <Navigation />
       <HomePageContent />
     </>

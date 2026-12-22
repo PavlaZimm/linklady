@@ -1,3 +1,5 @@
+import {articleNode,articles} from '@/lib/site-schema'
+import Byline from '@/components/byline'
 import Navigation from '@/components/navigation'
 import ContactForm from '@/components/contact-form'
 import Link from 'next/link'
@@ -13,8 +15,10 @@ export const metadata: Metadata = getPageMetadata('/automatizace')
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
+    articleNode("automatizace",metadata.description??""),
     {
       "@type": "WebPage",
+      mainEntity:{"@id":"https://www.linklady.cz/automatizace#article"},
       "@id": "https://www.linklady.cz/automatizace/#webpage",
       url: "https://www.linklady.cz/automatizace",
       name: "Automatizace procesů pro firmy",
@@ -84,7 +88,7 @@ export default function AutomatizacePage() {
           <p className="cf-eyebrow">LINKLADY / SEO · WEBY · AI</p>
           <h1>
               Automatizace pro malé firmy: co se vyplatí a co ne
-            </h1>
+            </h1><Byline {...articles["automatizace"]}/>
           <p>
               Propojím vaše nástroje přes Make.com, n8n nebo Zapier, zautomatizuji rutinu a vy se budete moct soustředit na to, co vás živí.
             </p>

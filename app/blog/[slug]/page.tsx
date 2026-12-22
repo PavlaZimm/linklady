@@ -1,3 +1,4 @@
+import {person} from '@/lib/site-schema'
 import Link from 'next/link'
 import ArticleHeroImage from '@/components/article-hero-image'
 import { notFound } from 'next/navigation'
@@ -25,7 +26,7 @@ export default async function GuidePage({params}:Props) {
   const url = `https://www.linklady.cz/blog/${slug}`
   return <><Navigation /><main id="main-content">
     <JsonLd data={{'@context':'https://schema.org','@graph':[
-      {'@type':'Article',headline:guide.title,description:guide.description,url,mainEntityOfPage:url,datePublished:guide.date,dateModified:guide.updated ?? guide.date,inLanguage:'cs',...(guide.heroImage ? {image:`https://www.linklady.cz${guide.heroImage}`} : {}),author:{'@id':'https://www.linklady.cz/#person'},publisher:{'@id':'https://www.linklady.cz/#business'}},
+      {'@type':'Article','@id':url+'#article',articleSection:guide.topic,headline:guide.title,description:guide.description,url,mainEntityOfPage:url,datePublished:guide.date,dateModified:guide.updated ?? guide.date,inLanguage:'cs',...(guide.heroImage ? {image:`https://www.linklady.cz${guide.heroImage}`} : {}),author:person,publisher:{'@id':'https://www.linklady.cz/#business'}},
       {'@type':'BreadcrumbList',itemListElement:[
         {'@type':'ListItem',position:1,name:'Úvod',item:'https://www.linklady.cz'},
         {'@type':'ListItem',position:2,name:'Blog',item:'https://www.linklady.cz/blog'},

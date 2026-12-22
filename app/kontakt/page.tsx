@@ -13,6 +13,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "ContactPage",
+      mainEntity:{"@id":"https://www.linklady.cz/#business"},
       "@id": "https://www.linklady.cz/kontakt/#webpage",
       url: "https://www.linklady.cz/kontakt",
       name: "Kontakt: konzultace zdarma | Linklady.cz",
@@ -37,30 +38,7 @@ const jsonLd = {
         },
       ],
     },
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://www.linklady.cz/#business",
-      name: "Linklady.cz | Pavla Zimmermannová",
-      url: "https://www.linklady.cz",
-      email: "zimmermannovap@gmail.com",
-      taxID: "04352041",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Bílina",
-        addressCountry: "CZ",
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "customer service",
-        email: "zimmermannovap@gmail.com",
-        availableLanguage: ["cs", "en"],
-        areaServed: {
-          "@type": "Country",
-          name: "Česká republika",
-        },
-      },
-      founder: { "@id": "https://www.linklady.cz/#person" },
-    },
+
   ],
 }
 

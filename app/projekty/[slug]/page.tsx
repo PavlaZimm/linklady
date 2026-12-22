@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: Props) {
   const p = projects.find((p) => p.slug === slug);
   if (!p) return {};
   return {
-    ...pageMetadata(`/projekty/${p.slug}`, p.name, p.description),
+    ...pageMetadata(`/projekty/${p.slug}`, p.name+" – "+p.heading, p.description, p.screenshot),
     ...(p.pending ? { robots: { index: false, follow: true } } : {}),
   };
 }
@@ -30,6 +30,7 @@ export default async function ProjectPage({ params }: Props) {
     <>
       <Navigation />
       <main id="main-content">
+<JsonLd data={{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.linklady.cz/projekty/"+p.slug+"#webpage",name:p.name,description:p.description,url:"https://www.linklady.cz/projekty/"+p.slug,isPartOf:{"@id":"https://www.linklady.cz/#website"},inLanguage:"cs",author:{"@id":"https://www.linklady.cz/#person"},about:{"@type":"WebSite",name:p.name,url:p.url},...(p.screenshot?{image:"https://www.linklady.cz"+p.screenshot.src}:{})}}/>
         <JsonLd
           data={{
             "@context": "https://schema.org",

@@ -1150,3 +1150,9 @@ main .bg-blue-50 .text-primary {
     padding-inline: 14px;
   }
 }
+
+.cf-page-hero h1 span:not(.sr-only){color:#ae3013}
+.cf-page-hero .cf-outline{border-color:currentColor;color:#191918}
+.cf-page-hero .cf-outline:hover{background:#191918;color:#fff}
+
+.reading h3,.cf-service-body h3{margin-block:1.2em .5em;font-weight:650;font-size:1.2em;letter-spacing:-.02em}

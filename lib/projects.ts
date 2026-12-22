@@ -59,7 +59,7 @@ export const projects: Project[] = [
       "Přehledy ISS a vesmírných misí",
     ],
     screenshot: {
-      src: "/projects/spacelady-obloha-2026-10-22.jpg",
+      src: "/projects/spacelady-obloha-2026-10-22.webp",
       alt: "Rozhraní SpaceLady s výběrem místa a data, vypočtenou fází Měsíce a časy východů a západů pro Bílinu.",
       caption: "Skutečné rozhraní nástroje Obloha dnes, zachycené 22. 10. 2026. Údaje na snímku odpovídají okamžiku pořízení.",
       href: "https://spacelady.cz/obloha-dnes",

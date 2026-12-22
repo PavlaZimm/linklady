@@ -33,7 +33,7 @@ const jsonLd = {
     //   "@id": "https://www.linklady.cz/ebook/#product",
     //   name: "Jak správně promptovat AI",
     //   description: "Praktický e-book o promptování AI…",
-    //   image: "https://www.linklady.cz/profile.jpg",
+    //   image: "https://www.linklady.cz/profile.webp",
     //   brand: { "@type": "Brand", name: "Linklady.cz" },
     //   author: { "@id": "https://www.linklady.cz/#person" },
     //   category: "E-book",
@@ -299,7 +299,7 @@ export default function EbookPage() {
               <div className="flex-shrink-0">
                 <div className="w-32 h-32 rounded-full overflow-hidden shadow-lg">
                   <Image
-                    src="/profile.jpg"
+                    src="/profile.webp"
                     alt="Pavla Zimmermannová"
                     width={128}
                     height={128}

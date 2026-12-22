@@ -2,12 +2,12 @@
 export type BlogImage = { src: string; alt: string }
 
 export const blogImages = {
-  'co-obsahuje-seo-audit': { src: '/blog/co-obsahuje-seo-audit.webp', alt: "Ilustrační schéma SEO auditu: podklady z měřicích nástrojů, kontrola techniky a obsahu, nálezy seřazené podle priority v barvách LinkLady." },
-  'jak-vytvorit-webovou-aplikaci': { src: '/blog/jak-vytvorit-webovou-aplikaci.webp', alt: "Ilustrační schéma vývoje webové aplikace: zadání procesu, prototyp a testování, spuštění a další verze v barvách LinkLady." },
-  'prodej-firmy-strategicky-krok': { src: '/blog/prodej-firmy-strategicky-krok.webp', alt: "Ilustrační schéma prodeje firmy: příprava čísel a procesů, ocenění a výběr investora, jednání a předání v barvách LinkLady." },
-  'ai-agent': { src: '/blog/ai-agent.webp', alt: "Ilustrační schéma AI agenta: zadaný úkol a pravidla, agent s omezeným přístupem a kontrola člověkem v barvách LinkLady." },
-  'automatizace': { src: '/blog/automatizace.webp', alt: "Ilustrační schéma automatizace: opakovaná ruční práce, propojení aplikací podle pravidel a ušetřený čas v barvách LinkLady." },
-  'vibecoding': { src: '/blog/vibecoding.webp', alt: "Ilustrační schéma vibecodingu: zadání aplikace, návrh kódu s AI a kontrola člověkem včetně testů a bezpečnosti v barvách LinkLady." },
+  'co-obsahuje-seo-audit': { src: '/blog/co-obsahuje-seo-audit.webp', alt: "Kontrolní seznam pod lupou" },
+  'jak-vytvorit-webovou-aplikaci': { src: '/blog/jak-vytvorit-webovou-aplikaci.webp', alt: "Okno webové aplikace a kód" },
+  'prodej-firmy-strategicky-krok': { src: '/blog/prodej-firmy-strategicky-krok.webp', alt: "Budova firmy a podání ruky" },
+  'ai-agent': { src: '/blog/ai-agent.webp', alt: "Chatovací okno a AI agent" },
+  'automatizace': { src: '/blog/automatizace.webp', alt: "Propojené kroky procesu a hodiny" },
+  'vibecoding': { src: '/blog/vibecoding.webp', alt: "Terminál a zpráva s kódem" },
 } satisfies Record<string, BlogImage>
 
 export const ogImage = (image: BlogImage) => ({ url: image.src, width: 1200, height: 630, alt: image.alt })

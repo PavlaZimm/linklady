@@ -18,8 +18,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/ai-agent", lastModified: "2026-11-22" },
     { path: "/webova-aplikace", lastModified: "2026-12-22" },
     { path: "/blog/prodej-firmy-strategicky-krok", lastModified: "2026-02-27" },
-    { path: "/blog/jak-vytvorit-webovou-aplikaci", lastModified: "2026-12-09" },
-    { path: "/blog/co-obsahuje-seo-audit", lastModified: "2026-10-16" },
+    { path: "/blog/jak-vytvorit-webovou-aplikaci", lastModified: "2026-12-22" },
+    { path: "/blog/co-obsahuje-seo-audit", lastModified: "2026-12-22" },
     { path: "/soukromi", lastModified: "2026-10-16" },
     { path: "/kontakt", lastModified: "2026-10-16" },
   ] as const;

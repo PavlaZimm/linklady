@@ -3,6 +3,7 @@ export function pageMetadata(
   path: string,
   title: string,
   description: string,
+  preview?: {src:string;alt:string},
 ): Metadata {
   const url = `https://www.linklady.cz${path}`;
   return {
@@ -16,13 +17,13 @@ export function pageMetadata(
       url,
       title,
       description,
-      images: [{ url: "/profile.jpg", alt: "Pavla Zimmermannová | Linklady" }],
+      images: [{ url: preview?.src ?? "/profile.webp", alt:preview?.alt ?? "Pavla Zimmermannová | Linklady" }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: ["/profile.jpg"],
+      images: [preview?.src ?? "/profile.webp"],
     },
   };
 }

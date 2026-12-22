@@ -10,7 +10,7 @@ export const restoredArticles = [
     published: '2021-06-22T11:41:26+00:00',
     publishedLabel: '22. 6. 2021',
     image: '/blog/barterova-spoluprace.webp',
-    imageAlt: 'Ilustrační schéma barterové spolupráce: nabídka produktu za propagaci, písemná dohoda a označené zveřejnění v barvách LinkLady.',
+    imageAlt: "Podání ruky a balíček pro výměnu zboží",
   },
   {
     slug: restoredArticleSlugs[1],
@@ -20,7 +20,7 @@ export const restoredArticles = [
     published: '2021-05-14T12:00:25+00:00',
     publishedLabel: '14. 5. 2021',
     image: '/blog/jak-ziskat-zpetne-odkazy.webp',
-    imageAlt: 'Ilustrační schéma získávání zpětných odkazů: vlastní podklady a studie, oslovení a zdroje odkazů jako partneři a média v barvách LinkLady.',
+    imageAlt: "Řetěz se symbolem přidání odkazu",
   },
   {
     slug: restoredArticleSlugs[2],
@@ -30,7 +30,7 @@ export const restoredArticles = [
     published: '2021-04-07T12:31:53+00:00',
     publishedLabel: '7. 4. 2021',
     image: '/blog/typy-zpetnych-odkazu.webp',
-    imageAlt: 'Ilustrační schéma typů zpětných odkazů: odkaz a jeho atribut rel, posouzení souvislosti a tři typy odkazů v barvách LinkLady.',
+    imageAlt: "Rozvětvení a propojení odkazů",
   },
   {
     slug: restoredArticleSlugs[3],
@@ -40,7 +40,7 @@ export const restoredArticles = [
     published: '2024-04-17T14:02:32+02:00',
     publishedLabel: '17. 4. 2024',
     image: '/blog/linkbuilding-outreach.webp',
-    imageAlt: 'Ilustrační schéma linkbuilding outreache: výběr vhodného webu, oslovení s konkrétním podkladem a evidence dohod v barvách LinkLady.',
+    imageAlt: "E-mail s odkazem",
   },
 ] as const
 

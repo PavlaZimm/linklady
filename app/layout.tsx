@@ -44,7 +44,7 @@ export const metadata: Metadata = {
       "SEO služby a tvorba webů na míru od Pavly Zimmermannové. Analýza klíčových slov, obsah a funkční web, na kterém zákazníci snadno najdou vaši nabídku.",
     images: [
       {
-        url: "/profile.jpg",
+        url: "/profile.webp",
         width: 665,
         height: 1000,
         alt: "Pavla Zimmermannová, specialistka na online marketing",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     title: "Linklady.cz | SEO a tvorba webů",
     description:
       "SEO služby a tvorba webů na míru od Pavly Zimmermannové. Analýza klíčových slov, obsah a funkční web, na kterém zákazníci snadno najdou vaši nabídku.",
-    images: ["/profile.jpg"],
+    images: ["/profile.webp"],
   },
   robots: {
     index: true,
@@ -92,8 +92,9 @@ const jsonLd = {
       "@id": "https://www.linklady.cz/#person",
       name: "Pavla Zimmermannová",
       url: "https://www.linklady.cz/o-mne",
-      image: "https://www.linklady.cz/profile.jpg",
-      jobTitle: "Online marketing specialistka",
+      image: "https://www.linklady.cz/profile.webp",
+      jobTitle: "Specialistka na online marketing",
+      worksFor: { "@id":"https://www.linklady.cz/#business" },
       description:
         "V online marketingu působí od roku 2015. Věnuje se SEO, obsahu a tvorbě webů.",
       sameAs: [
@@ -109,17 +110,18 @@ const jsonLd = {
       ],
     },
     {
-      "@type": "ProfessionalService",
+      "@type": "Organization",
       "@id": "https://www.linklady.cz/#business",
       name: "Linklady.cz | Pavla Zimmermannová",
       url: "https://www.linklady.cz",
-      logo: "https://www.linklady.cz/logo.png",
-      image: "https://www.linklady.cz/profile.jpg",
+      logo: "https://www.linklady.cz/logo.webp",
+      image: "https://www.linklady.cz/profile.webp",
       description:
         "SEO služby, tvorba webových stránek a navazující digitální řešení.",
       email: "zimmermannovap@gmail.com",
       founder: { "@id": "https://www.linklady.cz/#person" },
-      taxID: "04352041",
+      identifier: { "@type":"PropertyValue", propertyID:"IČO", value:"04352041" },
+      contactPoint: { "@type":"ContactPoint",contactType:"customer service",email:"zimmermannovap@gmail.com",availableLanguage:"cs" },
       address: {
         "@type": "PostalAddress",
         addressLocality: "Bílina",
@@ -131,7 +133,7 @@ const jsonLd = {
       },
       hasOfferCatalog: {
         "@type": "OfferCatalog",
-        name: "Online marketing služby",
+        name: "Služby online marketingu",
         itemListElement: [
           {
             "@type": "Offer",

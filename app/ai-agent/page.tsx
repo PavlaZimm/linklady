@@ -1,3 +1,5 @@
+import {articleNode,articles} from '@/lib/site-schema'
+import Byline from '@/components/byline'
 import Navigation from '@/components/navigation'
 import ContactForm from '@/components/contact-form'
 import Link from 'next/link'
@@ -13,8 +15,10 @@ export const metadata: Metadata = getPageMetadata('/ai-agent')
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
+    articleNode("ai-agent",metadata.description??""),
     {
       "@type": "WebPage",
+      mainEntity:{"@id":"https://www.linklady.cz/ai-agent#article"},
       "@id": "https://www.linklady.cz/ai-agent/#webpage",
       url: "https://www.linklady.cz/ai-agent",
       name: "Co je AI agent a jak funguje",
@@ -60,7 +64,7 @@ export default function AiAgentPage() {
           <p className="cf-eyebrow">LINKLADY / SEO · WEBY · AI</p>
           <h1>
               AI agent: co to je, jak funguje a k&nbsp;čemu ho využijete
-            </h1>
+            </h1><Byline {...articles["ai-agent"]}/>
           <p>
               Jak AI agent pracuje s nástroji, kde ho využít ve firmě a co před nasazením ověřit.
             </p>

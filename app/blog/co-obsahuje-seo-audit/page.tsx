@@ -14,7 +14,7 @@ const url = 'https://www.linklady.cz/blog/co-obsahuje-seo-audit'
 export const metadata: Metadata = {
   title, description, alternates: { canonical: url },
   authors: [{ name: 'Pavla Zimmermannová', url: 'https://www.linklady.cz/o-mne' }],
-  openGraph: { type: 'article', title, description, url, locale: 'cs_CZ', publishedTime: '2026-10-16', modifiedTime: '2026-10-16', images: [ogImage(image)] },
+  openGraph: { type: 'article', title, description, url, locale: 'cs_CZ', publishedTime: '2026-10-16', modifiedTime: '2026-12-22', images: [ogImage(image)] },
   twitter: { card: 'summary_large_image', title, description, images: [image.src] },
 }
 const contents = [
@@ -27,7 +27,7 @@ export default function SeoAuditArticle() {
     <Navigation />
     <main id="main-content">
       <JsonLd data={{ '@context': 'https://schema.org', '@graph': [
-        { '@type': 'Article', headline: title, description, url, mainEntityOfPage: url, datePublished: '2026-10-16', dateModified: '2026-10-16', inLanguage: 'cs', image: schemaImage(image), author: { '@id': 'https://www.linklady.cz/#person' }, publisher: { '@id': 'https://www.linklady.cz/#business' } },
+        { '@type': 'Article', headline: title, description, url, mainEntityOfPage: url, datePublished: '2026-10-16', dateModified: '2026-12-22', inLanguage: 'cs', image: schemaImage(image), author: { '@id': 'https://www.linklady.cz/#person' }, publisher: { '@id': 'https://www.linklady.cz/#business' } },
         { '@type': 'BreadcrumbList', itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Úvod', item: 'https://www.linklady.cz' },
           { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.linklady.cz/blog' },
@@ -40,7 +40,7 @@ export default function SeoAuditArticle() {
           <p className="cf-eyebrow">SEO / PRAKTICKÝ POSTUP</p>
           <h1>{title}</h1>
           <p>SEO audit má ukázat, co opravit, proč to má smysl a jak poznat, že je oprava hotová. Samotný seznam chyb z nástroje k tomu nestačí.</p>
-          <p className="text-sm"><Link href="/o-mne" className="underline">Pavla Zimmermannová</Link> · <time dateTime="2026-10-16">16. října 2026</time></p>
+          <p className="text-sm"><Link href="/o-mne" className="underline">Pavla Zimmermannová</Link> · <time dateTime="2026-10-16">16. října 2026</time> · Aktualizováno <time dateTime="2026-12-22">22. prosince 2026</time></p>
         </div>
       </header>
       <article className="cf-wrap cf-section cf-service-body">
@@ -67,6 +67,10 @@ export default function SeoAuditArticle() {
         </section>
         <section id="ukazky">
           <h2>Ukázky z kontroly Linklady</h2>
+          <h3>Kontrola při změně designu v prosinci 2026</h3>
+          <p>Před nasazením nové Linklady bylo v sitemapě 54 adres. Po úpravě jich bylo 58. Vyšší počet sám o sobě neříká, jestli některý článek nezmizel. Proto jsme porovnali oba seznamy adresu po adrese. Všech 54 původních stránek zůstalo dostupných. Přibyly čtyři ukázky práce v <Link className="cf-text-link" href="/projekty">portfoliu</Link>.</p>
+          <p>U každé adresy má smysl ověřit i obsah. Vrací se správná stránka? Odpovídá hlavní nadpis tomu, co návštěvník očekával? Ukazuje značka canonical na správnou adresu? Samotný stavový kód 200 tyto otázky nezodpoví.</p>
+          <h3>Starší nálezy z října 2026</h3>
           <p>Při veřejné kontrole Linklady 16. října 2026 bylo prověřeno 34 různých obsahových stránek. Následující příklady ukazují konkrétní nález a způsob opravy. Jde o kontrolu vlastního webu, nikoli o výsledky klientské kampaně.</p>
           <ul>
             <li><strong>Nejasný název služby:</strong> nadpis „Méně rutiny. Více prostoru.“ nevysvětloval nabídku. Nahradil ho popis „AI a automatizace pro firmy“. Kontrola opravy spočívá v ověření nadpisu a titulku stránky, nikoli v příslibu vyšší pozice.</li>

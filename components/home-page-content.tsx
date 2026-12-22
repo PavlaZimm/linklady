@@ -1,4 +1,4 @@
-/* eslint-disable @next/next/no-img-element -- Local precompressed WebP screenshots in fixed aspect-ratio containers. */
+import Image from "next/image";
 import Link from "next/link";
 import SiteFooter from "./site-footer";
 import InteractiveHero from "./interactive-hero";
@@ -18,7 +18,10 @@ export default function HomePageContent() {
           <div className="cases">
             <Link href="/projekty/autoskola-jana">
               <figure>
-                <img
+                <Image
+                  width={1250}
+                  height={660}
+                  sizes="(max-width:760px) 90vw, 44vw"
                   loading="lazy"
                   src="/showcase/autoskolajana.cz.webp"
                   alt="Web Autoškoly Jana v Bílině"
@@ -33,7 +36,10 @@ export default function HomePageContent() {
             </Link>
             <Link href="/projekty/yes">
               <figure>
-                <img
+                <Image
+                  width={1250}
+                  height={660}
+                  sizes="(max-width:760px) 90vw, 44vw"
                   loading="lazy"
                   src="/showcase/yes-rfq-formular.webp"
                   alt="Zadání poptávky v aukčním systému Yes.cz"
@@ -49,7 +55,10 @@ export default function HomePageContent() {
             </Link>
             <Link href="/projekty/csz-novosedlice">
               <figure>
-                <img
+                <Image
+                  width={1250}
+                  height={660}
+                  sizes="(max-width:760px) 90vw, 44vw"
                   loading="lazy"
                   src="/showcase/csznovosedlice.cz.webp"
                   alt="Web Českého svazu žen v Novosedlicích"
@@ -64,7 +73,10 @@ export default function HomePageContent() {
             </Link>
             <Link href="/projekty/vse-pro-mineraly">
               <figure>
-                <img
+                <Image
+                  width={1250}
+                  height={660}
+                  sizes="(max-width:760px) 90vw, 44vw"
                   loading="lazy"
                   src="/showcase/vsepromineraly.cz.webp"
                   alt="Katalog vitrín a vybavení pro sběratele minerálů"

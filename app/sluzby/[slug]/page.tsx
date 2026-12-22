@@ -30,10 +30,11 @@ export default async function Service({ params }: Props) {
           data={{
             "@context": "https://schema.org",
             "@type": "Service",
+            "@id":"https://www.linklady.cz/sluzby/"+s.slug+"#service",serviceType:s.title,areaServed:{"@type":"Country",name:"Česko"},
             name: s.title,
             description: s.intro,
             url: `https://www.linklady.cz/sluzby/${s.slug}`,
-            provider: { "@id": "https://www.linklady.cz/#person" },
+            provider: { "@id": "https://www.linklady.cz/#business" },
           }}
         />
         <JsonLd data={{
