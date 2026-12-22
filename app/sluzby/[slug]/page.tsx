@@ -54,7 +54,7 @@ export default async function Service({ params }: Props) {
             <h1>{s.title}</h1>
             <p>{s.intro}</p>
             <a className="cf-button" href="#poptavka">
-              {s.ctaLabel ?? "Probrat projekt"} ↗
+              {s.ctaLabel ?? "Probrat projekt"}
             </a>
           </div>
         </header>
@@ -76,7 +76,7 @@ export default async function Service({ params }: Props) {
                   </div>
                   <div className="mt-6">
                     <a className="cf-text-link" href="#poptavka">
-                      Vybrat tento krok ↗
+                      Vybrat tento krok
                     </a>
                   </div>
                 </article>
@@ -109,28 +109,28 @@ export default async function Service({ params }: Props) {
           <section>
             <h2>Prohlédněte si také</h2>
             {s.reading?.map(({ href, label }) => (
-              <p key={href}><Link className="cf-text-link" href={href}>{label} ↗</Link></p>
+              <p key={href}><Link className="cf-text-link" href={href}>{label}</Link></p>
             ))}
             <p>
               <Link className="cf-text-link" href={s.legacy}>
-                {s.legacyLabel} ↗
+                {s.legacyLabel}
               </Link>
             </p>
             <p>
               <Link className="cf-text-link" href={`/sluzby/${related.slug}`}>
-                {related.title} ↗
+                {related.title}
               </Link>
             </p>
             {s.slug === "ai-automatizace" && (
               <p>
                 <Link className="cf-text-link" href="/ai-agent">
-                  AI agenti a asistenti ↗
+                  AI agenti a asistenti
                 </Link>
               </p>
             )}
             <p>
               <Link className="cf-text-link" href="/projekty">
-                Prohlédnout projekty ↗
+                Prohlédnout projekty
               </Link>
             </p>
           </section>

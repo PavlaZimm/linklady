@@ -809,7 +809,7 @@ textarea:focus-visible {
   background: #d7e2ff;
 }
 .cf-project-art.jana:before {
-  content: "↗";
+  content: "•";
   font-size: 250px;
   color: #768bca;
   right: 30px;
@@ -1013,8 +1013,8 @@ textarea:focus-visible {
   border-bottom: 1px solid var(--cf-line);
 }
 .cf-checks li:before {
-  content: "↗";
-  color: #2946cf;
+  content: "•";
+  color: #b63312;
   margin-right: 15px;
 }
 .cf-related {

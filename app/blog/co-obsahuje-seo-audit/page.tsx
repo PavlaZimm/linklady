@@ -86,7 +86,7 @@ export default function SeoAuditArticle() {
           <p>Výstup by měl obsahovat rozsah a datum kontroly, použité zdroje, dotčené URL, důkaz problému, návrh opravy a pořadí prací. Odděleně mají být uvedené věci, které bez přístupů nebo podkladů nešlo ověřit. Domluvte si také, kdo opravy provede a zda cena zahrnuje následnou kontrolu.</p>
           <p>U Linklady začíná SEO audit orientačně na 5 000 Kč. Konkrétní cenu a rozsah si potvrdíme podle velikosti a stavu webu. Úvodní rozhovor slouží k vyjasnění zadání; podrobný audit je samostatná práce.</p>
           <p>Po nasazení nejdřív ověřte, že se nezhoršila dostupnost, formuláře a indexovatelnost. Následně sledujte vybrané vstupní stránky, dotazy a dokončené poptávky v porovnatelném období. Zohledněte sezónnost i další změny. Audit ani jeho opravy nezaručují první pozici.</p>
-          <Link href="/kontakt" className="cf-button">Probrat audit mého webu ↗</Link>
+          <Link href="/kontakt" className="cf-button">Probrat audit mého webu</Link>
         </section>
         <section>
           <h2>Zdroje a další čtení</h2>

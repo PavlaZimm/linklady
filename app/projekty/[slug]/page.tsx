@@ -70,7 +70,7 @@ export default async function ProjectPage({ params }: Props) {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Navštívit web ↗
+              Navštívit web
             </a>
           </div>
         </header>
@@ -118,7 +118,7 @@ export default async function ProjectPage({ params }: Props) {
             {p.source !== p.url &&
               (p.source.startsWith("/") ? (
                 <Link className="cf-text-link" href={p.source}>
-                  Více o projektu ↗
+                  Více o projektu
                 </Link>
               ) : (
                 <a
@@ -127,7 +127,7 @@ export default async function ProjectPage({ params }: Props) {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Více o projektu ↗
+                  Více o projektu
                 </a>
               ))}
           </div>

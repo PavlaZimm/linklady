@@ -71,7 +71,7 @@ export default function SiteFooter() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              LinkedIn ↗
+              LinkedIn
             </a>
           </div>
         </div>

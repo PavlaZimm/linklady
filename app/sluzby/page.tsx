@@ -37,7 +37,7 @@ export default function Services() {
               <h2>{s.title}</h2>
               <p>{s.intro}</p>
               <Link href={`/sluzby/${s.slug}`} className="cf-text-link">
-                Více o službě ↗
+                Více o službě
               </Link>
             </article>
           ))}
@@ -49,7 +49,7 @@ export default function Services() {
               komunikace. Rozsah domluvíme podle konkrétního zadání.
             </p>
             <Link className="cf-text-link" href="/kontakt">
-              Probrat obsah ↗
+              Probrat obsah
             </Link>
           </article>
         </section>

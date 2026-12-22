@@ -1096,3 +1096,57 @@ body {
     padding: 6px;
   }
 }
+
+.ll-contact {
+  background: var(--cf-paper);
+  border-top: 3px solid #ff502b;
+}
+.ll-contact .text-primary,
+main .bg-blue-50 .text-primary {
+  color: #ac3013;
+}
+.ll-contact h2.text-primary {
+  color: #191918;
+  letter-spacing: -0.05em;
+}
+.ll-contact input,
+.ll-contact textarea {
+  font-size: max(16px, 1rem);
+}
+.ll-contact button {
+  min-height: 48px;
+}
+.project-preview {
+  width: 100%;
+  height: clamp(170px, 23vw, 320px);
+  object-fit: cover;
+  object-position: top;
+}
+.cf-page-hero p + p {
+  margin-top: 16px;
+}
+.cf-page-hero p.text-sm {
+  font-size: 15px;
+  line-height: 1.55;
+}
+.cf-service-body h2,
+.cf-service-body p + p {
+  margin-block: 1em 0.55em;
+}
+.cf-service-body section > h2:first-child {
+  margin-top: 0;
+}
+.cf-service-body a.cf-text-link {
+  overflow-wrap: anywhere;
+}
+.cf-footer .cf-brand span {
+  color: #ff653e;
+}
+.ll .hero[data-mode]:hover #cut {
+  transition-duration: 0.09s;
+}
+@media (max-width: 480px) {
+  .ll-contact button {
+    padding-inline: 14px;
+  }
+}

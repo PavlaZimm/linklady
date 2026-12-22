@@ -147,7 +147,7 @@ function Formular({
 
   if (stav === 'hotovo') {
     return (
-      <div className="bg-blue-50 rounded-lg p-8 md:p-12 text-center">
+      <div className="ll-contact p-8 md:p-12 text-center">
         <h2 ref={successRef} tabIndex={-1} className="text-3xl font-bold text-primary mb-4">Poptávka je přijatá, děkuji</h2>
         <p className="text-gray-700 text-lg">
           Ozvu se do 24 hodin na uvedený e-mail.
@@ -157,7 +157,7 @@ function Formular({
   }
 
   return (
-    <div className="bg-blue-50 rounded-lg p-6 sm:p-8 md:p-12">
+    <div className="ll-contact p-6 sm:p-8 md:p-12">
       <h2 className="text-3xl font-bold text-primary mb-3">{title}</h2>
       <p className="text-gray-600 mb-8 text-lg">{subtitle}</p>
 
@@ -275,7 +275,7 @@ function Formular({
             <a
               href={mailto}
               onClick={() => trackFormEvent('contact_email_click')}
-              className="inline-flex mt-3 items-center justify-center bg-[#FF795E] text-[#151D32] px-5 py-2.5 rounded-full font-semibold hover:bg-[#ff927c] transition-colors"
+              className="inline-flex mt-3 items-center justify-center bg-[#ff653e] text-[#191918] px-5 py-2.5 rounded-full font-semibold hover:bg-[#ff927c] transition-colors"
             >
               Odeslat e-mailem
             </a>
@@ -285,7 +285,7 @@ function Formular({
         <button
           type="submit"
           disabled={stav === 'posilam'}
-          className="inline-flex items-center justify-center bg-[#FF795E] text-[#151D32] px-8 py-4 rounded-full font-semibold hover:bg-[#ff927c] transition-colors text-lg disabled:opacity-60 disabled:cursor-not-allowed w-full sm:w-auto"
+          className="inline-flex items-center justify-center bg-[#ff653e] text-[#191918] px-8 py-4 rounded-full font-semibold hover:bg-[#ff927c] transition-colors text-lg disabled:opacity-60 disabled:cursor-not-allowed w-full sm:w-auto"
         >
           {stav === 'posilam' ? 'Odesílám…' : 'Odeslat nezávaznou poptávku'}
         </button>

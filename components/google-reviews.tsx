@@ -15,7 +15,7 @@ export default function GoogleReviews() {
       <p className="cf-eyebrow">ZKUŠENOSTI KLIENTŮ</p>
       <div className="cf-split">
         <h2 id="google-reviews-heading">Jak se nám spolupracuje?</h2>
-        <a className="cf-text-link" href={googleProfileUrl}>Všechny recenze na Googlu ↗</a>
+        <a className="cf-text-link" href={googleProfileUrl}>Všechny recenze na Googlu</a>
       </div>
       <p className="cf-lede">
         <span aria-hidden="true" className="text-[#3656F5]">★★★★★</span>{" "}
