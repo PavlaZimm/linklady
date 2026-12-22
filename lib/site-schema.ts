@@ -57,17 +57,17 @@ export function pageGraph(
 export const articles = {
   "ai-agent": {
     title: "AI agent: co to je, jak funguje a k čemu ho využijete",
-    date: "2026-10-16",
+    date: "2026-04-06",
     updated: "2026-11-22",
   },
   automatizace: {
     title: "Automatizace pro malé firmy: co se vyplatí a co ne",
-    date: "2026-10-16",
+    date: "2026-02-28",
     updated: "2026-11-23",
   },
   vibecoding: {
     title: "Vibecoding – programování pomocí AI",
-    date: "2026-09-13",
+    date: "2026-03-03",
     updated: "2026-11-22",
   },
 };

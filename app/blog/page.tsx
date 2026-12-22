@@ -16,9 +16,9 @@ const articles: BlogItem[] = [
   { href: '/blog/co-obsahuje-seo-audit', title: 'Co obsahuje SEO audit: postup a ukázky nálezů', description: 'Jak poznat použitelný audit, určit priority a ověřit opravy. S příklady z kontroly Linklady.', topic: 'SEO', date: '2026-12-22', dateLabel: 'Aktualizováno 22. 12. 2026' },
   ...restoredArticles.map(article => ({ href: `/${article.slug}/`, title: article.title, description: article.description, topic: (article.category === 'Spolupráce' ? 'Další' : 'SEO') as BlogItem['topic'], date: '2026-09-19', dateLabel: 'Aktualizováno 19. 9. 2026' })),
   { href: '/blog/jak-vytvorit-webovou-aplikaci', title: 'Jak vytvořit webovou aplikaci krok za krokem', description: 'Zadání, návrh, realizace a testování první verze aplikace.', topic: 'Weby', date: '2026-12-22', dateLabel: 'Aktualizováno 22. 12. 2026' },
-  { href: '/ai-agent', title: 'AI agent: jak funguje a kdy ho využít', description: 'Průvodce možnostmi, cenovými faktory a kontrolou AI agentů.', topic: 'AI', date: '2026-10-16', dateLabel: '16. 10. 2026' },
-  { href: '/automatizace', title: 'Automatizace pro malé firmy', description: 'Jak vybrat proces k automatizaci a ověřit, zda se změna vyplatí.', topic: 'AI', date: '2026-10-16', dateLabel: '16. 10. 2026' },
-  { href: '/vibecoding', title: 'Vibecoding: tvorba s pomocí AI', description: 'Nástroje, pracovní postup a limity vývoje s pomocí AI.', topic: 'AI', date: '2026-09-13', dateLabel: '13. 9. 2026' },
+  { href: '/ai-agent', title: 'AI agent: jak funguje a kdy ho využít', description: 'Průvodce možnostmi, cenovými faktory a kontrolou AI agentů.', topic: 'AI', date: '2026-11-22', dateLabel: 'Aktualizováno 22. 11. 2026' },
+  { href: '/automatizace', title: 'Automatizace pro malé firmy', description: 'Jak vybrat proces k automatizaci a ověřit, zda se změna vyplatí.', topic: 'AI', date: '2026-11-23', dateLabel: 'Aktualizováno 23. 11. 2026' },
+  { href: '/vibecoding', title: 'Vibecoding: tvorba s pomocí AI', description: 'Nástroje, pracovní postup a limity vývoje s pomocí AI.', topic: 'AI', date: '2026-11-22', dateLabel: 'Aktualizováno 22. 11. 2026' },
   { href: '/blog/prodej-firmy-strategicky-krok', title: 'Prodej firmy jako strategický krok', description: 'Přehled témat, která provázejí přípravu na změnu vlastníka firmy.', topic: 'Další', date: '2026-02-27', dateLabel: '27. 2. 2026' },
 ]
 

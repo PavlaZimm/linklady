@@ -68,6 +68,13 @@ async function run() {
         );
       const post = schemas.find((x) => x["@type"] === "Article");
       if (posts.includes(path)) {
+        for (const date of [post?.datePublished, post?.dateModified])
+          check(
+            date &&
+              /T.*(Z|[+-]\d{2}:\d{2})$/.test(date) &&
+              Number.isFinite(Date.parse(date)),
+            "timestamp " + date,
+          );
         check(
           post?.author &&
             post?.datePublished &&

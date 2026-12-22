@@ -122,11 +122,7 @@ const jsonLd = {
       founder: { "@id": "https://www.linklady.cz/#person" },
       identifier: { "@type":"PropertyValue", propertyID:"IČO", value:"04352041" },
       contactPoint: { "@type":"ContactPoint",contactType:"customer service",email:"zimmermannovap@gmail.com",availableLanguage:"cs" },
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Bílina",
-        addressCountry: "CZ",
-      },
+      location: { "@type": "City", name: "Bílina", containedInPlace: { "@type": "Country", name: "Česko" } },
       areaServed: {
         "@type": "Country",
         name: "Česká republika",
