@@ -58,6 +58,28 @@ async function run() {
       );
       check(all("h1").length === 1, "heading");
       check(og, "og:image");
+      if (
+        ["/", "/sluzby/seo", "/seo-konzultant-usti-nad-labem"].includes(path)
+      ) {
+        const reviews = doc.querySelector("#recenze");
+        check(
+          reviews?.querySelector("blockquote") &&
+            reviews.querySelector("figcaption"),
+          "client quotes",
+        );
+        check(
+          reviews?.querySelector("time[datetime]") &&
+            reviews.querySelector('a[href^="https://www.google.com/"]'),
+          "review source and date",
+        );
+        check(
+          !schemas.some(
+            (s) =>
+              s["@type"] === "Organization" && (s.aggregateRating || s.review),
+          ),
+          "self-serving review markup",
+        );
+      }
       if (og?.startsWith(origin + "/")) assets.add(new URL(og).pathname);
       check(schemas.length >= 4, "page schema");
       if (path !== "/")

@@ -1151,8 +1151,124 @@ main .bg-blue-50 .text-primary {
   }
 }
 
-.cf-page-hero h1 span:not(.sr-only){color:#ae3013}
-.cf-page-hero .cf-outline{border-color:currentColor;color:#191918}
-.cf-page-hero .cf-outline:hover{background:#191918;color:#fff}
+.cf-page-hero h1 span:not(.sr-only) {
+  color: #ae3013;
+}
+.cf-page-hero .cf-outline {
+  border-color: currentColor;
+  color: #191918;
+}
+.cf-page-hero .cf-outline:hover {
+  background: #191918;
+  color: #fff;
+}
 
-.reading h3,.cf-service-body h3{margin-block:1.2em .5em;font-weight:650;font-size:1.2em;letter-spacing:-.02em}
+.reading h3,
+.cf-service-body h3 {
+  margin-block: 1.2em 0.5em;
+  font-weight: 650;
+  font-size: 1.2em;
+  letter-spacing: -0.02em;
+}
+
+.client-reviews {
+  margin: 0 6vw;
+  padding: clamp(42px, 5vw, 94px) 0;
+  border-top: 1px solid #b1b1a9;
+  color: #191918;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+.review-heading,
+.review-rating {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+.review-heading {
+  justify-content: space-between;
+}
+.review-heading h2 {
+  font-size: clamp(36px, 4vw, 70px);
+  line-height: 1.04;
+  letter-spacing: -0.06em;
+  font-weight: 600;
+}
+.client-reviews .review-heading a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-color: #ec4823;
+  font-size: 17px;
+}
+.client-reviews .review-heading a:hover {
+  color: #b53210;
+}
+.review-quotes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4vw;
+  margin: clamp(26px, 3.8vw, 64px) 0;
+}
+.client-reviews .review-quotes figure {
+  margin: 0;
+  aspect-ratio: auto;
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 22px;
+  border-top: 2px solid #ff502b;
+  padding-top: 22px;
+}
+.review-quotes blockquote {
+  font-size: clamp(23px, 2.1vw, 43px);
+  line-height: 1.18;
+  letter-spacing: -0.04em;
+  text-wrap: pretty;
+}
+.review-quotes figcaption {
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.client-reviews .review-rating {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #514f49;
+  gap: 4px 14px;
+}
+.review-rating span:first-child {
+  color: #bf3515;
+  font-size: 21px;
+  letter-spacing: 0.08em;
+}
+@media (max-width: 760px) {
+  .review-heading {
+    gap: 6px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .review-quotes {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-top: 16px;
+  }
+  .client-reviews .review-quotes figure {
+    gap: 14px;
+    padding-top: 16px;
+  }
+}
+.client-reviews .review-rating strong {
+  display: inline;
+  margin: 0;
+  font-size: inherit;
+  font-weight: 700;
+  letter-spacing: inherit;
+}
+.review-rating time {
+  white-space: nowrap;
+}

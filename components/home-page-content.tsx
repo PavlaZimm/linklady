@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import SiteFooter from "./site-footer";
 import InteractiveHero from "./interactive-hero";
+import GoogleReviews from "./google-reviews";
 import WorkSamples from "./work-samples";
 export default function HomePageContent() {
   return (
@@ -154,6 +155,7 @@ export default function HomePageContent() {
             </Link>
           </div>
         </section>
+        <GoogleReviews />
         <section id="pavla" className="end">
           <h2>
             Za Linklady stojím já,
